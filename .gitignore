@@ -25,3 +25,8 @@
 
 # Local Claude instructions
 /CLAUDE.local.md
+
+# Local agent setup and tickets
+/CLAUDE.md
+/docs/agents
+/.scratch
