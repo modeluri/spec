@@ -305,6 +305,14 @@ export const CLASSIFICATION = [
     "current": false
   },
   {
+    "id": "alibaba/qwen3-14b",
+    "uri": "model:alibaba/text/light-open/14b:3",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/Qwen/Qwen3-14B",
+    "current": true
+  },
+  {
     "id": "alibaba/qwen3.5-9b",
     "uri": "model:alibaba/text/light-open/9b:3.5",
     "license": "Apache-2.0",
@@ -806,6 +814,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/bytedance-seed/seed-character.toml",
+    "current": true
+  },
+  {
+    "id": "bytedance-seed/seed-translation",
+    "uri": "model:bytedance-seed/text/core-translate:25.09",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/90fb4ba8344fe2d623e8e18cbc68aa9efcc4b769/models/bytedance-seed/seed-translation.toml",
     "current": true
   },
   {
@@ -1655,6 +1671,14 @@ export const CLASSIFICATION = [
     "license": "LFM Open License v1.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/LiquidAI/LFM2-24B-A2B",
+    "current": false
+  },
+  {
+    "id": "liquid/lfm2.5-24b-a2b",
+    "uri": "model:liquid/text/core-weights/24b-a2b:2.5",
+    "license": "LFM Open License v1.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B",
     "current": true
   },
   {
@@ -1879,6 +1903,14 @@ export const CLASSIFICATION = [
     "license": "MIT",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/microsoft/Phi-4-multimodal-instruct",
+    "current": true
+  },
+  {
+    "id": "microsoft/phi-4",
+    "uri": "model:microsoft/text/ultra-open:4",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/microsoft/phi-4",
     "current": true
   },
   {
@@ -2192,6 +2224,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/mixedbread/toast-1.toml",
+    "current": true
+  },
+  {
+    "id": "moondream/moondream3.1-9b-a2b",
+    "uri": "model:moondream/text/core-weights/9b-a2b:3.1",
+    "license": "Moondream Model License 1.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/moondream/moondream3.1-9B-A2B",
     "current": true
   },
   {
@@ -3192,7 +3232,7 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/tencent/Hy-MT2-30B-A3B",
-    "current": true
+    "current": false
   },
   {
     "id": "tencent/hy-mt2-7b",
@@ -3200,7 +3240,7 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/tencent/Hy-MT2-7B",
-    "current": true
+    "current": false
   },
   {
     "id": "tencent/hy-mt2-1.8b",
@@ -3208,6 +3248,30 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/tencent/Hy-MT2-1.8B",
+    "current": false
+  },
+  {
+    "id": "tencent/hy-mt3-30b-a3b",
+    "uri": "model:tencent/text/core-translate-open/30b-a3b:3",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/tencent/Hy-MT3-30B-A3B",
+    "current": true
+  },
+  {
+    "id": "tencent/hy-mt3-7b",
+    "uri": "model:tencent/text/core-translate-open/7b:3",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/tencent/Hy-MT3-7B",
+    "current": true
+  },
+  {
+    "id": "tencent/hy-mt3-1.8b",
+    "uri": "model:tencent/text/core-translate-open/1.8b:3",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/tencent/Hy-MT3-1.8B",
     "current": true
   },
   {
@@ -4776,6 +4840,42 @@ export const INCOMPATIBLE = [
     "conflicts_with": "model:openai/text/core:6.2",
     "detail": "GPT-6.2 Sol with a clinical harness and a medical search index, at the same price as GPT-6.2 Sol: a harness exposed as a separate model ID, not separate weights.",
     "evidence": "https://github.com/anomalyco/models.dev/blob/5267124fbd7665693c3375422215717210078d34/models/openai/gpt-6.2-sol-healthcare.toml"
+  },
+  {
+    "id": "alibaba/qwen2.5-72b-instruct",
+    "publisher": "alibaba",
+    "name": "Qwen2.5 72B Instruct",
+    "reason": "slot-collision",
+    "conflicts_with": "model:alibaba/text/high-weights/72b:2.5",
+    "detail": "Text-only 72B Qwen2.5 checkpoint under the Qwen License Agreement colliding on the model:alibaba/text/high-weights/72b:2.5 slot already held by alibaba/qwen2-5-vl-72b-instruct.",
+    "evidence": "https://huggingface.co/Qwen/Qwen2.5-72B-Instruct"
+  },
+  {
+    "id": "alibaba/qwen3-vl-8b-instruct",
+    "publisher": "alibaba",
+    "name": "Qwen3 VL 8B Instruct",
+    "reason": "slot-collision",
+    "conflicts_with": "model:alibaba/text/light-open/8b:3",
+    "detail": "Parallel qwen3-vl vision-language family colliding on the alibaba/text/light-open/8b slot with Qwen3 8B.",
+    "evidence": "https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct"
+  },
+  {
+    "id": "microsoft/phi-4-mini-reasoning",
+    "publisher": "microsoft",
+    "name": "Phi-4-mini-reasoning",
+    "reason": "parameter-split",
+    "conflicts_with": "model:microsoft/text/light-open:4",
+    "detail": "Reasoning-mode fine-tune of Phi-4-mini (3.8B) at identical Azure pricing ($0.075/$0.30), exposed as a separate model ID rather than a reasoning request parameter.",
+    "evidence": "https://huggingface.co/microsoft/Phi-4-mini-reasoning"
+  },
+  {
+    "id": "microsoft/phi-4-reasoning",
+    "publisher": "microsoft",
+    "name": "Phi-4-reasoning",
+    "reason": "parameter-split",
+    "conflicts_with": "model:microsoft/text/ultra-open:4",
+    "detail": "Reasoning-mode fine-tune of Phi-4 (14B) at identical Azure pricing ($0.125/$0.50), exposed as a separate model ID rather than a reasoning request parameter.",
+    "evidence": "https://huggingface.co/microsoft/Phi-4-reasoning"
   }
 ];
 
@@ -5234,5 +5334,15 @@ export const SKIPPED = [
     "id": "elorian-labs/glimpse-1.0",
     "skip_reason": "third-party-derivation",
     "detail": "Closed visual-reasoning post-train of an undisclosed open-weights base; same text scope as the base (SPEC.md section 3.7)."
+  },
+  {
+    "id": "bytedance-seed/ui-tars-1.5-7b",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party GUI fine-tune by ByteDance Seed of Alibaba's Qwen2.5-VL 7B (config.json model_type: qwen2_5_vl; SPEC section 3.7)."
+  },
+  {
+    "id": "tngtech/deepseek-tng-r1t2-chimera",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party Assembly-of-Experts merge by TNG of DeepSeek R1-0528, R1 and V3-0324 (Hugging Face base_model: deepseek-ai/DeepSeek-R1-0528, deepseek-ai/DeepSeek-R1, deepseek-ai/DeepSeek-V3-0324; SPEC section 3.7)."
   }
 ];

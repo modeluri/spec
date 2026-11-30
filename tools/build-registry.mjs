@@ -41,10 +41,14 @@ if (!rawCatalog?.models || !rawCatalog?.providers) {
   throw new Error("Invalid catalog format: expected { providers, models } (use catalog.json?type=all).");
 }
 
+const supplement = ci < 0 ? await loadSupplement() : null;
+
 let carriedOver = [];
 if (fetchMode) {
   const previous = await loadCatalog(DEFAULT_CATALOG_PATH);
-  const gone = CLASSIFICATION.map((x) => x.id).filter((id) => !rawCatalog.models[id]);
+  const gone = CLASSIFICATION.map((x) => x.id).filter(
+    (id) => !rawCatalog.models[id] && !Object.hasOwn(supplement?.models || {}, id),
+  );
   if (gone.length) {
     const v2 = await (await fetch("https://models.dev/experimental/v2.0/api.json")).json();
     carriedOver = carryOverV2Only(rawCatalog, previous, gone, v2);
@@ -63,7 +67,7 @@ if (fetchMode) {
   }, null, 2) + "\n");
 }
 
-const catalog = ci < 0 ? mergeSupplement(rawCatalog, await loadSupplement()) : rawCatalog;
+const catalog = supplement ? mergeSupplement(rawCatalog, supplement) : rawCatalog;
 
 const meta = await loadMeta();
 const updated = fetchMode ? new Date().toISOString().slice(0, 10) : (meta.fetched_at || "2026-11-21");
