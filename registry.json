@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -24,7 +24,6 @@
     {
       "uri": "model:ai21/text/light-open:2",
       "native": {
-        "ai21": "jamba-mini",
         "huggingface": "ai21labs/AI21-Jamba2-Mini"
       },
       "released": "2026-01-08",
@@ -36,7 +35,6 @@
     {
       "uri": "model:ai21/text/ultra-weights:1.7",
       "native": {
-        "ai21": "jamba-large",
         "huggingface": "ai21labs/AI21-Jamba-Large-1.7"
       },
       "released": "2025-07-03",
@@ -245,8 +243,7 @@
         "openrouter": "qwen/qwen3.6-27b",
         "vercel": "alibaba/qwen3.6-27b",
         "huggingface": "Qwen/Qwen3.6-27B",
-        "deepinfra": "Qwen/Qwen3.6-27B",
-        "groq": "qwen/qwen3.6-27b"
+        "deepinfra": "Qwen/Qwen3.6-27B"
       },
       "released": "2026-04-22",
       "license": "Apache-2.0",
@@ -634,6 +631,7 @@
       "uri": "model:alibaba/text/light-open/14b:3",
       "native": {
         "openrouter": "qwen/qwen3-14b",
+        "vercel": "alibaba/qwen-3-14b",
         "huggingface": "Qwen/Qwen3-14B",
         "deepinfra": "Qwen/Qwen3-14B"
       },
@@ -1028,7 +1026,6 @@
     {
       "uri": "model:anthropic/text/core:4.5",
       "native": {
-        "anthropic": "claude-sonnet-4-5",
         "openrouter": "anthropic/claude-sonnet-4.5"
       },
       "released": "2025-09-29",
@@ -2108,7 +2105,7 @@
     {
       "uri": "model:google/video/light:3.1",
       "native": {
-        "fastrouter": "google/veo3.1-lite"
+        "openrouter": "google/veo-3.1-lite"
       },
       "released": "2026-03-31",
       "license": "proprietary",
@@ -2192,7 +2189,7 @@
     {
       "uri": "model:google/video/core:3.1",
       "native": {
-        "fastrouter": "google/veo3.1"
+        "openrouter": "google/veo-3.1"
       },
       "released": "2025-10-15",
       "license": "proprietary",
@@ -2262,7 +2259,6 @@
       "uri": "model:google/text/nano:2.5",
       "native": {
         "google": "gemini-2.5-flash-lite",
-        "vertex": "gemini-2.5-flash-lite",
         "openrouter": "google/gemini-2.5-flash-lite",
         "vercel": "google/gemini-2.5-flash-lite"
       },
@@ -2302,7 +2298,6 @@
       "uri": "model:google/text/ultra:2.5",
       "native": {
         "google": "gemini-2.5-pro",
-        "vertex": "gemini-2.5-pro",
         "openrouter": "google/gemini-2.5-pro",
         "vercel": "google/gemini-2.5-pro"
       },
@@ -2555,7 +2550,6 @@
       "uri": "model:inclusionai/text/nano-open:3.0",
       "native": {
         "inclusionai": "Ling-3.0-tiny",
-        "openrouter": "inclusionai/ling-3.0-tiny",
         "huggingface": "inclusionAI/Ling-3.0-tiny"
       },
       "released": "2026-08-07",
@@ -2628,6 +2622,7 @@
     {
       "uri": "model:liquid/text/core-weights/24b-a2b:2.5",
       "native": {
+        "openrouter": "liquid/lfm-2.5-24b-a2b",
         "vercel": "liquid/lfm2.5-24b-a2b",
         "huggingface": "LiquidAI/LFM2.5-24B-A2B"
       },
@@ -2664,6 +2659,7 @@
       "uri": "model:meituan/text/core:2.5",
       "native": {
         "meituan": "LongCat-2.5",
+        "vercel": "meituan/longcat-2.5",
         "huggingface": "meituan-longcat/LongCat-2.5"
       },
       "released": "2026-11-02",
@@ -3126,14 +3122,15 @@
     },
     {
       "uri": "model:minimax/text/core-roleplay:2",
-      "native": {
+      "native": {},
+      "former_native": {
         "ofox": "minimax/m2-her"
       },
       "released": "2026-01-23",
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/minimax/MiniMax-M2-Her.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:minimax/text/core-weights:2.1",
@@ -3527,7 +3524,6 @@
       "uri": "model:moonshotai/text/ultra-weights:3.1",
       "native": {
         "moonshotai": "kimi-k3.1-pro",
-        "bedrock": "global.moonshotai.kimi-k3.1",
         "azure": "kimi-k3.1-pro",
         "openrouter": "moonshotai/kimi-k3.1-pro",
         "vercel": "moonshotai/kimi-k3.1-pro",
@@ -3805,7 +3801,6 @@
       "uri": "model:nvidia/text/core-guard-weights:3.5",
       "native": {
         "nvidia": "nvidia/nemotron-3.5-content-safety",
-        "openrouter": "nvidia/nemotron-3.5-content-safety",
         "huggingface": "nvidia/Nemotron-3.5-Content-Safety"
       },
       "released": "2026-06-02",
@@ -3833,7 +3828,6 @@
     {
       "uri": "model:nvidia/rerank/core-weights:2",
       "native": {
-        "nvidia": "nvidia/llama-nemotron-rerank-vl-1b-v2",
         "huggingface": "nvidia/llama-nemotron-rerank-vl-1b-v2"
       },
       "released": "2025-12-18",
@@ -4712,6 +4706,17 @@
       "current": true
     },
     {
+      "uri": "model:ovh/text/light-open/6.8b-a1b:1.0",
+      "native": {
+        "huggingface": "OVHaiLLM/Olala-v1.0-mini-7A1B"
+      },
+      "released": "2026-11-18",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B",
+      "current": true
+    },
+    {
       "uri": "model:paddlepaddle/text/core-ocr-open:1",
       "native": {
         "huggingface": "PaddlePaddle/PaddleOCR-VL"
@@ -5083,6 +5088,19 @@
       "current": true
     },
     {
+      "uri": "model:stepfun/text/ultra:5",
+      "native": {
+        "stepfun": "step-5",
+        "openrouter": "stepfun/step-5",
+        "vercel": "stepfun/step-5"
+      },
+      "released": "2026-11-30",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/742075b01647b23f6d732abbf74f9800f296ab9b/models/stepfun/step-5.toml",
+      "current": true
+    },
+    {
       "uri": "model:stepfun/text/light-open:3.7",
       "native": {
         "stepfun": "step-3.7-flash",
@@ -5246,8 +5264,7 @@
         "tencent": "hy4-preview",
         "openrouter": "tencent/hy4-preview",
         "vercel": "tencent/hy4-preview",
-        "huggingface": "tencent/Hy4-preview",
-        "deepinfra": "tencent/Hy4-preview"
+        "huggingface": "tencent/Hy4-preview"
       },
       "released": "2026-08-28",
       "license": "Apache-2.0",
@@ -5431,7 +5448,8 @@
     },
     {
       "uri": "model:upstage/text/ultra:3",
-      "native": {
+      "native": {},
+      "former_native": {
         "upstage": "solar-pro3"
       },
       "released": "2026-01-26",
@@ -5442,7 +5460,8 @@
     },
     {
       "uri": "model:upstage/text/ultra:2",
-      "native": {
+      "native": {},
+      "former_native": {
         "upstage": "solar-pro2"
       },
       "released": "2025-05-20",
@@ -5649,7 +5668,7 @@
     {
       "uri": "model:xai/text/core-code:0.1",
       "native": {
-        "zenmux": "x-ai/grok-build-0.1"
+        "fastrouter": "x-ai/grok-build-0.1"
       },
       "released": "2026-04-16",
       "license": "proprietary",
@@ -5707,7 +5726,7 @@
     {
       "uri": "model:xai/text/light:4.1",
       "native": {
-        "vertex": "xai/grok-4.1-fast-reasoning"
+        "helicone": "grok-4-1-fast-reasoning"
       },
       "released": "2025-11-19",
       "license": "proprietary",
@@ -5729,7 +5748,7 @@
     {
       "uri": "model:xai/text/light-code:1",
       "native": {
-        "poe": "xai/grok-code-fast-1"
+        "helicone": "grok-code-fast-1"
       },
       "released": "2025-08-28",
       "license": "proprietary",
@@ -5838,7 +5857,7 @@
     {
       "uri": "model:xiaomi/text/high:2",
       "native": {
-        "abacus": "mimo-v2-pro"
+        "opencode": "mimo-v2-pro-free"
       },
       "released": "2026-03-18",
       "license": "proprietary",

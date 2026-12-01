@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { parse, resolve, litellmAliases, URI_RE } from "./model-uri.mjs";
 import { normalizeLicense, weightsSuffixFor, checkLicenseConsistency } from "../tools/licenses.mjs";
-import { carryOverV2Only, indexProvidersByCanonical, mergeSupplement, resolveNativeHosts } from "../tools/catalog.mjs";
+import { carryOverV2Only, indexProvidersByCanonical, mergeSupplement, mergeV2Hosts, resolveNativeHosts } from "../tools/catalog.mjs";
 
 const read = (f) => readFileSync(new URL(`../${f}`, import.meta.url), "utf8");
 const registry = JSON.parse(read("registry.json"));
@@ -428,6 +428,30 @@ test("--fetch carries over classified models that went v2-only, and refuses ones
   assert.equal(fresh.models["x/tts"], lab);
   assert.deepEqual(Object.keys(fresh.providers["x-plan"].models), ["tts"]);
   assert.throws(() => carryOverV2Only({ models: {}, providers: {} }, previous, ["x/gone"], v2), /not in the v2 API/);
+});
+
+test("mergeV2Hosts recovers v2-only provider hosts for hostless v1 models without clobbering existing v1 entries", () => {
+  const existing = { id: "x/other", name: "Other", canonical_model_id: "x/other" };
+  const fresh = {
+    models: { "google/veo-3.1": {}, "x/absent": {} },
+    providers: { openrouter: { id: "openrouter", name: "OpenRouter", models: { "x/other": existing } } },
+  };
+  const v2 = {
+    openrouter: {
+      name: "OpenRouter",
+      models: {
+        "google/veo-3.1": { name: "Veo 3.1", canonical_id: "google/veo-3.1" },
+        "x/other": { name: "Ignored", canonical_id: "x/other" },
+      },
+    },
+  };
+  assert.deepEqual(mergeV2Hosts(fresh, ["google/veo-3.1", "x/absent"], v2), ["google/veo-3.1"]);
+  assert.equal(fresh.providers.openrouter.models["x/other"], existing);
+  assert.deepEqual(fresh.providers.openrouter.models["google/veo-3.1"], {
+    id: "google/veo-3.1",
+    name: "Veo 3.1",
+    canonical_model_id: "google/veo-3.1",
+  });
 });
 
 test("the host fallback never picks a publisher ID that is classified incompatible", () => {

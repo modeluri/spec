@@ -5,7 +5,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { CLASSIFICATION, INCOMPATIBLE, SKIPPED, SPECIALS } from "./classification.mjs";
 import { URI_RE, parse } from "../cli/model-uri.mjs";
-import { DEFAULT_CATALOG_PATH, DEFAULT_META_PATH, carryOverV2Only, indexProvidersByCanonical, loadCatalog, loadMeta, loadSupplement, mergeSupplement, resolveNativeHosts } from "./catalog.mjs";
+import { DEFAULT_CATALOG_PATH, DEFAULT_META_PATH, carryOverV2Only, indexProvidersByCanonical, loadCatalog, loadMeta, loadSupplement, mergeSupplement, mergeV2Hosts, resolveNativeHosts } from "./catalog.mjs";
 import { checkLicenseConsistency } from "./licenses.mjs";
 
 const OUT_REGISTRY = new URL("../registry.json", import.meta.url);
@@ -42,6 +42,7 @@ if (!rawCatalog?.models || !rawCatalog?.providers) {
 }
 
 const supplement = ci < 0 ? await loadSupplement() : null;
+const incompatibleIds = new Set(INCOMPATIBLE.map((x) => x.id));
 
 let carriedOver = [];
 if (fetchMode) {
@@ -49,10 +50,24 @@ if (fetchMode) {
   const gone = CLASSIFICATION.map((x) => x.id).filter(
     (id) => !rawCatalog.models[id] && !Object.hasOwn(supplement?.models || {}, id),
   );
-  if (gone.length) {
+  const v1ByCanonical = indexProvidersByCanonical(rawCatalog);
+  const hostless = CLASSIFICATION.filter((item) => {
+    if (!rawCatalog.models[item.id] || item.former_native !== undefined) return false;
+    const pub = item.id.split("/")[0];
+    return Object.keys(resolveNativeHosts(rawCatalog, v1ByCanonical, item.id, pub, incompatibleIds)).length === 0;
+  }).map((item) => item.id);
+  if (gone.length || hostless.length) {
     const v2 = await (await fetch("https://models.dev/experimental/v2.0/api.json")).json();
-    carriedOver = carryOverV2Only(rawCatalog, previous, gone, v2);
-    console.warn(`carried over from the previous snapshot (v2-only upstream): ${carriedOver.join(", ")}`);
+    if (gone.length) {
+      carriedOver = carryOverV2Only(rawCatalog, previous, gone, v2);
+      console.warn(`carried over from the previous snapshot (v2-only upstream): ${carriedOver.join(", ")}`);
+    }
+    if (hostless.length) {
+      const v2Hosted = mergeV2Hosts(rawCatalog, hostless, v2);
+      if (v2Hosted.length) {
+        console.warn(`recovered v2-only hosts from the v2 API: ${v2Hosted.join(", ")}`);
+      }
+    }
   }
   // One value per line, so a snapshot refresh is a reviewable diff.
   await writeFile(DEFAULT_CATALOG_PATH, JSON.stringify(rawCatalog, null, 1) + "\n");
@@ -93,7 +108,6 @@ for (const [k, desc] of Object.entries(SPECIALS)) {
 
 const seenUris = new Set();
 const registeredPublisherNative = new Set();
-const incompatibleIds = new Set(INCOMPATIBLE.map((x) => x.id));
 const entries = CLASSIFICATION.map((item) => {
   const model = claimId(item.id, "registry");
   if (typeof item.uri !== "string" || item.uri.length > 128 || !URI_RE.test(item.uri)) {

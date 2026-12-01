@@ -1951,7 +1951,8 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/minimax/MiniMax-M2-Her.toml",
-    "current": true
+    "current": false,
+    "former_native": { "ofox": "minimax/m2-her" }
   },
   {
     "id": "minimax/MiniMax-M2",
@@ -2931,6 +2932,14 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "ovh/olala-mini-7a1b",
+    "uri": "model:ovh/text/light-open/6.8b-a1b:1.0",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B",
+    "current": true
+  },
+  {
     "id": "paddlepaddle/paddleocr-vl",
     "uri": "model:paddlepaddle/text/core-ocr-open:1",
     "license": "Apache-2.0",
@@ -3163,6 +3172,14 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "stepfun/step-5",
+    "uri": "model:stepfun/text/ultra:5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/742075b01647b23f6d732abbf74f9800f296ab9b/models/stepfun/step-5.toml",
+    "current": true
+  },
+  {
     "id": "swiss-ai/apertus-8b",
     "uri": "model:swiss-ai/text/core-open/8b:1",
     "license": "Apache-2.0",
@@ -3353,7 +3370,8 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/upstage/solar-pro2.toml",
-    "current": false
+    "current": false,
+    "former_native": { "upstage": "solar-pro2" }
   },
   {
     "id": "upstage/solar-pro3",
@@ -3361,7 +3379,8 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/upstage/solar-pro3.toml",
-    "current": false
+    "current": false,
+    "former_native": { "upstage": "solar-pro3" }
   },
   {
     "id": "upstage/solar-pro4",
@@ -5344,5 +5363,10 @@ export const SKIPPED = [
     "id": "tngtech/deepseek-tng-r1t2-chimera",
     "skip_reason": "third-party-derivation",
     "detail": "Third-party Assembly-of-Experts merge by TNG of DeepSeek R1-0528, R1 and V3-0324 (Hugging Face base_model: deepseek-ai/DeepSeek-R1-0528, deepseek-ai/DeepSeek-R1, deepseek-ai/DeepSeek-V3-0324; SPEC section 3.7)."
+  },
+  {
+    "id": "radixark/daisyrose-27b",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party RL post-train by RadixArk of Alibaba's Qwen3.8-27B (Hugging Face base_model: Qwen/Qwen3.8-27B; same text scope; SPEC section 3.7)."
   }
 ];

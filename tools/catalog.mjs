@@ -181,6 +181,33 @@ export function carryOverV2Only(fresh, previous, ids, v2) {
   return carried;
 }
 
+/**
+ * For classified models still present in `fresh.models` (v1) that lost all v1 provider listings
+ * while still served by v2-only providers in `v2` (e.g. OpenRouter video models), copy minimal
+ * provider model entries (with `canonical_model_id`) into `fresh.providers`. Returns recovered ids.
+ */
+export function mergeV2Hosts(fresh, ids, v2) {
+  const idSet = new Set(ids);
+  const recovered = new Set();
+  for (const [pid, prov] of Object.entries(v2 || {})) {
+    for (const [mid, m] of Object.entries(prov?.models || {})) {
+      const cid = m?.canonical_id;
+      if (!cid || !idSet.has(cid)) continue;
+      fresh.providers[pid] ??= { id: pid, name: prov.name || pid, models: {} };
+      fresh.providers[pid].models ??= {};
+      if (!fresh.providers[pid].models[mid]) {
+        fresh.providers[pid].models[mid] = {
+          id: mid,
+          name: m.name || mid,
+          canonical_model_id: cid,
+        };
+      }
+      recovered.add(cid);
+    }
+  }
+  return ids.filter((id) => recovered.has(id));
+}
+
 export function extractHfRepo(weights) {
   for (const w of weights || []) {
     const m = /^https:\/\/huggingface\.co\/([^/\s?#]+\/[^/\s?#]+?)(?:\.git)?\/?(?:[?#].*)?$/.exec(w?.url || "");
