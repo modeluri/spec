@@ -374,7 +374,6 @@ Tiers are assigned with the registry rule from the publishers' own descriptions 
 | GPT-6.1 Terra | `model:openai/text/light:6.1` | |
 | GPT-6 Luna | `model:openai/text/nano:6` | `high` and `max` stay empty |
 | Gemini 4 Carbon | `model:google/text/ultra:4` | "Our strongest reasoning model" |
-| Gemini 4 Argon | `model:google/text/max:4` | |
 | Gemini 4 Neon | `model:google/text/high:4` | Three Gemini 4 models share version `4`; the tier keeps them apart |
 | Gemini 4 Hydrogen | `model:google/text/core:4` | Built "for everyday coding and agentic workflows" |
 | Gemini 3.8 Flash | `model:google/text/light:3.8` | Older line, still on sale: it fills `light` |
