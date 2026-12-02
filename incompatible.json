@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "license": "CC0-1.0",
   "note": "Real models from https://models.dev that cannot be assigned a canonical model URI under SPEC.md v0.3.0 without bending the grammar or guessing unverifiable facts. A resolver never resolves entries from this file. See SPEC.md, section 5.1.",
   "entries": [
@@ -961,6 +961,15 @@
       "conflicts_with": "model:zhipuai/text/core-open:4.6",
       "detail": "Vision-input GLM-4.6V release with text output colliding on the model:zhipuai/text/core-open:4.6 slot held by glm-4.6.",
       "evidence": "https://huggingface.co/zai-org/GLM-4.6V"
+    },
+    {
+      "id": "zhipuai/glm-5.3-flashx",
+      "publisher": "zhipuai",
+      "name": "GLM-5.3-FlashX",
+      "reason": "parameter-split",
+      "conflicts_with": "model:zhipuai/text/light-open:5.3",
+      "detail": "High-speed serving tier of GLM-5.3-Flash (same zai-org/GLM-5.3-Flash weights) exposed as a separate model ID rather than a deployment parameter.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/ab07b625f13090b0f9c77d846d073b86796082d9/models/zhipuai/glm-5.3-flashx.toml"
     },
     {
       "id": "zhipuai/glm-5v-turbo",

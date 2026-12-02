@@ -97,6 +97,22 @@ export const CLASSIFICATION = [
     "former_native": { "alibaba": "qwen-omni-turbo" }
   },
   {
+    "id": "alibaba/qwen3.5-omni-plus",
+    "uri": "model:alibaba/omni/core:3.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/ab07b625f13090b0f9c77d846d073b86796082d9/models/alibaba/qwen3.5-omni-plus.toml",
+    "current": true
+  },
+  {
+    "id": "alibaba/qwen3.5-omni-flash",
+    "uri": "model:alibaba/omni/light:3.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/ab07b625f13090b0f9c77d846d073b86796082d9/models/alibaba/qwen3.5-omni-flash.toml",
+    "current": true
+  },
+  {
     "id": "alibaba/qwen3-reranker-8b",
     "uri": "model:alibaba/rerank/core-open/8b:3",
     "license": "Apache-2.0",
@@ -510,6 +526,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/amazon/nova-micro.toml",
+    "current": true
+  },
+  {
+    "id": "amazon/ergo-1.0",
+    "uri": "model:amazon/text/ultra-weights:1.0",
+    "license": "Amazon Ergo Open-Weights License",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/Amazon-FMR/Ergo",
     "current": true
   },
   {
@@ -1081,6 +1105,22 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "deepseek/deepseek-v3.1-terminus",
+    "uri": "model:deepseek/text/core-open:3.1.terminus",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus",
+    "current": false
+  },
+  {
+    "id": "deepseek/deepseek-v3.2-exp",
+    "uri": "model:deepseek/text/core-open:3.2.exp",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp",
+    "current": false
+  },
+  {
     "id": "deepseek/deepseek-v3",
     "uri": "model:deepseek/text/core-weights:3",
     "license": "DeepSeek Model License",
@@ -1614,6 +1654,14 @@ export const CLASSIFICATION = [
     "license": "MIT",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/inclusionAI/Ling-3.1-flash",
+    "current": false
+  },
+  {
+    "id": "inclusionai/ling-3.1-flash-1019",
+    "uri": "model:inclusionai/text/core-open:3.1.1019",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019",
     "current": true
   },
   {
@@ -2436,6 +2484,14 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "nvidia/riva-translate-4b-instruct-v2",
+    "uri": "model:nvidia/text/core-translate-weights:2",
+    "license": "NVIDIA Open Model License Agreement",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/nvidia/Riva-Translate-4B-Instruct-v2",
+    "current": true
+  },
+  {
     "id": "openai/gpt-image-1",
     "uri": "model:openai/image/core:1",
     "license": "proprietary",
@@ -2473,7 +2529,8 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/openai/gpt-5-image-mini.toml",
-    "current": true
+    "current": false,
+    "former_native": { "openrouter": "openai/gpt-5-image-mini" }
   },
   {
     "id": "openai/gpt-5-codex",
@@ -4816,6 +4873,15 @@ export const INCOMPATIBLE = [
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/zhipuai/glm-5v-turbo.toml"
   },
   {
+    "id": "zhipuai/glm-5.3-flashx",
+    "publisher": "zhipuai",
+    "name": "GLM-5.3-FlashX",
+    "reason": "parameter-split",
+    "conflicts_with": "model:zhipuai/text/light-open:5.3",
+    "detail": "High-speed serving tier of GLM-5.3-Flash (same zai-org/GLM-5.3-Flash weights) exposed as a separate model ID rather than a deployment parameter.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/ab07b625f13090b0f9c77d846d073b86796082d9/models/zhipuai/glm-5.3-flashx.toml"
+  },
+  {
     "id": "moonshotai/kimi-k3.1-pro-highspeed",
     "publisher": "moonshotai",
     "name": "Kimi K3.1 Pro Highspeed",
@@ -5368,5 +5434,25 @@ export const SKIPPED = [
     "id": "radixark/daisyrose-27b",
     "skip_reason": "third-party-derivation",
     "detail": "Third-party RL post-train by RadixArk of Alibaba's Qwen3.8-27B (Hugging Face base_model: Qwen/Qwen3.8-27B; same text scope; SPEC section 3.7)."
+  },
+  {
+    "id": "deepseek/deepseek-r1-distill-llama-70b",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party distillation by DeepSeek onto Meta Llama 3.3 70B Instruct base weights (SPEC section 3.7 and 5.1)."
+  },
+  {
+    "id": "nvidia/cosmos-reason2-8b",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party physical-reasoning fine-tune by NVIDIA of Alibaba's Qwen3-VL-8B-Instruct (Hugging Face base_model: Qwen/Qwen3-VL-8B-Instruct; same text scope; SPEC section 3.7)."
+  },
+  {
+    "id": "nvidia/ising-calibration-1.5-31b",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party vision-language fine-tune by NVIDIA of Google's Gemma 4 31B (Hugging Face base_model: google/gemma-4-31b; same text scope; SPEC section 3.7)."
+  },
+  {
+    "id": "nvidia/nemotron-3.5-bolt-e4b",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party post-train by NVIDIA of Google's Gemma 4 E4B IT (Hugging Face base_model: google/gemma-4-E4B-it; same text scope; SPEC section 3.7)."
   }
 ];

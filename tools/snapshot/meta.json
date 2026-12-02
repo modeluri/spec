@@ -1,7 +1,7 @@
 {
   "source": "https://models.dev/catalog.json?type=all",
-  "fetched_at": "2026-12-01",
-  "models_dev_commit": "742075b01647b23f6d732abbf74f9800f296ab9b",
+  "fetched_at": "2026-12-02",
+  "models_dev_commit": "ab07b625f13090b0f9c77d846d073b86796082d9",
   "carried_over_v2_only": [
     "xiaomi/mimo-v2.5-tts-voiceclone",
     "xiaomi/mimo-v2.5-tts-voicedesign",

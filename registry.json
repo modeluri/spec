@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -290,6 +290,28 @@
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/alibaba/qwen3.6-plus.toml",
       "current": false
+    },
+    {
+      "uri": "model:alibaba/omni/core:3.5",
+      "native": {
+        "alibaba": "qwen3.5-omni-plus"
+      },
+      "released": "2026-03-30",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/ab07b625f13090b0f9c77d846d073b86796082d9/models/alibaba/qwen3.5-omni-plus.toml",
+      "current": true
+    },
+    {
+      "uri": "model:alibaba/omni/light:3.5",
+      "native": {
+        "alibaba": "qwen3.5-omni-flash"
+      },
+      "released": "2026-03-30",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/ab07b625f13090b0f9c77d846d073b86796082d9/models/alibaba/qwen3.5-omni-flash.toml",
+      "current": true
     },
     {
       "uri": "model:alibaba/text/nano-open/0.8b:3.5",
@@ -722,6 +744,20 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct",
+      "current": true
+    },
+    {
+      "uri": "model:amazon/text/ultra-weights:1.0",
+      "native": {
+        "bedrock": "global.amazon.ergo-1.0",
+        "openrouter": "amazon/ergo-1.0",
+        "vercel": "amazon/ergo-1.0",
+        "huggingface": "Amazon-FMR/Ergo"
+      },
+      "released": "2026-12-01",
+      "license": "Amazon Ergo Open-Weights License",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/Amazon-FMR/Ergo",
       "current": true
     },
     {
@@ -1713,6 +1749,30 @@
       "current": true
     },
     {
+      "uri": "model:deepseek/text/core-open:3.2.exp",
+      "native": {
+        "openrouter": "deepseek/deepseek-v3.2-exp",
+        "huggingface": "deepseek-ai/DeepSeek-V3.2-Exp"
+      },
+      "released": "2025-09-29",
+      "license": "MIT",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp",
+      "current": false
+    },
+    {
+      "uri": "model:deepseek/text/core-open:3.1.terminus",
+      "native": {
+        "openrouter": "deepseek/deepseek-v3.1-terminus",
+        "huggingface": "deepseek-ai/DeepSeek-V3.1-Terminus"
+      },
+      "released": "2025-09-22",
+      "license": "MIT",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus",
+      "current": false
+    },
+    {
       "uri": "model:deepseek/text/core-open:3.1",
       "native": {
         "bedrock": "deepseek.v3-v1:0",
@@ -2285,7 +2345,6 @@
       "uri": "model:google/text/core:2.5",
       "native": {
         "google": "gemini-2.5-flash",
-        "openrouter": "google/gemini-2.5-flash",
         "vercel": "google/gemini-2.5-flash"
       },
       "released": "2025-06-17",
@@ -2298,7 +2357,6 @@
       "uri": "model:google/text/ultra:2.5",
       "native": {
         "google": "gemini-2.5-pro",
-        "openrouter": "google/gemini-2.5-pro",
         "vercel": "google/gemini-2.5-pro"
       },
       "released": "2025-06-17",
@@ -2500,13 +2558,24 @@
     {
       "uri": "model:inclusionai/text/core:3.2",
       "native": {
-        "inclusionai": "Ling-3.2-flash",
-        "openrouter": "inclusionai/ling-3.2-flash"
+        "inclusionai": "Ling-3.2-flash"
       },
       "released": "2026-11-05",
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/inclusionai/ling-3.2-flash.toml",
+      "current": true
+    },
+    {
+      "uri": "model:inclusionai/text/core-open:3.1.1019",
+      "native": {
+        "vercel": "inclusionai/ling-3.1-flash-1019",
+        "huggingface": "inclusionAI/Ling-3.1-flash-1019"
+      },
+      "released": "2026-10-30",
+      "license": "MIT",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019",
       "current": true
     },
     {
@@ -2521,7 +2590,7 @@
       "license": "MIT",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/inclusionAI/Ling-3.1-flash",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:inclusionai/text/core-medical:3.0",
@@ -3780,6 +3849,18 @@
       "current": true
     },
     {
+      "uri": "model:nvidia/text/core-translate-weights:2",
+      "native": {
+        "nvidia": "nvidia/riva-translate-4b-instruct-v2",
+        "huggingface": "nvidia/Riva-Translate-4B-Instruct-v2"
+      },
+      "released": "2026-07-27",
+      "license": "NVIDIA Open Model License Agreement",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/nvidia/Riva-Translate-4B-Instruct-v2",
+      "current": true
+    },
+    {
       "uri": "model:nvidia/text/ultra-weights:3",
       "native": {
         "nvidia": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -4223,8 +4304,7 @@
       "uri": "model:openai/image/core:1.5",
       "native": {
         "openai": "gpt-image-1.5",
-        "azure": "gpt-image-1.5",
-        "vercel": "openai/gpt-image-1.5"
+        "azure": "gpt-image-1.5"
       },
       "released": "2025-11-25",
       "license": "proprietary",
@@ -4311,14 +4391,15 @@
     },
     {
       "uri": "model:openai/image/light:5",
-      "native": {
+      "native": {},
+      "former_native": {
         "openrouter": "openai/gpt-5-image-mini"
       },
       "released": "2025-10-16",
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/openai/gpt-5-image-mini.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:openai/image/core:5",
@@ -5094,7 +5175,7 @@
         "openrouter": "stepfun/step-5",
         "vercel": "stepfun/step-5"
       },
-      "released": "2026-11-30",
+      "released": "2026-12-01",
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/742075b01647b23f6d732abbf74f9800f296ab9b/models/stepfun/step-5.toml",
@@ -5879,7 +5960,9 @@
     {
       "uri": "model:zhipuai/text/ultra:5.4",
       "native": {
-        "kenari": "glm-5-4"
+        "zhipuai": "glm-5.4",
+        "openrouter": "z-ai/glm-5.4",
+        "vercel": "zai/glm-5.4"
       },
       "released": "2026-11-23",
       "license": "proprietary",

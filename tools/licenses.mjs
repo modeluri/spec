@@ -83,6 +83,7 @@ const ALIASES = new Map([
   ["glm-5.3", "GLM-5.3 License"],
   ["timesfm-non-commercial-license-v1.0", "TimesFM Non-Commercial License v1.0"],
   ["moondream-model-license-1.0", "Moondream Model License 1.0"],
+  ["amazon-ergo-open-weight-license", "Amazon Ergo Open-Weights License"],
   ["proprietary", "proprietary"],
 ]);
 
