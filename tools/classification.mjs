@@ -1494,7 +1494,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/0da444719383739ca9d06adbcd429b508eac80d3/providers/google/models/gemini-4-argon.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "google/gemini-3.5-transcribe-live",

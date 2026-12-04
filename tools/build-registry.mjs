@@ -108,6 +108,7 @@ for (const [k, desc] of Object.entries(SPECIALS)) {
 
 const seenUris = new Set();
 const registeredPublisherNative = new Set();
+const deprecatedCurrent = [];
 const entries = CLASSIFICATION.map((item) => {
   const model = claimId(item.id, "registry");
   if (typeof item.uri !== "string" || item.uri.length > 128 || !URI_RE.test(item.uri)) {
@@ -165,6 +166,10 @@ const entries = CLASSIFICATION.map((item) => {
     }
   }
   if (native[g.publisher]) registeredPublisherNative.add(`${g.publisher}/${native[g.publisher]}`);
+  // A model its own publisher has deprecated is no longer the one a versionless URI should land on.
+  if (item.current && Object.values(catalog.providers?.[g.publisher]?.models ?? {}).some((m) => m.canonical_model_id === item.id && m.status === "deprecated")) {
+    deprecatedCurrent.push(item.id);
+  }
 
   return {
     uri: item.uri,
@@ -238,6 +243,10 @@ for (const item of SKIPPED) {
   if (!SKIP_REASONS.has(item.skip_reason)) {
     throw new Error(`[skipped] invalid skip_reason on ${item.id}: ${item.skip_reason}`);
   }
+}
+
+if (deprecatedCurrent.length) {
+  console.warn(`warning: deprecated by their publisher but still classified current (review each and set current: false): ${deprecatedCurrent.join(", ")}`);
 }
 
 const unaccounted = Object.keys(catalog.models).filter((id) => !seenModelIds.has(id));
