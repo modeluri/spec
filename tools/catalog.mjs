@@ -22,11 +22,13 @@ export const FIRST_PARTY_PROVIDERS = {
   stepfun: ["stepfun", "stepfun-ai"],
   xiaomi: ["xiaomi", "xiaomi-token-plan-ams", "xiaomi-token-plan-sgp", "xiaomi-token-plan-cn"],
   fireworks: ["fireworks-ai"],
+  subquadratic: ["subq"],
 };
 
 const BEDROCK_PREFIX_RE = /^(us|eu|au|jp|in|ca|apac|global|us-gov)\./;
 const OPENROUTER_VARIANT_RE = /:(free|nitro|extended|online|exacto)$/;
 const DATED_ID_RE = /-(?:\d{4}-\d{2}-\d{2}|\d{8})$/;
+const ROLLING_LATEST_RE = /-latest$/i;
 
 function pickBedrockId(ids) {
   const sorted = [...ids].sort((a, b) => a.length - b.length || a.localeCompare(b));
@@ -223,7 +225,13 @@ function pickFirstPartyMatch(catalog, pmap, canonicalId, publisher, slug) {
     if (hits?.length) {
       const exact = hits.find((h) => h.id === slug);
       if (exact) return { providerId: pid, ...exact };
-      const sorted = [...hits].sort((a, b) => a.id.length - b.id.length || a.id.localeCompare(b.id));
+      const direct = catalog.providers[pid]?.models?.[slug];
+      if (direct && !direct.canonical_model_id) {
+        return { providerId: pid, id: slug, model: direct };
+      }
+      const pinned = hits.filter((h) => !ROLLING_LATEST_RE.test(h.id));
+      const pool = pinned.length ? pinned : hits;
+      const sorted = [...pool].sort((a, b) => a.id.length - b.id.length || a.id.localeCompare(b.id));
       return { providerId: pid, ...sorted[0] };
     }
     const direct = catalog.providers[pid]?.models?.[slug];

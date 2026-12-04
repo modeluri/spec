@@ -461,6 +461,55 @@ test("the host fallback never picks a publisher ID that is classified incompatib
   assert.deepEqual(resolveNativeHosts(catalog, byCanonical, "unbiased/pareto-26.10", "unbiased"), { unbiased: "pareto" });
 });
 
+test("first-party lookup prefers an unlinked direct slug over a non-exact canonical hit", () => {
+  const catalog = {
+    models: {},
+    providers: {
+      google: {
+        models: {
+          "gemini-pro-latest": { canonical_model_id: "google/gemini-3.1-pro-preview" },
+          "gemini-3.1-pro-preview": {},
+        },
+      },
+    },
+  };
+  assert.deepEqual(
+    resolveNativeHosts(catalog, indexProvidersByCanonical(catalog), "google/gemini-3.1-pro-preview", "google"),
+    { google: "gemini-3.1-pro-preview" },
+  );
+
+  // If the direct slug is mapped to a different canonical model, keep the canonical hit.
+  catalog.providers.google.models["gemini-3.1-pro-preview"].canonical_model_id = "google/other-model";
+  assert.deepEqual(
+    resolveNativeHosts(catalog, indexProvidersByCanonical(catalog), "google/gemini-3.1-pro-preview", "google"),
+    { google: "gemini-pro-latest" },
+  );
+});
+
+test("first-party lookup prefers pinned IDs over shorter -latest rolling aliases", () => {
+  const catalog = {
+    models: {},
+    providers: {
+      acme: {
+        models: {
+          "foo-latest": { canonical_model_id: "acme/foo-v1" },
+          "foo-2026-01-01": { canonical_model_id: "acme/foo-v1" },
+        },
+      },
+    },
+  };
+  assert.deepEqual(
+    resolveNativeHosts(catalog, indexProvidersByCanonical(catalog), "acme/foo-v1", "acme"),
+    { acme: "foo-2026-01-01" },
+  );
+
+  delete catalog.providers.acme.models["foo-2026-01-01"];
+  assert.deepEqual(
+    resolveNativeHosts(catalog, indexProvidersByCanonical(catalog), "acme/foo-v1", "acme"),
+    { acme: "foo-latest" },
+  );
+});
+
 test("mergeSupplement adds local models without mutating upstream and rejects upstream duplicates", () => {
   const upstream = { models: { "a/m1": { id: "a/m1" } }, providers: {} };
   const merged = mergeSupplement(upstream, { models: { "b/m2": { id: "b/m2" } }, providers: {} });

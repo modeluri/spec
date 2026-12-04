@@ -2051,6 +2051,14 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "minimax/MiniMax-M4",
+    "uri": "model:minimax/text/ultra:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/f6e348b4f00caa59e589e99655edab456864851d/models/minimax/MiniMax-M4.toml",
+    "current": true
+  },
+  {
     "id": "mistral/mistral-embed",
     "uri": "model:mistral/embed/core:1",
     "license": "proprietary",
@@ -3234,6 +3242,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/742075b01647b23f6d732abbf74f9800f296ab9b/models/stepfun/step-5.toml",
+    "current": true
+  },
+  {
+    "id": "subquadratic/subq-savant-1.4",
+    "uri": "model:subquadratic/text/core:1.4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.subq.ai/using-the-api/models/#subq-savant-14",
     "current": true
   },
   {

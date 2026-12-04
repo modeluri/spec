@@ -238,7 +238,7 @@ model_list:
       api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/text/ultra:3.1"
     litellm_params:
-      model: "gemini/gemini-pro-latest"
+      model: "gemini/gemini-3.1-pro-preview"
       api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/text/light:3"
     litellm_params:
@@ -371,10 +371,6 @@ model_list:
   - model_name: "model:openai/text/ultra:5.2"
     litellm_params:
       model: "openai/gpt-5.2-pro"
-      api_key: os.environ/OPENAI_API_KEY
-  - model_name: "model:openai/image/core:1.5"
-    litellm_params:
-      model: "openai/gpt-image-1.5"
       api_key: os.environ/OPENAI_API_KEY
   - model_name: "model:openai/text/core:5.1"
     litellm_params:

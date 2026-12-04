@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -752,7 +752,8 @@
         "bedrock": "global.amazon.ergo-1.0",
         "openrouter": "amazon/ergo-1.0",
         "vercel": "amazon/ergo-1.0",
-        "huggingface": "Amazon-FMR/Ergo"
+        "huggingface": "Amazon-FMR/Ergo",
+        "ollama": "ergo"
       },
       "released": "2026-12-01",
       "license": "Amazon Ergo Open-Weights License",
@@ -1674,6 +1675,7 @@
     {
       "uri": "model:deepseek/text/light-open:4.1",
       "native": {
+        "vertex": "deepseek-ai/deepseek-v4.1-flash-maas",
         "azure": "deepseek-v4.1-flash",
         "openrouter": "deepseek/deepseek-v4.1-flash",
         "vercel": "deepseek/deepseek-v4.1-flash",
@@ -2211,7 +2213,7 @@
     {
       "uri": "model:google/text/ultra:3.1",
       "native": {
-        "google": "gemini-pro-latest",
+        "google": "gemini-3.1-pro-preview",
         "vertex": "gemini-3.1-pro-preview",
         "openrouter": "google/gemini-3.1-pro-preview",
         "vercel": "google/gemini-3.1-pro-preview"
@@ -3129,6 +3131,19 @@
       "current": true
     },
     {
+      "uri": "model:minimax/text/ultra:4",
+      "native": {
+        "minimax": "MiniMax-M4",
+        "openrouter": "minimax/minimax-m4",
+        "vercel": "minimax/minimax-m4"
+      },
+      "released": "2026-12-03",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/f6e348b4f00caa59e589e99655edab456864851d/models/minimax/MiniMax-M4.toml",
+      "current": true
+    },
+    {
       "uri": "model:minimax/text/light-weights:3.1",
       "native": {
         "minimax": "MiniMax-M3.1-Flash",
@@ -3690,7 +3705,6 @@
     {
       "uri": "model:moonshotai/text/core-weights:2.0905",
       "native": {
-        "openrouter": "moonshotai/kimi-k2-0905",
         "huggingface": "moonshotai/Kimi-K2-Instruct-0905"
       },
       "released": "2025-09-05",
@@ -4303,7 +4317,6 @@
     {
       "uri": "model:openai/image/core:1.5",
       "native": {
-        "openai": "gpt-image-1.5",
         "azure": "gpt-image-1.5"
       },
       "released": "2025-11-25",
@@ -5173,7 +5186,8 @@
       "native": {
         "stepfun": "step-5",
         "openrouter": "stepfun/step-5",
-        "vercel": "stepfun/step-5"
+        "vercel": "stepfun/step-5",
+        "together": "stepfun-ai/Step-5"
       },
       "released": "2026-12-01",
       "license": "proprietary",
@@ -5230,6 +5244,18 @@
       "current": true
     },
     {
+      "uri": "model:subquadratic/text/core:1.4",
+      "native": {
+        "subquadratic": "subq-savant-1.4",
+        "vercel": "subquadratic/subq-savant-1.4"
+      },
+      "released": "2026-12-02",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.subq.ai/using-the-api/models/#subq-savant-14",
+      "current": true
+    },
+    {
       "uri": "model:swiss-ai/text/core-open/8b:1.5",
       "native": {
         "huggingface": "swiss-ai/Apertus-v1.5-8B"
@@ -5276,6 +5302,7 @@
     {
       "uri": "model:tencent/text/core-translate-open/1.8b:3",
       "native": {
+        "tencent": "hy-mt3-lite",
         "huggingface": "tencent/Hy-MT3-1.8B"
       },
       "released": "2026-11-24",
@@ -5287,6 +5314,7 @@
     {
       "uri": "model:tencent/text/core-translate-open/30b-a3b:3",
       "native": {
+        "tencent": "hy-mt3-pro",
         "huggingface": "tencent/Hy-MT3-30B-A3B"
       },
       "released": "2026-11-24",
@@ -5298,6 +5326,7 @@
     {
       "uri": "model:tencent/text/core-translate-open/7b:3",
       "native": {
+        "tencent": "hy-mt3-plus",
         "huggingface": "tencent/Hy-MT3-7B"
       },
       "released": "2026-11-24",
@@ -5506,8 +5535,7 @@
     {
       "uri": "model:upstage/text/light:4",
       "native": {
-        "upstage": "solar-mini4",
-        "openrouter": "upstage/solar-mini4"
+        "upstage": "solar-mini4"
       },
       "released": "2026-09-22",
       "license": "proprietary",
@@ -5962,7 +5990,8 @@
       "native": {
         "zhipuai": "glm-5.4",
         "openrouter": "z-ai/glm-5.4",
-        "vercel": "zai/glm-5.4"
+        "vercel": "zai/glm-5.4",
+        "ollama": "glm-5.4"
       },
       "released": "2026-11-23",
       "license": "proprietary",
