@@ -1230,7 +1230,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-3.1-flash-image.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "google/gemini-3.1-flash-lite-image",
@@ -1518,7 +1518,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-3.1-flash-tts-preview.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "google/gemini-2.5-pro-tts",
@@ -2080,7 +2080,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/mistral/codestral-2508.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "mistral/mistral-small-2603",
@@ -2225,7 +2225,7 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512",
-    "current": true
+    "current": false
   },
   {
     "id": "mistral/mistral-large-2407",
@@ -2297,7 +2297,7 @@ export const CLASSIFICATION = [
     "license": "Modified MIT",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
-    "current": true
+    "current": false
   },
   {
     "id": "moonshotai/kimi-k2.8-preview",
@@ -2337,7 +2337,7 @@ export const CLASSIFICATION = [
     "license": "Modified MIT",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/moonshotai/Kimi-K2.6",
-    "current": true
+    "current": false
   },
   {
     "id": "moonshotai/kimi-k3.1-pro",
@@ -2521,7 +2521,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/openai/gpt-image-2.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "openai/gpt-5-image",
@@ -2834,7 +2834,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/openai/gpt-5.6-cyber.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "openai/gpt-5-pro",
@@ -3394,7 +3394,7 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/thinkingmachines/Inkling",
-    "current": true
+    "current": false
   },
   {
     "id": "typesafe/jev-1.13.0",

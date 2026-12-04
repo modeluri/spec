@@ -166,7 +166,6 @@ const entries = CLASSIFICATION.map((item) => {
     }
   }
   if (native[g.publisher]) registeredPublisherNative.add(`${g.publisher}/${native[g.publisher]}`);
-  // A model its own publisher has deprecated is no longer the one a versionless URI should land on.
   if (item.current && Object.values(catalog.providers?.[g.publisher]?.models ?? {}).some((m) => m.canonical_model_id === item.id && m.status === "deprecated")) {
     deprecatedCurrent.push(item.id);
   }
@@ -245,8 +244,9 @@ for (const item of SKIPPED) {
   }
 }
 
+// SPEC.md section 5: a release its publisher has deprecated no longer holds its slot.
 if (deprecatedCurrent.length) {
-  console.warn(`warning: deprecated by their publisher but still classified current (review each and set current: false): ${deprecatedCurrent.join(", ")}`);
+  throw new Error(`deprecated by their publisher but classified current (set current: false): ${deprecatedCurrent.join(", ")}`);
 }
 
 const unaccounted = Object.keys(catalog.models).filter((id) => !seenModelIds.has(id));

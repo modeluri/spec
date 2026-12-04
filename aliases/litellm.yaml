@@ -136,10 +136,6 @@ model_list:
     litellm_params:
       model: "gemini/gemini-3.5-live-translate-preview"
       api_key: os.environ/GEMINI_API_KEY
-  - model_name: "model:google/image/core"
-    litellm_params:
-      model: "gemini/gemini-3.1-flash-image"
-      api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/image/core:3.1"
     litellm_params:
       model: "gemini/gemini-3.1-flash-image"
@@ -183,10 +179,6 @@ model_list:
   - model_name: "model:google/text/ultra-research:2026.04"
     litellm_params:
       model: "gemini/deep-research-max-preview-04-2026"
-      api_key: os.environ/GEMINI_API_KEY
-  - model_name: "model:google/tts/core"
-    litellm_params:
-      model: "gemini/gemini-3.1-flash-tts-preview"
       api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/tts/core:3.1"
     litellm_params:
@@ -304,10 +296,6 @@ model_list:
     litellm_params:
       model: "openai/gpt-6-astra"
       api_key: os.environ/OPENAI_API_KEY
-  - model_name: "model:openai/text/ultra-restricted"
-    litellm_params:
-      model: "openai/gpt-daybreak-red-latest"
-      api_key: os.environ/OPENAI_API_KEY
   - model_name: "model:openai/text/ultra-restricted:5.6"
     litellm_params:
       model: "openai/gpt-daybreak-red-latest"
@@ -331,10 +319,6 @@ model_list:
   - model_name: "model:openai/text/ultra:5.5"
     litellm_params:
       model: "openai/gpt-5.5-pro"
-      api_key: os.environ/OPENAI_API_KEY
-  - model_name: "model:openai/image/core"
-    litellm_params:
-      model: "openai/gpt-image-2"
       api_key: os.environ/OPENAI_API_KEY
   - model_name: "model:openai/image/core:2"
     litellm_params:

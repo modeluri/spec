@@ -263,7 +263,7 @@ Each entry holds:
 - `license`: `"proprietary"` for closed models (no weights suffix); a canonical SPDX identifier of an unmodified OSI-approved licence for `-open` models; or an SPDX identifier / the publisher's exact licence name for `-weights` models. It justifies the `weights` suffix.
 - `tier_source`: `publisher` if the tier is declared, `registry` if it is assigned with the rule in section 3.2.
 - `evidence`: a link to the price list, model card or announcement that justifies the tier.
-- `current`: `true` if the model is on sale and holds its slot, so that a model URI without a version resolves to it. At most one entry per slot is current. A pinned URI resolves to any entry, current or not. A withdrawn release keeps its entry with `current: false`, so its pinned URI still answers and the resolver says that no host serves it.
+- `current`: `true` if the model is on sale and holds its slot, so that a model URI without a version resolves to it. At most one entry per slot is current. A release its publisher has deprecated no longer holds its slot, even while it stays on sale: it is not current, and if no other release takes the slot the rung has no current model. A pinned URI resolves to any entry, current or not. A withdrawn release keeps its entry with `current: false`, so its pinned URI still answers and the resolver says that no host serves it.
 
 Example entry:
 
@@ -385,7 +385,7 @@ Tiers are assigned with the registry rule from the publishers' own descriptions 
 | Claude Sonnet 5.5 on Bedrock | `model:anthropic/text/core:5.5@bedrock` | Publisher and host are separate |
 | A government-only edition | `model:example/text/core-gov:2.0` | Access reserved to government bodies |
 | A model used inside its publisher | `model:example/text/ultra-internal:3.0` | Not released |
-| Mistral Codestral, current | `model:mistral/text/core-code` | Specialisation, no version |
+| Mistral Codestral 25.08 | `model:mistral/text/core-code:25.08` | Specialisation (`code`) |
 | Meta Llama Guard 4, 12B | `model:meta/text/core-guard-weights/12b:4@local` | Safety guardrail (`guard`) |
 | LightOnOCR 3, 0.8B | `model:lightonai/text/core-ocr-open/0.8b:3@local` | Document OCR (`ocr`) |
 | Cohere North Small Translate 1.0 | `model:cohere/text/light-translate-weights:1.0` | Dedicated translation (`translate`), non-commercial licence (`weights`) |
