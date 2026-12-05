@@ -5079,6 +5079,206 @@ export const CLASSIFICATION = [
     "evidence": "https://docs.z.ai/guides/audio/glm-asr-2512",
     "current": true
   },
+  {
+    "id": "alibaba/gte-large-en-v1.5",
+    "uri": "model:alibaba/embed/core-open/0.4b:1.5",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/Alibaba-NLP/gte-large-en-v1.5",
+    "current": true
+  },
+  {
+    "id": "alibaba/qwen3-embedding-4b",
+    "uri": "model:alibaba/embed/core-open/4b:3",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/Qwen/Qwen3-Embedding-4B",
+    "current": true
+  },
+  {
+    "id": "alibaba/qwen3-embedding-0.6b",
+    "uri": "model:alibaba/embed/core-open/0.6b:3",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B",
+    "current": true
+  },
+  {
+    "id": "alibaba/qwen3-reranker-0.6b",
+    "uri": "model:alibaba/rerank/core-open/0.6b:3",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/Qwen/Qwen3-Reranker-0.6B",
+    "current": true
+  },
+  {
+    "id": "alibaba/qwen-image",
+    "uri": "model:alibaba/image/core-open/20b:1",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/Qwen/Qwen-Image",
+    "current": true
+  },
+  {
+    "id": "alibaba/qwen-image-3.0",
+    "uri": "model:alibaba/image/core:3.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/alibaba/qwen-image-3.0.toml",
+    "current": true
+  },
+  {
+    "id": "alibaba/qwen-image-3.0-pro",
+    "uri": "model:alibaba/image/high:3.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/alibaba/qwen-image-3.0-pro.toml",
+    "current": false
+  },
+  {
+    "id": "baai/bge-large-en-v1.5",
+    "uri": "model:baai/embed/core-open/0.3b:1.5",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/BAAI/bge-large-en-v1.5",
+    "current": true
+  },
+  {
+    "id": "baai/bge-base-en-v1.5",
+    "uri": "model:baai/embed/core-open/0.1b:1.5",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/BAAI/bge-base-en-v1.5",
+    "current": true
+  },
+  {
+    "id": "baai/bge-small-en-v1.5",
+    "uri": "model:baai/embed/core-open/0.03b:1.5",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/BAAI/bge-small-en-v1.5",
+    "current": true
+  },
+  {
+    "id": "baai/bge-en-icl",
+    "uri": "model:baai/embed/core-open/7b:icl",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/BAAI/bge-en-icl",
+    "current": true
+  },
+  {
+    "id": "bytedance-seed/seedance-1.0-pro",
+    "uri": "model:bytedance-seed/video/core:1.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://seed.bytedance.com/en/blog/tech-report-of-seedance-1-0-is-now-publicly-available",
+    "current": false
+  },
+  {
+    "id": "bytedance-seed/seedance-1.0-pro-fast",
+    "uri": "model:bytedance-seed/video/light:1.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/bytedance-seed/seedance-1.0-pro-fast.toml",
+    "current": false
+  },
+  {
+    "id": "bytedance-seed/seedance-1.5-pro",
+    "uri": "model:bytedance-seed/video/core:1.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://seed.bytedance.com/en/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro",
+    "current": false
+  },
+  {
+    "id": "bytedance-seed/seedance-2.0-fast",
+    "uri": "model:bytedance-seed/video/light:2.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://seed.bytedance.com/en/blog/seedance-2-0-official-launch",
+    "current": false
+  },
+  {
+    "id": "bytedance-seed/seedance-2.0-mini",
+    "uri": "model:bytedance-seed/video/nano:2.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/bytedance-seed/seedance-2.0-mini.toml",
+    "current": true
+  },
+  {
+    "id": "minimax/MiniMax-H3-Highspeed",
+    "uri": "model:minimax/video/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/minimax/MiniMax-H3-Highspeed.toml",
+    "current": true
+  },
+  {
+    "id": "minimax/MiniMax-H3-Lite",
+    "uri": "model:minimax/video/light:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/minimax/MiniMax-H3-Lite.toml",
+    "current": true
+  },
+  {
+    "id": "minimax/MiniMax-Hailuo-2.3",
+    "uri": "model:minimax/video/core:2.3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/minimax/MiniMax-Hailuo-2.3.toml",
+    "current": false
+  },
+  {
+    "id": "minimax/MiniMax-Hailuo-2.3-Fast",
+    "uri": "model:minimax/video/light:2.3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/minimax/MiniMax-Hailuo-2.3-Fast.toml",
+    "current": false
+  },
+  {
+    "id": "minimax/MiniMax-Hailuo-02",
+    "uri": "model:minimax/video/core:02",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/minimax/MiniMax-Hailuo-02.toml",
+    "current": false
+  },
+  {
+    "id": "mistral/mistral-moderation-2603",
+    "uri": "model:mistral/text/core-guard:26.03",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/mistral/mistral-moderation-2603.toml",
+    "current": true
+  },
+  {
+    "id": "mistral/mistral-ocr-4-1",
+    "uri": "model:mistral/text/core-ocr:4.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/mistral/mistral-ocr-4-1.toml",
+    "current": true
+  },
+  {
+    "id": "mistral/mistral-ocr-2512",
+    "uri": "model:mistral/text/core-ocr:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/mistral/mistral-ocr-2512.toml",
+    "current": false
+  },
+  {
+    "id": "xai/grok-imagine-video",
+    "uri": "model:xai/video/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/xai/grok-imagine-video.toml",
+    "current": false
+  },
 ];
 
 export const INCOMPATIBLE = [
@@ -6389,6 +6589,49 @@ export const INCOMPATIBLE = [
     "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
     "evidence": "https://cloud.tencent.com/document/product/1823/133515"
   },
+  {
+    "id": "alibaba/text-embedding-v4",
+    "publisher": "alibaba",
+    "name": "text-embedding-v4",
+    "reason": "slot-collision",
+    "conflicts_with": "model:alibaba/embed/core",
+    "detail": "Model Studio's text-embedding-vN API line runs in parallel to the Qwen3.x text embeddings that hold the closed `embed/core` slot; its version numbers overlap theirs.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/alibaba/text-embedding-v4.toml"
+  },
+  {
+    "id": "alibaba/text-embedding-v3",
+    "publisher": "alibaba",
+    "name": "text-embedding-v3",
+    "reason": "slot-collision",
+    "conflicts_with": "model:alibaba/embed/core",
+    "detail": "Model Studio's text-embedding-vN API line runs in parallel to the Qwen3.x text embeddings that hold the closed `embed/core` slot; its version numbers overlap theirs.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/alibaba/text-embedding-v3.toml"
+  },
+  {
+    "id": "zhipuai/cogview-4",
+    "publisher": "zhipuai",
+    "name": "CogView-4",
+    "reason": "slot-collision",
+    "conflicts_with": "model:zhipuai/image/core-open",
+    "detail": "Predecessor CogView family of Zhipu's open image line, now held by GLM-Image; CogView's version 4 would overlap GLM-Image's numbering.",
+    "evidence": "https://huggingface.co/zai-org/CogView4-6B"
+  },
+  {
+    "id": "alibaba/z-image-turbo",
+    "publisher": "alibaba",
+    "name": "Z-Image-Turbo",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"
+  },
+  {
+    "id": "zhipuai/glm-ocr",
+    "publisher": "zhipuai",
+    "name": "GLM-OCR",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/zai-org/GLM-OCR"
+  },
 ];
 
 export const SKIPPED = [
@@ -6896,5 +7139,10 @@ export const SKIPPED = [
     "id": "nvidia/nemotron-3.5-bolt-e4b",
     "skip_reason": "third-party-derivation",
     "detail": "Third-party post-train by NVIDIA of Google's Gemma 4 E4B IT (Hugging Face base_model: google/gemma-4-E4B-it; same text scope; SPEC section 3.7)."
+  },
+  {
+    "id": "alibaba/qwen4-max-preview",
+    "skip_reason": "snapshot-duplicate",
+    "detail": "Superseded and deprecated pre-release preview snapshot of Qwen4 Max (model:alibaba/text/ultra:4)."
   }
 ];

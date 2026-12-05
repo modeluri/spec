@@ -636,3 +636,7 @@ model_list:
     litellm_params:
       model: "xai/grok-imagine-image"
       api_key: os.environ/XAI_API_KEY
+  - model_name: "model:xai/video/core:1"
+    litellm_params:
+      model: "xai/grok-imagine-video"
+      api_key: os.environ/XAI_API_KEY

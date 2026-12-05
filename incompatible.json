@@ -187,6 +187,24 @@
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/alibaba/qwq-plus.toml"
     },
     {
+      "id": "alibaba/text-embedding-v3",
+      "publisher": "alibaba",
+      "name": "text-embedding-v3",
+      "reason": "slot-collision",
+      "conflicts_with": "model:alibaba/embed/core",
+      "detail": "Model Studio's text-embedding-vN API line runs in parallel to the Qwen3.x text embeddings that hold the closed `embed/core` slot; its version numbers overlap theirs.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/alibaba/text-embedding-v3.toml"
+    },
+    {
+      "id": "alibaba/text-embedding-v4",
+      "publisher": "alibaba",
+      "name": "text-embedding-v4",
+      "reason": "slot-collision",
+      "conflicts_with": "model:alibaba/embed/core",
+      "detail": "Model Studio's text-embedding-vN API line runs in parallel to the Qwen3.x text embeddings that hold the closed `embed/core` slot; its version numbers overlap theirs.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/alibaba/text-embedding-v4.toml"
+    },
+    {
       "id": "alibaba/tongyi-embedding-vision-flash",
       "publisher": "alibaba",
       "name": "Tongyi Embedding-Vision-Flash",
@@ -203,6 +221,14 @@
       "conflicts_with": "model:alibaba/embed/core",
       "detail": "Unversioned parallel multimodal embedding family collides on Alibaba's closed `embed` lineup held by Qwen3.7 Text Embedding.",
       "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    },
+    {
+      "id": "alibaba/z-image-turbo",
+      "publisher": "alibaba",
+      "name": "Z-Image-Turbo",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"
     },
     {
       "id": "amazon/titan-embed-image-v1",
@@ -1276,6 +1302,15 @@
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/xiaomi/mimo-v2.6-pro-ultraspeed.toml"
     },
     {
+      "id": "zhipuai/cogview-4",
+      "publisher": "zhipuai",
+      "name": "CogView-4",
+      "reason": "slot-collision",
+      "conflicts_with": "model:zhipuai/image/core-open",
+      "detail": "Predecessor CogView family of Zhipu's open image line, now held by GLM-Image; CogView's version 4 would overlap GLM-Image's numbering.",
+      "evidence": "https://huggingface.co/zai-org/CogView4-6B"
+    },
+    {
       "id": "zhipuai/glm-4.5v",
       "publisher": "zhipuai",
       "name": "GLM-4.5V",
@@ -1310,6 +1345,14 @@
       "conflicts_with": "model:zhipuai/text/core:5",
       "detail": "Closed vision-input GLM-5V-Turbo variant with text output colliding on the model:zhipuai/text/core:5 slot held by glm-5-turbo.",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/zhipuai/glm-5v-turbo.toml"
+    },
+    {
+      "id": "zhipuai/glm-ocr",
+      "publisher": "zhipuai",
+      "name": "GLM-OCR",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/zai-org/GLM-OCR"
     }
   ]
 }

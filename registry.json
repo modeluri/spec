@@ -280,6 +280,30 @@
       "current": true
     },
     {
+      "uri": "model:alibaba/image/core:3.0",
+      "native": {
+        "alibaba": "qwen-image-3.0",
+        "openrouter": "qwen/qwen-image-3"
+      },
+      "released": "2026-08-05",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/alibaba/qwen-image-3.0.toml",
+      "current": true
+    },
+    {
+      "uri": "model:alibaba/image/high:3.0",
+      "native": {
+        "alibaba": "qwen-image-3.0-pro",
+        "openrouter": "qwen/qwen-image-3-pro"
+      },
+      "released": "2026-08-05",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/alibaba/qwen-image-3.0-pro.toml",
+      "current": false
+    },
+    {
       "uri": "model:alibaba/text/ultra:3.8",
       "native": {
         "alibaba": "qwen3.8-max",
@@ -724,6 +748,17 @@
       "current": false
     },
     {
+      "uri": "model:alibaba/image/core-open/20b:1",
+      "native": {
+        "inferencecoop": "regolo/qwen-image"
+      },
+      "released": "2025-08-19",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/Qwen/Qwen-Image",
+      "current": true
+    },
+    {
       "uri": "model:alibaba/text/light-code-open/30b-a3b:3",
       "native": {
         "bedrock": "qwen.qwen3-coder-30b-a3b-v1:0",
@@ -812,6 +847,33 @@
       "current": true
     },
     {
+      "uri": "model:alibaba/embed/core-open/0.6b:3",
+      "native": {
+        "vercel": "alibaba/qwen3-embedding-0.6b",
+        "huggingface": "Qwen/Qwen3-Embedding-0.6B",
+        "deepinfra": "Qwen/Qwen3-Embedding-0.6B"
+      },
+      "released": "2025-06-05",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B",
+      "current": true
+    },
+    {
+      "uri": "model:alibaba/embed/core-open/4b:3",
+      "native": {
+        "openrouter": "qwen/qwen3-embedding-4b",
+        "vercel": "alibaba/qwen3-embedding-4b",
+        "huggingface": "Qwen/Qwen3-Embedding-4B",
+        "deepinfra": "Qwen/Qwen3-Embedding-4B"
+      },
+      "released": "2025-06-05",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/Qwen/Qwen3-Embedding-4B",
+      "current": true
+    },
+    {
       "uri": "model:alibaba/embed/core-open/8b:3",
       "native": {
         "openrouter": "qwen/qwen3-embedding-8b",
@@ -824,6 +886,17 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/Qwen/Qwen3-Embedding-8B",
+      "current": true
+    },
+    {
+      "uri": "model:alibaba/rerank/core-open/0.6b:3",
+      "native": {
+        "openrouter": "qwen/qwen3-reranker-0.6b"
+      },
+      "released": "2025-06-05",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/Qwen/Qwen3-Reranker-0.6B",
       "current": true
     },
     {
@@ -960,6 +1033,17 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct",
+      "current": true
+    },
+    {
+      "uri": "model:alibaba/embed/core-open/0.4b:1.5",
+      "native": {
+        "databricks": "databricks-gte-large-en"
+      },
+      "released": "2024-04-20",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/Alibaba-NLP/gte-large-en-v1.5",
       "current": true
     },
     {
@@ -1442,6 +1526,18 @@
       "current": true
     },
     {
+      "uri": "model:baai/embed/core-open/7b:icl",
+      "native": {
+        "huggingface": "BAAI/bge-en-icl",
+        "deepinfra": "BAAI/bge-en-icl"
+      },
+      "released": "2024-07-25",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/BAAI/bge-en-icl",
+      "current": true
+    },
+    {
       "uri": "model:baai/embed/high-weights:gemma2",
       "native": {
         "huggingface": "BAAI/bge-multilingual-gemma2"
@@ -1474,6 +1570,44 @@
       "license": "MIT",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/BAAI/bge-m3",
+      "current": true
+    },
+    {
+      "uri": "model:baai/embed/core-open/0.03b:1.5",
+      "native": {
+        "fireworks": "BAAI/bge-small-en-v1.5"
+      },
+      "released": "2023-09-12",
+      "license": "MIT",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/BAAI/bge-small-en-v1.5",
+      "current": true
+    },
+    {
+      "uri": "model:baai/embed/core-open/0.1b:1.5",
+      "native": {
+        "openrouter": "baai/bge-base-en-v1.5",
+        "huggingface": "BAAI/bge-base-en-v1.5",
+        "deepinfra": "BAAI/bge-base-en-v1.5",
+        "fireworks": "BAAI/bge-base-en-v1.5"
+      },
+      "released": "2023-09-12",
+      "license": "MIT",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/BAAI/bge-base-en-v1.5",
+      "current": true
+    },
+    {
+      "uri": "model:baai/embed/core-open/0.3b:1.5",
+      "native": {
+        "openrouter": "baai/bge-large-en-v1.5",
+        "huggingface": "BAAI/bge-large-en-v1.5",
+        "deepinfra": "BAAI/bge-large-en-v1.5"
+      },
+      "released": "2023-09-12",
+      "license": "MIT",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/BAAI/bge-large-en-v1.5",
       "current": true
     },
     {
@@ -1770,6 +1904,18 @@
       "current": true
     },
     {
+      "uri": "model:bytedance-seed/video/nano:2.0",
+      "native": {
+        "bytedance-seed": "doubao-seedance-2-0-mini-260615",
+        "openrouter": "bytedance/seedance-2.0-mini"
+      },
+      "released": "2026-06-15",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/bytedance-seed/seedance-2.0-mini.toml",
+      "current": true
+    },
+    {
       "uri": "model:bytedance-seed/text/core-code:2.0",
       "native": {
         "deepinfra": "ByteDance/Seed-2.0-code"
@@ -1841,6 +1987,18 @@
       "current": false
     },
     {
+      "uri": "model:bytedance-seed/video/light:2.0",
+      "native": {
+        "bytedance-seed": "doubao-seedance-2-0-fast-260128",
+        "openrouter": "bytedance/seedance-2.0-fast"
+      },
+      "released": "2026-02-12",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://seed.bytedance.com/en/blog/seedance-2-0-official-launch",
+      "current": false
+    },
+    {
       "uri": "model:bytedance-seed/text/core:1.8",
       "native": {
         "zenmux": "bytedance/doubao-seed-1.8"
@@ -1852,6 +2010,17 @@
       "current": false
     },
     {
+      "uri": "model:bytedance-seed/video/core:1.5",
+      "native": {
+        "cloudflareaigateway": "bytedance/seedance-1.5-pro"
+      },
+      "released": "2025-12-16",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://seed.bytedance.com/en/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro",
+      "current": false
+    },
+    {
       "uri": "model:bytedance-seed/image/core:4.5",
       "native": {
         "openrouter": "bytedance-seed/seedream-4.5"
@@ -1860,6 +2029,17 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://www.byteplus.com/en/blog/seedream4-5",
+      "current": false
+    },
+    {
+      "uri": "model:bytedance-seed/video/light:1.0",
+      "native": {
+        "vercel": "bytedance/seedance-v1.0-pro-fast"
+      },
+      "released": "2025-10-24",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/bytedance-seed/seedance-1.0-pro-fast.toml",
       "current": false
     },
     {
@@ -1905,6 +2085,17 @@
       "tier_source": "registry",
       "evidence": "https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct",
       "current": true
+    },
+    {
+      "uri": "model:bytedance-seed/video/core:1.0",
+      "native": {
+        "vercel": "bytedance/seedance-v1.0-pro"
+      },
+      "released": "2025-06-11",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://seed.bytedance.com/en/blog/tech-report-of-seedance-1-0-is-now-publicly-available",
+      "current": false
     },
     {
       "uri": "model:bytedance-seed/embed/core:1.6",
@@ -4183,6 +4374,28 @@
       "current": true
     },
     {
+      "uri": "model:minimax/video/core:3",
+      "native": {
+        "minimax": "MiniMax-H3-Highspeed"
+      },
+      "released": "2026-07-31",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/minimax/MiniMax-H3-Highspeed.toml",
+      "current": true
+    },
+    {
+      "uri": "model:minimax/video/light:3",
+      "native": {
+        "minimax": "MiniMax-H3-Lite"
+      },
+      "released": "2026-07-31",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/minimax/MiniMax-H3-Lite.toml",
+      "current": true
+    },
+    {
       "uri": "model:minimax/text/core-weights:3",
       "native": {
         "minimax": "MiniMax-M3",
@@ -4287,6 +4500,29 @@
       "current": false
     },
     {
+      "uri": "model:minimax/video/core:2.3",
+      "native": {
+        "minimax": "MiniMax-Hailuo-2.3",
+        "openrouter": "minimax/hailuo-2.3"
+      },
+      "released": "2025-10-28",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/minimax/MiniMax-Hailuo-2.3.toml",
+      "current": false
+    },
+    {
+      "uri": "model:minimax/video/light:2.3",
+      "native": {
+        "minimax": "MiniMax-Hailuo-2.3-Fast"
+      },
+      "released": "2025-10-28",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/minimax/MiniMax-Hailuo-2.3-Fast.toml",
+      "current": false
+    },
+    {
       "uri": "model:minimax/text/core-weights:2",
       "native": {
         "minimax": "MiniMax-M2",
@@ -4297,6 +4533,17 @@
       "license": "Modified MIT",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/MiniMaxAI/MiniMax-M2",
+      "current": false
+    },
+    {
+      "uri": "model:minimax/video/core:02",
+      "native": {
+        "minimax": "MiniMax-Hailuo-02"
+      },
+      "released": "2025-06-18",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/minimax/MiniMax-Hailuo-02.toml",
       "current": false
     },
     {
@@ -4409,6 +4656,17 @@
       "current": true
     },
     {
+      "uri": "model:mistral/text/core-ocr:4.1",
+      "native": {
+        "mistral": "mistral-ocr-4-1"
+      },
+      "released": "2026-07-16",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/mistral/mistral-ocr-4-1.toml",
+      "current": true
+    },
+    {
       "uri": "model:mistral/text/high:3.5",
       "native": {
         "openrouter": "mistralai/mistral-medium-3-5",
@@ -4446,6 +4704,17 @@
       "current": true
     },
     {
+      "uri": "model:mistral/text/core-guard:26.03",
+      "native": {
+        "mistral": "mistral-moderation-2603"
+      },
+      "released": "2026-03-01",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/mistral/mistral-moderation-2603.toml",
+      "current": true
+    },
+    {
       "uri": "model:mistral/transcribe/light-rt-open:2",
       "native": {
         "mistral": "voxtral-mini-transcribe-realtime-2602"
@@ -4465,6 +4734,17 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://docs.mistral.ai/models/voxtral-mini-transcribe-26-02",
+      "current": false
+    },
+    {
+      "uri": "model:mistral/text/core-ocr:3",
+      "native": {
+        "mistral": "mistral-ocr-2512"
+      },
+      "released": "2025-12-18",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/mistral/mistral-ocr-2512.toml",
       "current": false
     },
     {
@@ -7390,6 +7670,19 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/xai/grok-imagine-image.toml",
+      "current": false
+    },
+    {
+      "uri": "model:xai/video/core:1",
+      "native": {
+        "xai": "grok-imagine-video",
+        "openrouter": "x-ai/grok-imagine-video",
+        "vercel": "spacexai/grok-imagine-video"
+      },
+      "released": "2026-01-28",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/xai/grok-imagine-video.toml",
       "current": false
     },
     {
