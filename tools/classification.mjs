@@ -2549,6 +2549,14 @@ export const CLASSIFICATION = [
     "former_native": { "openrouter": "openai/gpt-5-image-mini" }
   },
   {
+    "id": "openai/gpt-realtime-2.1",
+    "uri": "model:openai/omni/core-rt:2.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/openai/gpt-realtime-2.1.toml",
+    "current": true
+  },
+  {
     "id": "openai/gpt-5-codex",
     "uri": "model:openai/text/core-code:5",
     "license": "proprietary",

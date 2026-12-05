@@ -428,6 +428,11 @@ test("--fetch carries over classified models that went v2-only, and refuses ones
   assert.equal(fresh.models["x/tts"], lab);
   assert.deepEqual(Object.keys(fresh.providers["x-plan"].models), ["tts"]);
   assert.throws(() => carryOverV2Only({ models: {}, providers: {} }, previous, ["x/gone"], v2), /not in the v2 API/);
+  const v2Late = { x: { name: "X", models: { rt: { name: "RT", canonical_id: "x/rt", release_date: "2026-07-06", open_weights: false } } } };
+  const fresh2 = { models: {}, providers: {} };
+  assert.deepEqual(carryOverV2Only(fresh2, previous, ["x/rt"], v2Late), ["x/rt"]);
+  assert.equal(fresh2.models["x/rt"].release_date, "2026-07-06");
+  assert.equal(fresh2.providers.x.models.rt.canonical_model_id, "x/rt");
 });
 
 test("mergeV2Hosts recovers v2-only provider hosts for hostless v1 models without clobbering existing v1 entries", () => {

@@ -271750,6 +271750,11 @@
        "cache_read": 1
       }
      }
+    },
+    "gpt-realtime-2.1": {
+     "id": "gpt-realtime-2.1",
+     "name": "GPT-Realtime-2.1",
+     "canonical_model_id": "openai/gpt-realtime-2.1"
     }
    }
   },
@@ -474405,6 +474410,12 @@
      "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL"
     }
    ]
+  },
+  "openai/gpt-realtime-2.1": {
+   "id": "openai/gpt-realtime-2.1",
+   "name": "GPT-Realtime-2.1",
+   "release_date": "2026-07-06",
+   "open_weights": false
   },
   "xiaomi/mimo-v2.5-tts-voiceclone": {
    "id": "xiaomi/mimo-v2.5-tts-voiceclone",

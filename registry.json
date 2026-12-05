@@ -4169,6 +4169,18 @@
       "current": false
     },
     {
+      "uri": "model:openai/omni/core-rt:2.1",
+      "native": {
+        "openai": "gpt-realtime-2.1",
+        "vercel": "openai/gpt-realtime-2.1"
+      },
+      "released": "2026-07-06",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/openai/gpt-realtime-2.1.toml",
+      "current": true
+    },
+    {
       "uri": "model:openai/transcribe/core-rt:1",
       "native": {
         "vercel": "openai/gpt-realtime-whisper"

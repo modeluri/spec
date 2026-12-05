@@ -156,19 +156,36 @@ export function indexProvidersByCanonical(catalog) {
 /**
  * models.dev leaves `v2_only = true` models out of catalog.json (v1). For each classified id that left
  * `fresh` but is still served in the v2 API (`v2`, the experimental/v2.0/api.json object) under the same
- * canonical id, copy its lab model and provider entries from `previous` into `fresh`. Returns the ids copied.
- * shortcut: reuses the previous snapshot's v1 data, so later upstream edits to these models are missed; upgrade by reading v2 directly.
+ * canonical id, copy its lab model and provider entries from `previous` into `fresh`; when `previous` lacks
+ * the model too (it went v2-only before it was carried over), build a minimal lab model and host entries from v2.
+ * Returns the ids copied.
+ * shortcut: reuses the previous snapshot's v1 data when it has it, so later upstream edits to these models are missed; upgrade by reading v2 directly.
  */
 export function carryOverV2Only(fresh, previous, ids, v2) {
-  const inV2 = new Set();
-  for (const prov of Object.values(v2 || {})) {
-    for (const m of Object.values(prov?.models || {})) if (m?.canonical_id) inV2.add(m.canonical_id);
+  const inV2 = new Map();
+  for (const [pid, prov] of Object.entries(v2 || {})) {
+    for (const [mid, m] of Object.entries(prov?.models || {})) {
+      if (!m?.canonical_id) continue;
+      if (!inV2.has(m.canonical_id)) inV2.set(m.canonical_id, []);
+      inV2.get(m.canonical_id).push({ pid, prov, mid, m });
+    }
   }
   const carried = [];
   for (const id of ids) {
     if (fresh.models[id]) continue;
-    if (!previous.models[id]) throw new Error(`[carry-over] ${id} is in neither the fresh nor the previous catalogue`);
-    if (!inV2.has(id)) throw new Error(`[carry-over] ${id} left catalog.json and is not in the v2 API either: classify it as withdrawn`);
+    const hosts = inV2.get(id);
+    if (!hosts) throw new Error(`[carry-over] ${id} left catalog.json and is not in the v2 API either: classify it as withdrawn`);
+    if (!previous.models[id]) {
+      const lab = (hosts.find((h) => h.pid === id.split("/")[0]) ?? hosts[0]).m;
+      fresh.models[id] = { id, name: lab.name, release_date: lab.release_date, open_weights: lab.open_weights };
+      for (const { pid, prov, mid, m } of hosts) {
+        fresh.providers[pid] ??= { id: pid, name: prov.name || pid, models: {} };
+        fresh.providers[pid].models ??= {};
+        fresh.providers[pid].models[mid] ??= { id: mid, name: m.name || mid, canonical_model_id: id };
+      }
+      carried.push(id);
+      continue;
+    }
     fresh.models[id] = previous.models[id];
     for (const [pid, prov] of Object.entries(previous.providers)) {
       for (const [mid, m] of Object.entries(prov.models || {})) {

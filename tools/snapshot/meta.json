@@ -3,6 +3,7 @@
   "fetched_at": "2026-12-05",
   "models_dev_commit": "96e6812f5219280f1f2b70b982a2af4bfda631c7",
   "carried_over_v2_only": [
+    "openai/gpt-realtime-2.1",
     "xiaomi/mimo-v2.5-tts-voiceclone",
     "xiaomi/mimo-v2.5-tts-voicedesign",
     "xiaomi/mimo-v2.5-tts"
