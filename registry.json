@@ -157,6 +157,7 @@
     {
       "uri": "model:alibaba/text/core-open/27b:3.8",
       "native": {
+        "alibaba": "qwen3.8-27b",
         "openrouter": "qwen/qwen3.8-27b",
         "vercel": "alibaba/qwen3.8-27b",
         "huggingface": "Qwen/Qwen3.8-27B",
@@ -172,6 +173,7 @@
     {
       "uri": "model:alibaba/text/ultra-weights/2.4t-a95b:3.8",
       "native": {
+        "alibaba": "qwen3.8-2.4t-a95b",
         "openrouter": "qwen/qwen3.8-2.4t-a95b",
         "vercel": "alibaba/qwen3.8-2.4t-a95b",
         "huggingface": "Qwen/Qwen3.8-2.4T-A95B",
@@ -617,8 +619,11 @@
     {
       "uri": "model:alibaba/embed/core-open/8b:3",
       "native": {
+        "openrouter": "qwen/qwen3-embedding-8b",
         "vercel": "alibaba/qwen3-embedding-8b",
-        "huggingface": "Qwen/Qwen3-Embedding-8B"
+        "huggingface": "Qwen/Qwen3-Embedding-8B",
+        "deepinfra": "Qwen/Qwen3-Embedding-8B",
+        "fireworks": "accounts/fireworks/models/qwen3-embedding-8b"
       },
       "released": "2025-06-05",
       "license": "Apache-2.0",
@@ -629,6 +634,8 @@
     {
       "uri": "model:alibaba/rerank/core-open/8b:3",
       "native": {
+        "openrouter": "qwen/qwen3-reranker-8b",
+        "fireworks": "accounts/fireworks/models/qwen3-reranker-8b",
         "huggingface": "Qwen/Qwen3-Reranker-8B"
       },
       "released": "2025-06-05",
@@ -1231,6 +1238,8 @@
     {
       "uri": "model:baai/embed/core-open:m3",
       "native": {
+        "openrouter": "baai/bge-m3",
+        "deepinfra": "BAAI/bge-m3",
         "huggingface": "BAAI/bge-m3"
       },
       "released": "2024-01-30",
@@ -1319,6 +1328,8 @@
     {
       "uri": "model:bytedance-seed/video/core:2.5",
       "native": {
+        "bytedance-seed": "doubao-seedance-2-5-260628",
+        "openrouter": "bytedance/seedance-2.5",
         "vercel": "bytedance/seedance-2.5"
       },
       "released": "2026-07-31",
@@ -1412,6 +1423,8 @@
     {
       "uri": "model:bytedance-seed/video/core:2.0",
       "native": {
+        "bytedance-seed": "doubao-seedance-2-0-260128",
+        "openrouter": "bytedance/seedance-2.0",
         "vercel": "bytedance/seedance-2.0"
       },
       "released": "2026-02-12",
@@ -1489,6 +1502,8 @@
     {
       "uri": "model:cloudflare/decision/core-open:1",
       "native": {
+        "deepinfra": "Cloudflare/clef",
+        "ollama": "clef:27b",
         "huggingface": "Cloudflare/clef"
       },
       "released": "2026-10-01",
@@ -1500,6 +1515,7 @@
     {
       "uri": "model:cloudflare/decision/light-open/9b:1",
       "native": {
+        "deepinfra": "Cloudflare/clef-flash",
         "huggingface": "Cloudflare/clef-flash"
       },
       "released": "2026-10-01",
@@ -1863,6 +1879,39 @@
       "current": true
     },
     {
+      "uri": "model:google/omni/core-rt:4",
+      "native": {
+        "google": "gemini-4-live"
+      },
+      "released": "2026-12-02",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://aistudio.google.com/docs/models/gemini-4-live",
+      "current": true
+    },
+    {
+      "uri": "model:google/omni/core-translate:4",
+      "native": {
+        "google": "gemini-4-live-translate"
+      },
+      "released": "2026-12-02",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://aistudio.google.com/docs/models/gemini-4-live-translate",
+      "current": true
+    },
+    {
+      "uri": "model:google/video/core-rt:4",
+      "native": {
+        "google": "genie-4"
+      },
+      "released": "2026-11-19",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://aistudio.google.com/docs/models/genie-4",
+      "current": true
+    },
+    {
       "uri": "model:google/text/high:4",
       "native": {
         "google": "gemini-4-neon",
@@ -1888,6 +1937,19 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/736acb896c605c1fbafb31f17d40c9dae8c93ebf/providers/google/models/gemini-4-hydrogen.toml",
+      "current": true
+    },
+    {
+      "uri": "model:google/decision/core:1",
+      "native": {
+        "google": "gemini-decision-1",
+        "openrouter": "google/gemini-decision-1",
+        "vercel": "google/gemini-decision-1"
+      },
+      "released": "2026-11-11",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://aistudio.google.com/docs/models/gemini-decision-1",
       "current": true
     },
     {
@@ -1919,6 +1981,69 @@
       "current": false
     },
     {
+      "uri": "model:google/embed/core-open/744m:2",
+      "native": {
+        "deepinfra": "google/embeddinggemma-2"
+      },
+      "released": "2026-10-06",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/google/embeddinggemma-2",
+      "current": true
+    },
+    {
+      "uri": "model:google/tts/core:3.8",
+      "native": {
+        "google": "gemini-3.8-flash-tts",
+        "vertex": "gemini-3.8-flash-tts",
+        "openrouter": "google/gemini-3.8-flash-tts",
+        "vercel": "google/gemini-3.8-flash-tts"
+      },
+      "released": "2026-09-22",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://aistudio.google.com/docs/models/gemini-3.8-flash-tts",
+      "current": true
+    },
+    {
+      "uri": "model:google/tts/light:3.8",
+      "native": {
+        "google": "gemini-3.8-flash-lite-tts",
+        "vertex": "gemini-3.8-flash-lite-tts",
+        "openrouter": "google/gemini-3.8-flash-lite-tts",
+        "vercel": "google/gemini-3.8-flash-lite-tts"
+      },
+      "released": "2026-09-22",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts",
+      "current": true
+    },
+    {
+      "uri": "model:google/omni/core-rt:3.8",
+      "native": {
+        "google": "gemini-3.8-live",
+        "vertex": "gemini-3.8-live",
+        "vercel": "google/gemini-3.8-live"
+      },
+      "released": "2026-09-15",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://aistudio.google.com/docs/models/gemini-3.8-live",
+      "current": false
+    },
+    {
+      "uri": "model:google/audio/core:3.5",
+      "native": {
+        "google": "lyria-3.5"
+      },
+      "released": "2026-09-03",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://aistudio.google.com/docs/models/lyria-3.5",
+      "current": true
+    },
+    {
       "uri": "model:google/text/light:3.8",
       "native": {
         "google": "gemini-3.8-flash",
@@ -1935,12 +2060,28 @@
     {
       "uri": "model:google/transcribe/core-rt:3.5",
       "native": {
+        "google": "gemini-3.5-transcribe-live",
+        "vertex": "gemini-3.5-transcribe-live",
         "vercel": "google/gemini-3.5-transcribe-live"
       },
       "released": "2026-08-26",
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-3.5-transcribe-live.toml",
+      "current": true
+    },
+    {
+      "uri": "model:google/transcribe/core:3.5",
+      "native": {
+        "google": "gemini-3.5-transcribe",
+        "vertex": "gemini-3.5-transcribe",
+        "openrouter": "google/gemini-3.5-transcribe",
+        "vercel": "google/gemini-3.5-transcribe"
+      },
+      "released": "2026-08-26",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://aistudio.google.com/docs/models/gemini-3.5-transcribe",
       "current": true
     },
     {
@@ -1967,6 +2108,18 @@
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/0012011936a24dcd24b0d4242ed9be27e2b77495/providers/google/models/gemini-3.7-flash.toml",
       "current": false
+    },
+    {
+      "uri": "model:google/text/core-robotics:2",
+      "native": {
+        "google": "gemini-robotics-er-2-preview",
+        "vertex": "gemini-robotics-er-2-preview"
+      },
+      "released": "2026-07-30",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://aistudio.google.com/docs/robotics-overview",
+      "current": true
     },
     {
       "uri": "model:google/text/light:3.6",
@@ -2019,7 +2172,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-3.5-live-translate-preview.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:google/text/light-open/12b:4",
@@ -2142,7 +2295,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-robotics-er-1.6-preview.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:google/text/core-open/26b-a4b:4",
@@ -2181,12 +2334,13 @@
     {
       "uri": "model:google/video/light:3.1",
       "native": {
-        "openrouter": "google/veo-3.1-lite"
+        "vertex": "veo-3.1-lite-generate-001",
+        "vercel": "google/veo-3.1-lite-generate-001"
       },
-      "released": "2026-03-31",
+      "released": "2026-04-02",
       "license": "proprietary",
       "tier_source": "registry",
-      "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/veo-3.1-lite-generate-preview.toml",
+      "evidence": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions.md.txt",
       "current": true
     },
     {
@@ -2198,7 +2352,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-3.1-flash-live-preview.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:google/audio/core:3",
@@ -2210,7 +2364,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/lyria-3-pro-preview.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:google/audio/light:3",
@@ -2265,12 +2419,13 @@
     {
       "uri": "model:google/video/core:3.1",
       "native": {
-        "openrouter": "google/veo-3.1"
+        "vertex": "veo-3.1-generate-001",
+        "vercel": "google/veo-3.1-generate-001"
       },
-      "released": "2025-10-15",
+      "released": "2025-11-17",
       "license": "proprietary",
       "tier_source": "registry",
-      "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/veo-3.1-generate-preview.toml",
+      "evidence": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions.md.txt",
       "current": true
     },
     {
@@ -2301,7 +2456,8 @@
     {
       "uri": "model:google/tts/core:2.5",
       "native": {
-        "vertex": "gemini-2.5-flash-tts"
+        "vertex": "gemini-2.5-flash-tts",
+        "openrouter": "google/gemini-2.5-flash-tts"
       },
       "released": "2025-09-30",
       "license": "proprietary",
@@ -2312,13 +2468,14 @@
     {
       "uri": "model:google/tts/high:2.5",
       "native": {
-        "vertex": "gemini-2.5-pro-tts"
+        "vertex": "gemini-2.5-pro-tts",
+        "openrouter": "google/gemini-2.5-pro-tts"
       },
       "released": "2025-09-30",
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-2.5-pro-tts.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:google/timeseries/core-open:2.5",
@@ -3177,6 +3334,8 @@
     {
       "uri": "model:minimax/video/core-weights:3",
       "native": {
+        "minimax": "MiniMax-H3",
+        "openrouter": "minimax/hailuo-3",
         "vercel": "minimax/minimax-h3",
         "huggingface": "MiniMaxAI/MiniMax-H3"
       },
@@ -3779,6 +3938,7 @@
       "uri": "model:nace-ai/decision/core-weights/35b-a3b:2.0",
       "native": {
         "openrouter": "nace-ai/drex-v2.0",
+        "deepinfra": "nace-ai/drex-v2.0",
         "huggingface": "nace-ai/drex-v2.0"
       },
       "released": "2026-10-06",
@@ -3791,6 +3951,7 @@
       "uri": "model:nace-ai/decision/core-weights:1.5",
       "native": {
         "openrouter": "nace-ai/drex-v1.5",
+        "deepinfra": "nace-ai/drex-v1.5",
         "huggingface": "nace-ai/drex-v1.5"
       },
       "released": "2026-09-28",
@@ -4244,6 +4405,7 @@
     {
       "uri": "model:openai/transcribe/core-rt:1",
       "native": {
+        "openai": "gpt-realtime-whisper",
         "vercel": "openai/gpt-realtime-whisper"
       },
       "released": "2026-05-07",
@@ -4783,6 +4945,7 @@
     {
       "uri": "model:openai/transcribe/core-open/809m:3",
       "native": {
+        "openrouter": "openai/whisper-large-v3-turbo",
         "groq": "whisper-large-v3-turbo",
         "huggingface": "openai/whisper-large-v3-turbo"
       },
@@ -4871,6 +5034,7 @@
     {
       "uri": "model:openai/transcribe/core-open/1.55b:3",
       "native": {
+        "openrouter": "openai/whisper-large-v3",
         "groq": "whisper-large-v3",
         "huggingface": "openai/whisper-large-v3"
       },
@@ -5659,6 +5823,7 @@
     {
       "uri": "model:typesafe/decision/core:1.14.0",
       "native": {
+        "typesafe": "jev-1.14.0",
         "openrouter": "typesafe/jev-1.14",
         "vercel": "typesafe-ai/jev-1.14.0"
       },
@@ -5671,6 +5836,7 @@
     {
       "uri": "model:typesafe/decision/core:1.13.0",
       "native": {
+        "typesafe": "jev-1.13.0",
         "openrouter": "typesafe/jev-1.13",
         "vercel": "typesafe-ai/jev-1.13.0"
       },
@@ -5859,7 +6025,7 @@
     {
       "uri": "model:xai/transcribe/core-rt:2.0",
       "native": {
-        "zenmux": "x-ai/grok-voice-stt-1.0"
+        "xai": "grok-voice-transcribe-2.0"
       },
       "released": "2026-09-17",
       "license": "proprietary",
@@ -5886,6 +6052,8 @@
     {
       "uri": "model:xai/image/core:2.0",
       "native": {
+        "xai": "grok-imagine-image-2.0",
+        "openrouter": "x-ai/grok-imagine-image-2.0",
         "vercel": "spacexai/grok-imagine-image-2.0"
       },
       "released": "2026-08-07",
@@ -5959,6 +6127,8 @@
     {
       "uri": "model:xai/tts/core:1",
       "native": {
+        "xai": "grok-tts",
+        "openrouter": "x-ai/grok-voice-tts-1.0",
         "vercel": "spacexai/grok-tts"
       },
       "released": "2026-03-16",
@@ -6302,6 +6472,7 @@
     {
       "uri": "model:zhipuai/image/core-open:1",
       "native": {
+        "zhipuai": "glm-image",
         "huggingface": "zai-org/GLM-Image"
       },
       "released": "2026-01-14",

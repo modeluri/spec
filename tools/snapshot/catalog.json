@@ -752,6 +752,16 @@
       "cache_read": 0.002
      },
      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1017"
+    },
+    "dreamina-seedance-2-5-260628": {
+     "id": "dreamina-seedance-2-5-260628",
+     "name": "Seedance 2.5",
+     "canonical_model_id": "bytedance-seed/seedance-2.5"
+    },
+    "dreamina-seedance-2-0-260128": {
+     "id": "dreamina-seedance-2-0-260128",
+     "name": "Seedance 2.0",
+     "canonical_model_id": "bytedance-seed/seedance-2.0"
     }
    }
   },
@@ -8257,6 +8267,16 @@
       "cache_read": 0.194757
      },
      "canonical_model_id": "moonshotai/kimi-k3.1-pro-highspeed"
+    },
+    "qwen3.8-27b": {
+     "id": "qwen3.8-27b",
+     "name": "Qwen3.8 27B",
+     "canonical_model_id": "alibaba/qwen3.8-27b"
+    },
+    "qwen3.8-2.4t-a95b": {
+     "id": "qwen3.8-2.4t-a95b",
+     "name": "Qwen3.8 2.4T A95B",
+     "canonical_model_id": "alibaba/qwen3.8-2.4t-a95b"
     }
    }
   },
@@ -19879,6 +19899,11 @@
       ]
      },
      "canonical_model_id": "zhipuai/glm-4.5-air"
+    },
+    "glm-image": {
+     "id": "glm-image",
+     "name": "GLM-Image",
+     "canonical_model_id": "zhipuai/glm-image"
     }
    }
   },
@@ -85085,6 +85110,81 @@
       "output": 65536
      },
      "canonical_model_id": "google/lyria-3-pro-preview"
+    },
+    "gemini-4-live": {
+     "id": "gemini-4-live",
+     "name": "Gemini 4 Live",
+     "canonical_model_id": "google/gemini-4-live"
+    },
+    "gemini-3.8-live": {
+     "id": "gemini-3.8-live",
+     "name": "Gemini 3.8 Live",
+     "canonical_model_id": "google/gemini-3.8-live"
+    },
+    "gemini-4-live-translate": {
+     "id": "gemini-4-live-translate",
+     "name": "Gemini 4 Live Translate",
+     "canonical_model_id": "google/gemini-4-live-translate"
+    },
+    "lyria-3.5": {
+     "id": "lyria-3.5",
+     "name": "Lyria 3.5",
+     "canonical_model_id": "google/lyria-3.5"
+    },
+    "genie-4": {
+     "id": "genie-4",
+     "name": "Genie 4",
+     "canonical_model_id": "google/genie-4"
+    },
+    "gemini-robotics-er-2-preview": {
+     "id": "gemini-robotics-er-2-preview",
+     "name": "Gemini Robotics-ER 2 Preview",
+     "canonical_model_id": "google/gemini-robotics-er-2-preview"
+    },
+    "gemini-3.8-flash-tts": {
+     "id": "gemini-3.8-flash-tts",
+     "name": "Gemini 3.8 Flash TTS",
+     "canonical_model_id": "google/gemini-3.8-flash-tts"
+    },
+    "gemini-3.8-flash-lite-tts": {
+     "id": "gemini-3.8-flash-lite-tts",
+     "name": "Gemini 3.8 Flash Lite TTS",
+     "canonical_model_id": "google/gemini-3.8-flash-lite-tts"
+    },
+    "gemini-3.5-transcribe": {
+     "id": "gemini-3.5-transcribe",
+     "name": "Gemini 3.5 Transcribe",
+     "canonical_model_id": "google/gemini-3.5-transcribe"
+    },
+    "gemini-decision-1": {
+     "id": "gemini-decision-1",
+     "name": "Gemini Decision 1",
+     "canonical_model_id": "google/gemini-decision-1"
+    },
+    "gemini-3.8-live-extended-thinking": {
+     "id": "gemini-3.8-live-extended-thinking",
+     "name": "Gemini 3.8 Live Extended Thinking",
+     "canonical_model_id": "google/gemini-3.8-live-extended-thinking"
+    },
+    "gemini-robotics-er-2-streaming-preview": {
+     "id": "gemini-robotics-er-2-streaming-preview",
+     "name": "Gemini Robotics-ER 2 Streaming Preview",
+     "canonical_model_id": "google/gemini-robotics-er-2-streaming-preview"
+    },
+    "lyria-realtime-exp": {
+     "id": "lyria-realtime-exp",
+     "name": "Lyria Realtime Experimental",
+     "canonical_model_id": "google/lyria-realtime-exp"
+    },
+    "gemini-omni-1.2-flash": {
+     "id": "gemini-omni-1.2-flash",
+     "name": "Gemini Omni 1.2 Flash",
+     "canonical_model_id": "google/gemini-omni-1.2-flash"
+    },
+    "gemini-3.5-transcribe-live": {
+     "id": "gemini-3.5-transcribe-live",
+     "name": "Gemini 3.5 Transcribe Live",
+     "canonical_model_id": "google/gemini-3.5-transcribe-live"
     }
    }
   },
@@ -107962,6 +108062,66 @@
       }
      },
      "canonical_model_id": "xai/grok-4.20-0309-non-reasoning"
+    },
+    "gemini-3.8-live": {
+     "id": "gemini-3.8-live",
+     "name": "Gemini 3.8 Live",
+     "canonical_model_id": "google/gemini-3.8-live"
+    },
+    "gemini-robotics-er-2-preview": {
+     "id": "gemini-robotics-er-2-preview",
+     "name": "Gemini Robotics-ER 2 Preview",
+     "canonical_model_id": "google/gemini-robotics-er-2-preview"
+    },
+    "gemini-3.8-flash-tts": {
+     "id": "gemini-3.8-flash-tts",
+     "name": "Gemini 3.8 Flash TTS",
+     "canonical_model_id": "google/gemini-3.8-flash-tts"
+    },
+    "gemini-3.8-flash-lite-tts": {
+     "id": "gemini-3.8-flash-lite-tts",
+     "name": "Gemini 3.8 Flash Lite TTS",
+     "canonical_model_id": "google/gemini-3.8-flash-lite-tts"
+    },
+    "gemini-3.5-transcribe": {
+     "id": "gemini-3.5-transcribe",
+     "name": "Gemini 3.5 Transcribe",
+     "canonical_model_id": "google/gemini-3.5-transcribe"
+    },
+    "veo-3.1-generate-001": {
+     "id": "veo-3.1-generate-001",
+     "name": "Veo 3.1",
+     "canonical_model_id": "google/veo-3.1-generate-001"
+    },
+    "veo-3.1-lite-generate-001": {
+     "id": "veo-3.1-lite-generate-001",
+     "name": "Veo 3.1 Lite",
+     "canonical_model_id": "google/veo-3.1-lite-generate-001"
+    },
+    "veo-3.1-fast-generate-001": {
+     "id": "veo-3.1-fast-generate-001",
+     "name": "Veo 3.1 Fast",
+     "canonical_model_id": "google/veo-3.1-fast-generate-001"
+    },
+    "gemini-omni-1.2-flash": {
+     "id": "gemini-omni-1.2-flash",
+     "name": "Gemini Omni 1.2 Flash",
+     "canonical_model_id": "google/gemini-omni-1.2-flash"
+    },
+    "text-embedding-005": {
+     "id": "text-embedding-005",
+     "name": "Text Embedding 005",
+     "canonical_model_id": "google/text-embedding-005"
+    },
+    "text-multilingual-embedding-002": {
+     "id": "text-multilingual-embedding-002",
+     "name": "Text Multilingual Embedding 002",
+     "canonical_model_id": "google/text-multilingual-embedding-002"
+    },
+    "gemini-3.5-transcribe-live": {
+     "id": "gemini-3.5-transcribe-live",
+     "name": "Gemini 3.5 Transcribe Live",
+     "canonical_model_id": "google/gemini-3.5-transcribe-live"
     }
    }
   },
@@ -111260,6 +111420,11 @@
       "cache_read": 0.0149
      },
      "canonical_model_id": "minimax/MiniMax-M3.1-Flash"
+    },
+    "MiniMax-H3": {
+     "id": "MiniMax-H3",
+     "name": "MiniMax H3",
+     "canonical_model_id": "minimax/MiniMax-H3"
     }
    }
   },
@@ -144907,6 +145072,11 @@
       "output": 3.94
      },
      "canonical_model_id": "swiss-ai/apertus-v1.5-70b"
+    },
+    "tinfoil/whisper-large-v3-turbo": {
+     "id": "tinfoil/whisper-large-v3-turbo",
+     "name": "Whisper Large v3 Turbo",
+     "canonical_model_id": "openai/whisper-large-v3-turbo"
     }
    }
   },
@@ -145684,6 +145854,26 @@
       "output": 1
      },
      "canonical_model_id": "alibaba/qwen2.5-coder-32b-instruct"
+    },
+    "@cf/google/embeddinggemma-2": {
+     "id": "@cf/google/embeddinggemma-2",
+     "name": "EmbeddingGemma 2",
+     "canonical_model_id": "google/embeddinggemma-2"
+    },
+    "@cf/moondream/moondream3.1-9B-A2B": {
+     "id": "@cf/moondream/moondream3.1-9B-A2B",
+     "name": "Moondream 3.1",
+     "canonical_model_id": "moondream/moondream3.1-9b-a2b"
+    },
+    "@cf/black-forest-labs/flux-1-schnell": {
+     "id": "@cf/black-forest-labs/flux-1-schnell",
+     "name": "FLUX.1 [schnell]",
+     "canonical_model_id": "black-forest-labs/flux-1-schnell"
+    },
+    "@cf/baai/bge-m3": {
+     "id": "@cf/baai/bge-m3",
+     "name": "BGE M3",
+     "canonical_model_id": "baai/bge-m3"
     }
    }
   },
@@ -185338,6 +185528,11 @@
       "cache_read": 0.04
      },
      "canonical_model_id": "alibaba/qwen3.8-27b"
+    },
+    "Qwen/Qwen3-Embedding-8B": {
+     "id": "Qwen/Qwen3-Embedding-8B",
+     "name": "Qwen3 Embedding 8B",
+     "canonical_model_id": "alibaba/qwen3-embedding-8b"
     }
    }
   },
@@ -193939,6 +194134,11 @@
       "output": 0
      },
      "canonical_model_id": "elevenlabs/eleven_multilingual_v2"
+    },
+    "typesafe-jev-1.13.0": {
+     "id": "typesafe-jev-1.13.0",
+     "name": "Jev 1.13",
+     "canonical_model_id": "typesafe/jev-1.13.0"
     }
    }
   },
@@ -196156,6 +196356,21 @@
       "cache_read": 0.3
      },
      "canonical_model_id": "moonshotai/kimi-k3"
+    },
+    "qwen3.8-27b": {
+     "id": "qwen3.8-27b",
+     "name": "Qwen3.8 27B",
+     "canonical_model_id": "alibaba/qwen3.8-27b"
+    },
+    "qwen3.8-2.4t-a95b": {
+     "id": "qwen3.8-2.4t-a95b",
+     "name": "Qwen3.8 2.4T A95B",
+     "canonical_model_id": "alibaba/qwen3.8-2.4t-a95b"
+    },
+    "deepseek-v4.1-flash": {
+     "id": "deepseek-v4.1-flash",
+     "name": "DeepSeek V4.1 Flash",
+     "canonical_model_id": "deepseek/deepseek-v4.1-flash"
     }
    }
   },
@@ -224743,6 +224958,21 @@
       "cache_read": 0.012
      }
     },
+    "google/gemini-3.8-flash-tts": {
+     "id": "google/gemini-3.8-flash-tts",
+     "name": "Gemini 3.8 Flash TTS",
+     "canonical_model_id": "google/gemini-3.8-flash-tts"
+    },
+    "google/gemini-3.8-flash-lite-tts": {
+     "id": "google/gemini-3.8-flash-lite-tts",
+     "name": "Gemini 3.8 Flash Lite TTS",
+     "canonical_model_id": "google/gemini-3.8-flash-lite-tts"
+    },
+    "google/gemini-3.5-transcribe": {
+     "id": "google/gemini-3.5-transcribe",
+     "name": "Gemini 3.5 Transcribe",
+     "canonical_model_id": "google/gemini-3.5-transcribe"
+    },
     "openai/gpt-transcribe": {
      "id": "openai/gpt-transcribe",
      "name": "GPT-Transcribe",
@@ -224773,15 +225003,75 @@
      "name": "text-embedding-ada-002",
      "canonical_model_id": "openai/text-embedding-ada-002"
     },
-    "google/veo-3.1": {
-     "id": "google/veo-3.1",
-     "name": "Veo 3.1",
-     "canonical_model_id": "google/veo-3.1-generate-preview"
+    "google/chirp-3": {
+     "id": "google/chirp-3",
+     "name": "Chirp 3",
+     "canonical_model_id": "google/chirp-3"
     },
-    "google/veo-3.1-lite": {
-     "id": "google/veo-3.1-lite",
-     "name": "Veo 3.1 Lite",
-     "canonical_model_id": "google/veo-3.1-lite-generate-preview"
+    "google/gemini-embedding-2-preview": {
+     "id": "google/gemini-embedding-2-preview",
+     "name": "Gemini Embedding 2 Preview",
+     "canonical_model_id": "google/gemini-embedding-2-preview"
+    },
+    "google/gemini-2.5-flash-tts": {
+     "id": "google/gemini-2.5-flash-tts",
+     "name": "Gemini 2.5 Flash TTS",
+     "canonical_model_id": "google/gemini-2.5-flash-tts"
+    },
+    "google/gemini-2.5-pro-tts": {
+     "id": "google/gemini-2.5-pro-tts",
+     "name": "Gemini 2.5 Pro TTS",
+     "canonical_model_id": "google/gemini-2.5-pro-tts"
+    },
+    "openai/whisper-large-v3": {
+     "id": "openai/whisper-large-v3",
+     "name": "Whisper 3 Large",
+     "canonical_model_id": "openai/whisper-large-v3"
+    },
+    "openai/whisper-large-v3-turbo": {
+     "id": "openai/whisper-large-v3-turbo",
+     "name": "Whisper Large v3 Turbo",
+     "canonical_model_id": "openai/whisper-large-v3-turbo"
+    },
+    "qwen/qwen3-embedding-8b": {
+     "id": "qwen/qwen3-embedding-8b",
+     "name": "Qwen3 Embedding 8B",
+     "canonical_model_id": "alibaba/qwen3-embedding-8b"
+    },
+    "qwen/qwen3-reranker-8b": {
+     "id": "qwen/qwen3-reranker-8b",
+     "name": "Qwen3 Reranker 8B",
+     "canonical_model_id": "alibaba/qwen3-reranker-8b"
+    },
+    "bytedance/seedance-2.0": {
+     "id": "bytedance/seedance-2.0",
+     "name": "Seedance 2.0",
+     "canonical_model_id": "bytedance-seed/seedance-2.0"
+    },
+    "bytedance/seedance-2.5": {
+     "id": "bytedance/seedance-2.5",
+     "name": "Seedance 2.5",
+     "canonical_model_id": "bytedance-seed/seedance-2.5"
+    },
+    "x-ai/grok-imagine-image-2.0": {
+     "id": "x-ai/grok-imagine-image-2.0",
+     "name": "Grok Imagine Image 2.0",
+     "canonical_model_id": "xai/grok-imagine-image-2.0"
+    },
+    "x-ai/grok-voice-tts-1.0": {
+     "id": "x-ai/grok-voice-tts-1.0",
+     "name": "Grok Voice TTS 1.0",
+     "canonical_model_id": "xai/grok-tts"
+    },
+    "baai/bge-m3": {
+     "id": "baai/bge-m3",
+     "name": "BGE M3",
+     "canonical_model_id": "baai/bge-m3"
+    },
+    "minimax/hailuo-3": {
+     "id": "minimax/hailuo-3",
+     "name": "H3",
+     "canonical_model_id": "minimax/MiniMax-H3"
     }
    }
   },
@@ -257380,6 +257670,16 @@
       "cache_read": 0.39
      },
      "canonical_model_id": "zhipuai/glm-5.3"
+    },
+    "accounts/fireworks/models/qwen3-embedding-8b": {
+     "id": "accounts/fireworks/models/qwen3-embedding-8b",
+     "name": "Qwen3 Embedding 8B",
+     "canonical_model_id": "alibaba/qwen3-embedding-8b"
+    },
+    "accounts/fireworks/models/qwen3-reranker-8b": {
+     "id": "accounts/fireworks/models/qwen3-reranker-8b",
+     "name": "Qwen3 Reranker 8B",
+     "canonical_model_id": "alibaba/qwen3-reranker-8b"
     }
    }
   },
@@ -263334,6 +263634,16 @@
      },
      "canonical_model_id": "fireworks/ember-1"
     },
+    "google/gemini-3.8-flash-tts": {
+     "id": "google/gemini-3.8-flash-tts",
+     "name": "Gemini 3.8 Flash TTS",
+     "canonical_model_id": "google/gemini-3.8-flash-tts"
+    },
+    "google/gemini-3.8-flash-lite-tts": {
+     "id": "google/gemini-3.8-flash-lite-tts",
+     "name": "Gemini 3.8 Flash Lite TTS",
+     "canonical_model_id": "google/gemini-3.8-flash-lite-tts"
+    },
     "openai/gpt-image-2.6-flare": {
      "id": "openai/gpt-image-2.6-flare",
      "name": "GPT Image 2.6 Flare",
@@ -263344,10 +263654,50 @@
      "name": "GPT Image 2.6 Sunburst",
      "canonical_model_id": "openai/gpt-image-2.6-sunburst"
     },
-    "google/veo-3.1": {
-     "id": "google/veo-3.1",
-     "name": "Veo 3.1",
-     "canonical_model_id": "google/veo-3.1-generate-preview"
+    "google/gemini-omni-1.2-flash": {
+     "id": "google/gemini-omni-1.2-flash",
+     "name": "Gemini Omni 1.2 Flash",
+     "canonical_model_id": "google/gemini-omni-1.2-flash"
+    },
+    "openai/gpt-image-1.5": {
+     "id": "openai/gpt-image-1.5",
+     "name": "GPT-Image-1.5",
+     "canonical_model_id": "openai/gpt-image-1.5"
+    },
+    "xai/grok-imagine-image-quality": {
+     "id": "xai/grok-imagine-image-quality",
+     "name": "Grok Imagine Image Quality",
+     "canonical_model_id": "xai/grok-imagine-image-quality"
+    },
+    "xai/grok-stt": {
+     "id": "xai/grok-stt",
+     "name": "Grok STT",
+     "canonical_model_id": "xai/grok-voice-transcribe-2.0"
+    },
+    "xai/grok-imagine-image-2.0": {
+     "id": "xai/grok-imagine-image-2.0",
+     "name": "Grok Imagine Image 2.0",
+     "canonical_model_id": "xai/grok-imagine-image-2.0"
+    },
+    "xai/grok-tts": {
+     "id": "xai/grok-tts",
+     "name": "Grok TTS",
+     "canonical_model_id": "xai/grok-tts"
+    },
+    "bytedance/seedance-2.0": {
+     "id": "bytedance/seedance-2.0",
+     "name": "Seedance 2.0",
+     "canonical_model_id": "bytedance-seed/seedance-2.0"
+    },
+    "bytedance/seedance-2.5": {
+     "id": "bytedance/seedance-2.5",
+     "name": "Seedance 2.5",
+     "canonical_model_id": "bytedance-seed/seedance-2.5"
+    },
+    "minimax/h3": {
+     "id": "minimax/h3",
+     "name": "MiniMax H3",
+     "canonical_model_id": "minimax/MiniMax-H3"
     }
    }
   },
@@ -271885,6 +272235,11 @@
      "id": "gpt-5-search-api",
      "name": "GPT-5 Search API",
      "canonical_model_id": "openai/gpt-5-search-api"
+    },
+    "gpt-realtime-whisper": {
+     "id": "gpt-realtime-whisper",
+     "name": "GPT Realtime Whisper",
+     "canonical_model_id": "openai/gpt-realtime-whisper"
     }
    }
   },
@@ -283366,6 +283721,21 @@
       "output": 0
      },
      "canonical_model_id": "xai/grok-imagine-video-1.5"
+    },
+    "grok-imagine-image-2.0": {
+     "id": "grok-imagine-image-2.0",
+     "name": "Grok Imagine Image 2.0",
+     "canonical_model_id": "xai/grok-imagine-image-2.0"
+    },
+    "grok-voice-transcribe-2.0": {
+     "id": "grok-voice-transcribe-2.0",
+     "name": "Grok Voice Transcribe 2.0",
+     "canonical_model_id": "xai/grok-voice-transcribe-2.0"
+    },
+    "grok-tts": {
+     "id": "grok-tts",
+     "name": "Grok TTS",
+     "canonical_model_id": "xai/grok-tts"
     }
    }
   },
@@ -292031,6 +292401,11 @@
      },
      "canonical_model_id": "openai/gpt-5.5"
     },
+    "gemini-decision-1": {
+     "id": "gemini-decision-1",
+     "name": "Gemini Decision 1",
+     "canonical_model_id": "google/gemini-decision-1"
+    },
     "gpt-transcribe": {
      "id": "gpt-transcribe",
      "name": "GPT-Transcribe",
@@ -292046,10 +292421,35 @@
      "name": "text-embedding-3-small",
      "canonical_model_id": "openai/text-embedding-3-small"
     },
+    "gemini-omni-1.2-flash": {
+     "id": "gemini-omni-1.2-flash",
+     "name": "Gemini Omni 1.2 Flash",
+     "canonical_model_id": "google/gemini-omni-1.2-flash"
+    },
     "gpt-live-1.1": {
      "id": "gpt-live-1.1",
      "name": "GPT-Live 1.1",
      "canonical_model_id": "openai/gpt-live-1.1"
+    },
+    "qwen3-embedding-8b": {
+     "id": "qwen3-embedding-8b",
+     "name": "Qwen3 Embedding 8B",
+     "canonical_model_id": "alibaba/qwen3-embedding-8b"
+    },
+    "grok-imagine-image-2.0": {
+     "id": "grok-imagine-image-2.0",
+     "name": "Grok Imagine Image 2.0",
+     "canonical_model_id": "xai/grok-imagine-image-2.0"
+    },
+    "grok-voice-transcribe-2.0": {
+     "id": "grok-voice-transcribe-2.0",
+     "name": "Grok Voice Transcribe 2.0",
+     "canonical_model_id": "xai/grok-voice-transcribe-2.0"
+    },
+    "bge-m3": {
+     "id": "bge-m3",
+     "name": "BGE M3",
+     "canonical_model_id": "baai/bge-m3"
     }
    }
   },
@@ -292625,6 +293025,11 @@
       "cache_read": 0.0107
      },
      "canonical_model_id": "allenai/olmocr-2-7b"
+    },
+    "openai/whisper-large-v3": {
+     "id": "openai/whisper-large-v3",
+     "name": "Whisper 3 Large",
+     "canonical_model_id": "openai/whisper-large-v3"
     }
    }
   },
@@ -313454,6 +313859,11 @@
       "cache_read": 0.1
      },
      "canonical_model_id": "nvidia/nemotron-3-ultra-550b-a55b"
+    },
+    "clef:27b": {
+     "id": "clef:27b",
+     "name": "Clef",
+     "canonical_model_id": "cloudflare/clef"
     }
    }
   },
@@ -336332,6 +336742,11 @@
       "cache_read": 0
      },
      "canonical_model_id": "openbmb/minicpm-v-4.7-35b-a3b"
+    },
+    "Clef": {
+     "id": "Clef",
+     "name": "Clef",
+     "canonical_model_id": "cloudflare/clef"
     }
    }
   },
@@ -362986,6 +363401,11 @@
       }
      },
      "canonical_model_id": "openai/gpt-5.5"
+    },
+    "gemini-decision-1": {
+     "id": "gemini-decision-1",
+     "name": "Gemini Decision 1",
+     "canonical_model_id": "google/gemini-decision-1"
     }
    }
   },
@@ -363899,6 +364319,11 @@
       "cache_write": 0
      },
      "canonical_model_id": "zhipuai/glm-4.5-air"
+    },
+    "glm-image": {
+     "id": "glm-image",
+     "name": "GLM-Image",
+     "canonical_model_id": "zhipuai/glm-image"
     }
    }
   },
@@ -364898,6 +365323,16 @@
       "cache_read": 0.19463
      },
      "canonical_model_id": "moonshotai/kimi-k3.1-pro"
+    },
+    "doubao-seedance-2-5-260628": {
+     "id": "doubao-seedance-2-5-260628",
+     "name": "Seedance 2.5",
+     "canonical_model_id": "bytedance-seed/seedance-2.5"
+    },
+    "doubao-seedance-2-0-260128": {
+     "id": "doubao-seedance-2-0-260128",
+     "name": "Seedance 2.0",
+     "canonical_model_id": "bytedance-seed/seedance-2.0"
     }
    }
   },
@@ -371100,6 +371535,11 @@
       "cache_read": 0.015
      },
      "canonical_model_id": "minimax/MiniMax-M3.1-Flash"
+    },
+    "MiniMax-H3": {
+     "id": "MiniMax-H3",
+     "name": "MiniMax H3",
+     "canonical_model_id": "minimax/MiniMax-H3"
     }
    }
   },
@@ -377454,10 +377894,25 @@
      },
      "canonical_model_id": "xiaomi/mimo-v2.6-flash"
     },
+    "gemini-decision-1": {
+     "id": "gemini-decision-1",
+     "name": "Gemini Decision 1",
+     "canonical_model_id": "google/gemini-decision-1"
+    },
     "text-embedding-3-small": {
      "id": "text-embedding-3-small",
      "name": "text-embedding-3-small",
      "canonical_model_id": "openai/text-embedding-3-small"
+    },
+    "qwen3-embedding-8b": {
+     "id": "qwen3-embedding-8b",
+     "name": "Qwen3 Embedding 8B",
+     "canonical_model_id": "alibaba/qwen3-embedding-8b"
+    },
+    "jev-1.14": {
+     "id": "jev-1.14",
+     "name": "Jev 1.14",
+     "canonical_model_id": "typesafe/jev-1.14.0"
     }
    }
   },
@@ -381313,6 +381768,11 @@
       "cache_read": 0.075
      },
      "canonical_model_id": "minimax/MiniMax-M3.1-Flash"
+    },
+    "qwen/qwen3-embedding-8b": {
+     "id": "qwen/qwen3-embedding-8b",
+     "name": "Qwen3 Embedding 8B",
+     "canonical_model_id": "alibaba/qwen3-embedding-8b"
     }
    }
   },
@@ -443364,6 +443824,51 @@
       "cache_read": 0.0375
      },
      "canonical_model_id": "radixark/daisyrose-27b"
+    },
+    "google/embeddinggemma-2": {
+     "id": "google/embeddinggemma-2",
+     "name": "EmbeddingGemma 2",
+     "canonical_model_id": "google/embeddinggemma-2"
+    },
+    "BAAI/bge-m3-multi": {
+     "id": "BAAI/bge-m3-multi",
+     "name": "BGE M3",
+     "canonical_model_id": "baai/bge-m3"
+    },
+    "BAAI/bge-m3-multi-8k": {
+     "id": "BAAI/bge-m3-multi-8k",
+     "name": "BGE M3",
+     "canonical_model_id": "baai/bge-m3"
+    },
+    "BAAI/bge-m3": {
+     "id": "BAAI/bge-m3",
+     "name": "BGE M3",
+     "canonical_model_id": "baai/bge-m3"
+    },
+    "nace-ai/drex-v2.0": {
+     "id": "nace-ai/drex-v2.0",
+     "name": "Drex 2.0",
+     "canonical_model_id": "nace-ai/drex-v2.0"
+    },
+    "nace-ai/drex-v1.5": {
+     "id": "nace-ai/drex-v1.5",
+     "name": "Drex 1.5",
+     "canonical_model_id": "nace-ai/drex-v1.5"
+    },
+    "Qwen/Qwen3-Embedding-8B": {
+     "id": "Qwen/Qwen3-Embedding-8B",
+     "name": "Qwen3 Embedding 8B",
+     "canonical_model_id": "alibaba/qwen3-embedding-8b"
+    },
+    "Cloudflare/clef": {
+     "id": "Cloudflare/clef",
+     "name": "Clef",
+     "canonical_model_id": "cloudflare/clef"
+    },
+    "Cloudflare/clef-flash": {
+     "id": "Cloudflare/clef-flash",
+     "name": "Clef Flash",
+     "canonical_model_id": "cloudflare/clef-flash"
     }
    }
   },
@@ -443468,6 +443973,27 @@
       "output": 0.01
      },
      "canonical_model_id": "meta/llama-3.2-1b-instruct"
+    }
+   }
+  },
+  "typesafe": {
+   "id": "typesafe",
+   "name": "TypeSafe",
+   "models": {
+    "jev-1.13.0": {
+     "id": "jev-1.13.0",
+     "name": "Jev 1.13",
+     "canonical_model_id": "typesafe/jev-1.13.0"
+    },
+    "jev-preview": {
+     "id": "jev-preview",
+     "name": "Jev Preview",
+     "canonical_model_id": "typesafe/jev-1.14.0"
+    },
+    "jev-1.14.0": {
+     "id": "jev-1.14.0",
+     "name": "Jev 1.14",
+     "canonical_model_id": "typesafe/jev-1.14.0"
     }
    }
   }
@@ -474581,6 +475107,84 @@
     }
    ]
   },
+  "google/gemini-4-live": {
+   "id": "google/gemini-4-live",
+   "name": "Gemini 4 Live",
+   "release_date": "2026-12-02",
+   "open_weights": false
+  },
+  "google/gemini-3.8-live": {
+   "id": "google/gemini-3.8-live",
+   "name": "Gemini 3.8 Live",
+   "release_date": "2026-09-15",
+   "open_weights": false
+  },
+  "google/gemini-4-live-translate": {
+   "id": "google/gemini-4-live-translate",
+   "name": "Gemini 4 Live Translate",
+   "release_date": "2026-12-02",
+   "open_weights": false
+  },
+  "google/lyria-3.5": {
+   "id": "google/lyria-3.5",
+   "name": "Lyria 3.5",
+   "release_date": "2026-09-03",
+   "open_weights": false
+  },
+  "google/genie-4": {
+   "id": "google/genie-4",
+   "name": "Genie 4",
+   "release_date": "2026-11-19",
+   "open_weights": false
+  },
+  "google/gemini-robotics-er-2-preview": {
+   "id": "google/gemini-robotics-er-2-preview",
+   "name": "Gemini Robotics-ER 2 Preview",
+   "release_date": "2026-07-30",
+   "open_weights": false
+  },
+  "google/gemini-3.8-flash-tts": {
+   "id": "google/gemini-3.8-flash-tts",
+   "name": "Gemini 3.8 Flash TTS",
+   "release_date": "2026-09-22",
+   "open_weights": false
+  },
+  "google/gemini-3.8-flash-lite-tts": {
+   "id": "google/gemini-3.8-flash-lite-tts",
+   "name": "Gemini 3.8 Flash Lite TTS",
+   "release_date": "2026-09-22",
+   "open_weights": false
+  },
+  "google/gemini-3.5-transcribe": {
+   "id": "google/gemini-3.5-transcribe",
+   "name": "Gemini 3.5 Transcribe",
+   "release_date": "2026-08-26",
+   "open_weights": false
+  },
+  "google/gemini-decision-1": {
+   "id": "google/gemini-decision-1",
+   "name": "Gemini Decision 1",
+   "release_date": "2026-11-11",
+   "open_weights": false
+  },
+  "google/embeddinggemma-2": {
+   "id": "google/embeddinggemma-2",
+   "name": "EmbeddingGemma 2",
+   "release_date": "2026-10-06",
+   "open_weights": true
+  },
+  "google/veo-3.1-generate-001": {
+   "id": "google/veo-3.1-generate-001",
+   "name": "Veo 3.1",
+   "release_date": "2025-11-17",
+   "open_weights": false
+  },
+  "google/veo-3.1-lite-generate-001": {
+   "id": "google/veo-3.1-lite-generate-001",
+   "name": "Veo 3.1 Lite Generate",
+   "release_date": "2026-04-02",
+   "open_weights": false
+  },
   "openai/gpt-realtime-2.1": {
    "id": "openai/gpt-realtime-2.1",
    "name": "GPT-Realtime-2.1",
@@ -474731,6 +475335,54 @@
     "output": 8192
    }
   },
+  "google/gemini-3.8-live-extended-thinking": {
+   "id": "google/gemini-3.8-live-extended-thinking",
+   "name": "Gemini 3.8 Live Extended Thinking",
+   "release_date": "2026-09-15",
+   "open_weights": false
+  },
+  "google/gemini-robotics-er-2-streaming-preview": {
+   "id": "google/gemini-robotics-er-2-streaming-preview",
+   "name": "Gemini Robotics-ER 2 Streaming Preview",
+   "release_date": "2026-07-30",
+   "open_weights": false
+  },
+  "google/lyria-realtime-exp": {
+   "id": "google/lyria-realtime-exp",
+   "name": "Lyria Realtime Experimental",
+   "release_date": "2025-05-20",
+   "open_weights": false
+  },
+  "google/veo-3.1-fast-generate-001": {
+   "id": "google/veo-3.1-fast-generate-001",
+   "name": "Veo 3.1 Fast Generate",
+   "release_date": "2025-11-17",
+   "open_weights": false
+  },
+  "google/gemini-omni-1.2-flash": {
+   "id": "google/gemini-omni-1.2-flash",
+   "name": "Gemini Omni 1.2 Flash",
+   "release_date": "2026-11-05",
+   "open_weights": false
+  },
+  "google/text-embedding-005": {
+   "id": "google/text-embedding-005",
+   "name": "Text Embedding 005",
+   "release_date": "2024-11-18",
+   "open_weights": false
+  },
+  "google/text-multilingual-embedding-002": {
+   "id": "google/text-multilingual-embedding-002",
+   "name": "Text Multilingual Embedding 002",
+   "release_date": "2024-05-14",
+   "open_weights": false
+  },
+  "google/chirp-3": {
+   "id": "google/chirp-3",
+   "name": "Chirp 3",
+   "release_date": "2025-08-29",
+   "open_weights": false
+  },
   "openai/gpt-live-1.1": {
    "id": "openai/gpt-live-1.1",
    "name": "GPT-Live 1.1",
@@ -474753,6 +475405,12 @@
    "id": "openai/gpt-5-search-api",
    "name": "GPT-5 Search API",
    "release_date": "2025-10-14",
+   "open_weights": false
+  },
+  "google/gemini-embedding-2-preview": {
+   "id": "google/gemini-embedding-2-preview",
+   "name": "Gemini Embedding 2 Preview",
+   "release_date": "2026-03-10",
    "open_weights": false
   }
  }

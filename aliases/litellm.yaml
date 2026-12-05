@@ -72,6 +72,30 @@ model_list:
     litellm_params:
       model: "anthropic/claude-haiku-4-5"
       api_key: os.environ/ANTHROPIC_API_KEY
+  - model_name: "model:google/omni/core-rt"
+    litellm_params:
+      model: "gemini/gemini-4-live"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/omni/core-rt:4"
+    litellm_params:
+      model: "gemini/gemini-4-live"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/omni/core-translate"
+    litellm_params:
+      model: "gemini/gemini-4-live-translate"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/omni/core-translate:4"
+    litellm_params:
+      model: "gemini/gemini-4-live-translate"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/video/core-rt"
+    litellm_params:
+      model: "gemini/genie-4"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/video/core-rt:4"
+    litellm_params:
+      model: "gemini/genie-4"
+      api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/text/high"
     litellm_params:
       model: "gemini/gemini-4-neon"
@@ -88,6 +112,14 @@ model_list:
     litellm_params:
       model: "gemini/gemini-4-hydrogen"
       api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/decision/core"
+    litellm_params:
+      model: "gemini/gemini-decision-1"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/decision/core:1"
+    litellm_params:
+      model: "gemini/gemini-decision-1"
+      api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/text/ultra"
     litellm_params:
       model: "gemini/gemini-4-carbon"
@@ -100,6 +132,34 @@ model_list:
     litellm_params:
       model: "gemini/gemini-4-argon"
       api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/tts/core"
+    litellm_params:
+      model: "gemini/gemini-3.8-flash-tts"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/tts/core:3.8"
+    litellm_params:
+      model: "gemini/gemini-3.8-flash-tts"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/tts/light"
+    litellm_params:
+      model: "gemini/gemini-3.8-flash-lite-tts"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/tts/light:3.8"
+    litellm_params:
+      model: "gemini/gemini-3.8-flash-lite-tts"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/omni/core-rt:3.8"
+    litellm_params:
+      model: "gemini/gemini-3.8-live"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/audio/core"
+    litellm_params:
+      model: "gemini/lyria-3.5"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/audio/core:3.5"
+    litellm_params:
+      model: "gemini/lyria-3.5"
+      api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/text/light"
     litellm_params:
       model: "gemini/gemini-3.8-flash"
@@ -108,9 +168,33 @@ model_list:
     litellm_params:
       model: "gemini/gemini-3.8-flash"
       api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/transcribe/core-rt"
+    litellm_params:
+      model: "gemini/gemini-3.5-transcribe-live"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/transcribe/core-rt:3.5"
+    litellm_params:
+      model: "gemini/gemini-3.5-transcribe-live"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/transcribe/core"
+    litellm_params:
+      model: "gemini/gemini-3.5-transcribe"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/transcribe/core:3.5"
+    litellm_params:
+      model: "gemini/gemini-3.5-transcribe"
+      api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/text/light:3.7"
     litellm_params:
       model: "gemini/gemini-3.7-flash"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/text/core-robotics"
+    litellm_params:
+      model: "gemini/gemini-robotics-er-2-preview"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/text/core-robotics:2"
+    litellm_params:
+      model: "gemini/gemini-robotics-er-2-preview"
       api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/text/light:3.6"
     litellm_params:
@@ -127,10 +211,6 @@ model_list:
   - model_name: "model:google/image/light:3.1"
     litellm_params:
       model: "gemini/gemini-3.1-flash-lite-image"
-      api_key: os.environ/GEMINI_API_KEY
-  - model_name: "model:google/omni/core-translate"
-    litellm_params:
-      model: "gemini/gemini-3.5-live-translate-preview"
       api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/omni/core-translate:3.5"
     litellm_params:
@@ -200,17 +280,9 @@ model_list:
     litellm_params:
       model: "gemini/gemma-4-31b-it"
       api_key: os.environ/GEMINI_API_KEY
-  - model_name: "model:google/omni/core-rt"
-    litellm_params:
-      model: "gemini/gemini-3.1-flash-live-preview"
-      api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/omni/core-rt:3.1"
     litellm_params:
       model: "gemini/gemini-3.1-flash-live-preview"
-      api_key: os.environ/GEMINI_API_KEY
-  - model_name: "model:google/audio/core"
-    litellm_params:
-      model: "gemini/lyria-3-pro-preview"
       api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/audio/core:3"
     litellm_params:
@@ -360,6 +432,14 @@ model_list:
     litellm_params:
       model: "openai/gpt-realtime-translate"
       api_key: os.environ/OPENAI_API_KEY
+  - model_name: "model:openai/transcribe/core-rt"
+    litellm_params:
+      model: "openai/gpt-realtime-whisper"
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: "model:openai/transcribe/core-rt:1"
+    litellm_params:
+      model: "openai/gpt-realtime-whisper"
+      api_key: os.environ/OPENAI_API_KEY
   - model_name: "model:openai/text/core:5.5"
     litellm_params:
       model: "openai/gpt-5.5"
@@ -492,9 +572,25 @@ model_list:
     litellm_params:
       model: "xai/grok-4.7"
       api_key: os.environ/XAI_API_KEY
+  - model_name: "model:xai/transcribe/core-rt"
+    litellm_params:
+      model: "xai/grok-voice-transcribe-2.0"
+      api_key: os.environ/XAI_API_KEY
+  - model_name: "model:xai/transcribe/core-rt:2.0"
+    litellm_params:
+      model: "xai/grok-voice-transcribe-2.0"
+      api_key: os.environ/XAI_API_KEY
   - model_name: "model:xai/text/ultra:4.6"
     litellm_params:
       model: "xai/grok-4.6"
+      api_key: os.environ/XAI_API_KEY
+  - model_name: "model:xai/image/core"
+    litellm_params:
+      model: "xai/grok-imagine-image-2.0"
+      api_key: os.environ/XAI_API_KEY
+  - model_name: "model:xai/image/core:2.0"
+    litellm_params:
+      model: "xai/grok-imagine-image-2.0"
       api_key: os.environ/XAI_API_KEY
   - model_name: "model:xai/text/ultra:4.5"
     litellm_params:
@@ -515,6 +611,14 @@ model_list:
   - model_name: "model:xai/text/core:4.3"
     litellm_params:
       model: "xai/grok-4.3"
+      api_key: os.environ/XAI_API_KEY
+  - model_name: "model:xai/tts/core"
+    litellm_params:
+      model: "xai/grok-tts"
+      api_key: os.environ/XAI_API_KEY
+  - model_name: "model:xai/tts/core:1"
+    litellm_params:
+      model: "xai/grok-tts"
       api_key: os.environ/XAI_API_KEY
   - model_name: "model:xai/text/core:4.20"
     litellm_params:

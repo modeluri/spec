@@ -1198,7 +1198,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/lyria-3-pro-preview.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "google/lyria-3-clip-preview",
@@ -1257,12 +1257,100 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "google/gemini-4-live",
+    "uri": "model:google/omni/core-rt:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://aistudio.google.com/docs/models/gemini-4-live",
+    "current": true
+  },
+  {
+    "id": "google/gemini-3.8-live",
+    "uri": "model:google/omni/core-rt:3.8",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://aistudio.google.com/docs/models/gemini-3.8-live",
+    "current": false
+  },
+  {
+    "id": "google/gemini-4-live-translate",
+    "uri": "model:google/omni/core-translate:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://aistudio.google.com/docs/models/gemini-4-live-translate",
+    "current": true
+  },
+  {
+    "id": "google/lyria-3.5",
+    "uri": "model:google/audio/core:3.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://aistudio.google.com/docs/models/lyria-3.5",
+    "current": true
+  },
+  {
+    "id": "google/genie-4",
+    "uri": "model:google/video/core-rt:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://aistudio.google.com/docs/models/genie-4",
+    "current": true
+  },
+  {
+    "id": "google/gemini-robotics-er-2-preview",
+    "uri": "model:google/text/core-robotics:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://aistudio.google.com/docs/robotics-overview",
+    "current": true
+  },
+  {
+    "id": "google/gemini-3.8-flash-tts",
+    "uri": "model:google/tts/core:3.8",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://aistudio.google.com/docs/models/gemini-3.8-flash-tts",
+    "current": true
+  },
+  {
+    "id": "google/gemini-3.8-flash-lite-tts",
+    "uri": "model:google/tts/light:3.8",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts",
+    "current": true
+  },
+  {
+    "id": "google/gemini-3.5-transcribe",
+    "uri": "model:google/transcribe/core:3.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://aistudio.google.com/docs/models/gemini-3.5-transcribe",
+    "current": true
+  },
+  {
+    "id": "google/gemini-decision-1",
+    "uri": "model:google/decision/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://aistudio.google.com/docs/models/gemini-decision-1",
+    "current": true
+  },
+  {
+    "id": "google/embeddinggemma-2",
+    "uri": "model:google/embed/core-open/744m:2",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/google/embeddinggemma-2",
+    "current": true
+  },
+  {
     "id": "google/gemini-3.1-flash-live-preview",
     "uri": "model:google/omni/core-rt:3.1",
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-3.1-flash-live-preview.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "google/gemini-3.5-live-translate-preview",
@@ -1270,7 +1358,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-3.5-live-translate-preview.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "google/gemini-2.5-computer-use-preview-10-2025",
@@ -1302,7 +1390,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-robotics-er-1.6-preview.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "google/gemma-3-12b-it",
@@ -1534,22 +1622,22 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-2.5-pro-tts.toml",
-    "current": true
+    "current": false
   },
   {
-    "id": "google/veo-3.1-generate-preview",
+    "id": "google/veo-3.1-generate-001",
     "uri": "model:google/video/core:3.1",
     "license": "proprietary",
     "tier_source": "registry",
-    "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/veo-3.1-generate-preview.toml",
+    "evidence": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions.md.txt",
     "current": true
   },
   {
-    "id": "google/veo-3.1-lite-generate-preview",
+    "id": "google/veo-3.1-lite-generate-001",
     "uri": "model:google/video/light:3.1",
     "license": "proprietary",
     "tier_source": "registry",
-    "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/veo-3.1-lite-generate-preview.toml",
+    "evidence": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions.md.txt",
     "current": true
   },
   {
@@ -4442,6 +4530,77 @@ export const INCOMPATIBLE = [
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-nano-banana-2.1.toml"
   },
   {
+    "id": "google/gemini-3.8-live-extended-thinking",
+    "publisher": "google",
+    "name": "Gemini 3.8 Live Extended Thinking",
+    "reason": "parameter-split",
+    "conflicts_with": "model:google/omni/core-rt:3.8",
+    "detail": "Reasoning-mode variant of Gemini 3.8 Live exposed as a separate ID; Gemini 4 Live replaces both through thinking_level.",
+    "evidence": "https://aistudio.google.com/docs/models/gemini-3.8-live-extended-thinking"
+  },
+  {
+    "id": "google/gemini-robotics-er-2-streaming-preview",
+    "publisher": "google",
+    "name": "Gemini Robotics-ER 2 Streaming Preview",
+    "reason": "parameter-split",
+    "conflicts_with": "model:google/text/core-robotics:2",
+    "detail": "Live API streaming endpoint of Gemini Robotics-ER 2 (a serving mode), not a separate release.",
+    "evidence": "https://aistudio.google.com/docs/robotics-overview"
+  },
+  {
+    "id": "google/lyria-realtime-exp",
+    "publisher": "google",
+    "name": "Lyria Realtime Experimental",
+    "reason": "missing-evidence",
+    "detail": "Experimental endpoint with no version, no price and no pinned ID, so tier and version cannot be assigned.",
+    "evidence": "https://aistudio.google.com/docs/models/lyria-realtime-exp"
+  },
+  {
+    "id": "google/veo-3.1-fast-generate-001",
+    "publisher": "google",
+    "name": "Veo 3.1 Fast Generate",
+    "reason": "parameter-split",
+    "conflicts_with": "model:google/video/core:3.1",
+    "detail": "Fast serving-latency variant of Veo 3.1 rather than a separate tier or release.",
+    "evidence": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions.md.txt"
+  },
+  {
+    "id": "google/gemini-omni-1.2-flash",
+    "publisher": "google",
+    "name": "Gemini Omni 1.2 Flash",
+    "reason": "slot-collision",
+    "conflicts_with": "model:google/video/core",
+    "detail": "Parallel `gemini-omni` video family collides on Google's `video` lineup held by primary `veo`, which stays GA on Vertex AI.",
+    "evidence": "https://aistudio.google.com/docs/models/gemini-omni-1.2-flash"
+  },
+  {
+    "id": "google/text-embedding-005",
+    "publisher": "google",
+    "name": "Text Embedding 005",
+    "reason": "slot-collision",
+    "conflicts_with": "model:google/embed/core",
+    "detail": "Parallel Vertex AI Gecko embedding family collides on Google's `embed` lineup held by `gemini-embedding`.",
+    "evidence": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions.md.txt"
+  },
+  {
+    "id": "google/text-multilingual-embedding-002",
+    "publisher": "google",
+    "name": "Text Multilingual Embedding 002",
+    "reason": "slot-collision",
+    "conflicts_with": "model:google/embed/core",
+    "detail": "Parallel Vertex AI Gecko embedding family collides on Google's `embed` lineup held by `gemini-embedding`.",
+    "evidence": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions.md.txt"
+  },
+  {
+    "id": "google/chirp-3",
+    "publisher": "google",
+    "name": "Chirp 3",
+    "reason": "slot-collision",
+    "conflicts_with": "model:google/transcribe/core",
+    "detail": "Parallel Cloud Speech-to-Text ASR family collides on Google's `transcribe` lineup held by `gemini-transcribe`.",
+    "evidence": "https://docs.cloud.google.com/speech-to-text/v2/docs/chirp_3-model"
+  },
+  {
     "id": "google/gemini-omni-1.1-flash",
     "publisher": "google",
     "name": "Gemini Omni 1.1 Flash",
@@ -5329,6 +5488,21 @@ export const SKIPPED = [
     "id": "google/gemini-3-pro-image-preview",
     "skip_reason": "snapshot-duplicate",
     "detail": "Pre-GA preview snapshot superseded by `google/gemini-3-pro-image` (`model:google/image/ultra:3`)."
+  },
+  {
+    "id": "google/gemini-embedding-2-preview",
+    "skip_reason": "snapshot-duplicate",
+    "detail": "Deprecated pre-GA preview: requests route to `google/gemini-embedding-2` (`model:google/embed/core:2`)."
+  },
+  {
+    "id": "google/veo-3.1-generate-preview",
+    "skip_reason": "snapshot-duplicate",
+    "detail": "Deprecated pre-GA preview superseded by `google/veo-3.1-generate-001` (`model:google/video/core:3.1`)."
+  },
+  {
+    "id": "google/veo-3.1-lite-generate-preview",
+    "skip_reason": "snapshot-duplicate",
+    "detail": "Deprecated pre-GA preview superseded by `google/veo-3.1-lite-generate-001` (`model:google/video/light:3.1`)."
   },
   {
     "id": "google/gemini-3.1-flash-image-preview",

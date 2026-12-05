@@ -315,6 +315,15 @@
       "evidence": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp"
     },
     {
+      "id": "google/chirp-3",
+      "publisher": "google",
+      "name": "Chirp 3",
+      "reason": "slot-collision",
+      "conflicts_with": "model:google/transcribe/core",
+      "detail": "Parallel Cloud Speech-to-Text ASR family collides on Google's `transcribe` lineup held by `gemini-transcribe`.",
+      "evidence": "https://docs.cloud.google.com/speech-to-text/v2/docs/chirp_3-model"
+    },
+    {
       "id": "google/diffusiongemma-26b-a4b-it",
       "publisher": "google",
       "name": "DiffusionGemma 26B A4B IT",
@@ -331,6 +340,15 @@
       "conflicts_with": "model:google/text/ultra:3.1",
       "detail": "Tool-use parameter/behaviour variant of Gemini 3.1 Pro Preview rather than a separate tier or release.",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-3.1-pro-preview-customtools.toml"
+    },
+    {
+      "id": "google/gemini-3.8-live-extended-thinking",
+      "publisher": "google",
+      "name": "Gemini 3.8 Live Extended Thinking",
+      "reason": "parameter-split",
+      "conflicts_with": "model:google/omni/core-rt:3.8",
+      "detail": "Reasoning-mode variant of Gemini 3.8 Live exposed as a separate ID; Gemini 4 Live replaces both through thinking_level.",
+      "evidence": "https://aistudio.google.com/docs/models/gemini-3.8-live-extended-thinking"
     },
     {
       "id": "google/gemini-flash-latest",
@@ -367,6 +385,15 @@
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-omni-1.1-flash.toml"
     },
     {
+      "id": "google/gemini-omni-1.2-flash",
+      "publisher": "google",
+      "name": "Gemini Omni 1.2 Flash",
+      "reason": "slot-collision",
+      "conflicts_with": "model:google/video/core",
+      "detail": "Parallel `gemini-omni` video family collides on Google's `video` lineup held by primary `veo`, which stays GA on Vertex AI.",
+      "evidence": "https://aistudio.google.com/docs/models/gemini-omni-1.2-flash"
+    },
+    {
       "id": "google/gemini-omni-flash-preview",
       "publisher": "google",
       "name": "Gemini Omni Flash Preview",
@@ -374,6 +401,15 @@
       "conflicts_with": "model:google/video/light",
       "detail": "Parallel `gemini-omni` video family collides on Google's `video` lineup held by primary `veo`.",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-omni-flash-preview.toml"
+    },
+    {
+      "id": "google/gemini-robotics-er-2-streaming-preview",
+      "publisher": "google",
+      "name": "Gemini Robotics-ER 2 Streaming Preview",
+      "reason": "parameter-split",
+      "conflicts_with": "model:google/text/core-robotics:2",
+      "detail": "Live API streaming endpoint of Gemini Robotics-ER 2 (a serving mode), not a separate release.",
+      "evidence": "https://aistudio.google.com/docs/robotics-overview"
     },
     {
       "id": "google/gemma-3n-e2b-it",
@@ -406,6 +442,41 @@
       "reason": "opaque-size",
       "detail": "Published with proprietary effective-parameter label (`E4B`) without verifiable total/active physical parameter counts.",
       "evidence": "https://huggingface.co/google/gemma-4-E4B-it"
+    },
+    {
+      "id": "google/lyria-realtime-exp",
+      "publisher": "google",
+      "name": "Lyria Realtime Experimental",
+      "reason": "missing-evidence",
+      "detail": "Experimental endpoint with no version, no price and no pinned ID, so tier and version cannot be assigned.",
+      "evidence": "https://aistudio.google.com/docs/models/lyria-realtime-exp"
+    },
+    {
+      "id": "google/text-embedding-005",
+      "publisher": "google",
+      "name": "Text Embedding 005",
+      "reason": "slot-collision",
+      "conflicts_with": "model:google/embed/core",
+      "detail": "Parallel Vertex AI Gecko embedding family collides on Google's `embed` lineup held by `gemini-embedding`.",
+      "evidence": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions.md.txt"
+    },
+    {
+      "id": "google/text-multilingual-embedding-002",
+      "publisher": "google",
+      "name": "Text Multilingual Embedding 002",
+      "reason": "slot-collision",
+      "conflicts_with": "model:google/embed/core",
+      "detail": "Parallel Vertex AI Gecko embedding family collides on Google's `embed` lineup held by `gemini-embedding`.",
+      "evidence": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions.md.txt"
+    },
+    {
+      "id": "google/veo-3.1-fast-generate-001",
+      "publisher": "google",
+      "name": "Veo 3.1 Fast Generate",
+      "reason": "parameter-split",
+      "conflicts_with": "model:google/video/core:3.1",
+      "detail": "Fast serving-latency variant of Veo 3.1 rather than a separate tier or release.",
+      "evidence": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions.md.txt"
     },
     {
       "id": "google/veo-3.1-fast-generate-preview",

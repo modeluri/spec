@@ -47,14 +47,15 @@ const incompatibleIds = new Set(INCOMPATIBLE.map((x) => x.id));
 let carriedOver = [];
 if (fetchMode) {
   const previous = await loadCatalog(DEFAULT_CATALOG_PATH);
-  const gone = [...CLASSIFICATION, ...INCOMPATIBLE].map((x) => x.id).filter(
+  const gone = [...CLASSIFICATION, ...INCOMPATIBLE, ...SKIPPED].map((x) => x.id).filter(
     (id) => !rawCatalog.models[id] && !Object.hasOwn(supplement?.models || {}, id),
   );
   const v1ByCanonical = indexProvidersByCanonical(rawCatalog);
   const hostless = CLASSIFICATION.filter((item) => {
     if (!rawCatalog.models[item.id] || item.former_native !== undefined) return false;
     const pub = item.id.split("/")[0];
-    return Object.keys(resolveNativeHosts(rawCatalog, v1ByCanonical, item.id, pub, incompatibleIds)).length === 0;
+    // also models v1 lists without their publisher's own host (v2 may have it)
+    return !Object.hasOwn(resolveNativeHosts(rawCatalog, v1ByCanonical, item.id, pub, incompatibleIds), pub);
   }).map((item) => item.id);
   if (gone.length || hostless.length) {
     const v2 = await (await fetch("https://models.dev/experimental/v2.0/api.json")).json();
@@ -65,7 +66,7 @@ if (fetchMode) {
     if (hostless.length) {
       const v2Hosted = mergeV2Hosts(rawCatalog, hostless, v2);
       if (v2Hosted.length) {
-        console.warn(`recovered v2-only hosts from the v2 API: ${v2Hosted.join(", ")}`);
+        console.warn(`recovered hosts from the v2 API: ${v2Hosted.join(", ")}`);
       }
     }
   }
