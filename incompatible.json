@@ -5,6 +5,24 @@
   "note": "Real models from https://models.dev that cannot be assigned a canonical model URI under SPEC.md v0.3.0 without bending the grammar or guessing unverifiable facts. A resolver never resolves entries from this file. See SPEC.md, section 5.1.",
   "entries": [
     {
+      "id": "alibaba/happyhorse-1.0",
+      "publisher": "alibaba",
+      "name": "HappyHorse-1.0",
+      "reason": "slot-collision",
+      "conflicts_with": "model:alibaba/video/core",
+      "detail": "Parallel HappyHorse video family, versioned 1.x, collides on Alibaba's closed `video/core` slot held by Wan3.0.",
+      "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    },
+    {
+      "id": "alibaba/happyhorse-1.1",
+      "publisher": "alibaba",
+      "name": "HappyHorse-1.1",
+      "reason": "slot-collision",
+      "conflicts_with": "model:alibaba/video/core",
+      "detail": "Parallel HappyHorse video family, versioned 1.x, collides on Alibaba's closed `video/core` slot held by Wan3.0.",
+      "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    },
+    {
       "id": "alibaba/qwen-flash",
       "publisher": "alibaba",
       "name": "Qwen Flash",
@@ -185,6 +203,33 @@
       "conflicts_with": "model:alibaba/embed/core",
       "detail": "Unversioned parallel multimodal embedding family collides on Alibaba's closed `embed` lineup held by Qwen3.7 Text Embedding.",
       "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    },
+    {
+      "id": "amazon/titan-embed-image-v1",
+      "publisher": "amazon",
+      "name": "Titan Multimodal Embeddings G1",
+      "reason": "slot-collision",
+      "conflicts_with": "model:amazon/embed/core",
+      "detail": "Legacy Titan embedding family collides on Amazon's closed `embed/core` slot held by Nova Multimodal Embeddings; its own version numbers overlap Nova's.",
+      "evidence": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-multimodal-embeddings-g1.html"
+    },
+    {
+      "id": "amazon/titan-embed-text-v1",
+      "publisher": "amazon",
+      "name": "Titan Embeddings G1 - Text",
+      "reason": "slot-collision",
+      "conflicts_with": "model:amazon/embed/core",
+      "detail": "Legacy Titan embedding family collides on Amazon's closed `embed/core` slot held by Nova Multimodal Embeddings; its own version numbers overlap Nova's.",
+      "evidence": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-embeddings-g1---text.html"
+    },
+    {
+      "id": "amazon/titan-embed-text-v2",
+      "publisher": "amazon",
+      "name": "Titan Text Embeddings V2",
+      "reason": "slot-collision",
+      "conflicts_with": "model:amazon/embed/core",
+      "detail": "Legacy Titan embedding family collides on Amazon's closed `embed/core` slot held by Nova Multimodal Embeddings; its own version numbers overlap Nova's.",
+      "evidence": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-text-embeddings-v2.html"
     },
     {
       "id": "black-forest-labs/flux-1-kontext-dev",

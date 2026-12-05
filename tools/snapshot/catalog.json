@@ -8318,6 +8318,96 @@
      "name": "Qwen3.7 Text Embedding Flash",
      "canonical_model_id": "alibaba/qwen3.7-text-embedding-flash"
     },
+    "wan3.0-video": {
+     "id": "wan3.0-video",
+     "name": "Wan3.0",
+     "canonical_model_id": "alibaba/wan3.0-video"
+    },
+    "wan3.0-video-prime": {
+     "id": "wan3.0-video-prime",
+     "name": "Wan3.0-Video-Prime",
+     "canonical_model_id": "alibaba/wan3.0-video-prime"
+    },
+    "wan2.7-videoedit": {
+     "id": "wan2.7-videoedit",
+     "name": "Wan2.7 Video Edit",
+     "canonical_model_id": "alibaba/wan2.7"
+    },
+    "wan2.7-t2v": {
+     "id": "wan2.7-t2v",
+     "name": "Wan2.7 Text-to-Video",
+     "canonical_model_id": "alibaba/wan2.7"
+    },
+    "wan2.7-i2v": {
+     "id": "wan2.7-i2v",
+     "name": "Wan2.7 Image-to-Video",
+     "canonical_model_id": "alibaba/wan2.7"
+    },
+    "wan2.7-r2v": {
+     "id": "wan2.7-r2v",
+     "name": "Wan2.7 Reference-to-Video",
+     "canonical_model_id": "alibaba/wan2.7"
+    },
+    "wan2.6-i2v-flash": {
+     "id": "wan2.6-i2v-flash",
+     "name": "Wan2.6 Image-to-Video Flash",
+     "canonical_model_id": "alibaba/wan2.6"
+    },
+    "wan2.6-r2v-flash": {
+     "id": "wan2.6-r2v-flash",
+     "name": "Wan2.6 Reference-to-Video Flash",
+     "canonical_model_id": "alibaba/wan2.6"
+    },
+    "wan2.6-i2v": {
+     "id": "wan2.6-i2v",
+     "name": "Wan2.6 Image-to-Video",
+     "canonical_model_id": "alibaba/wan2.6"
+    },
+    "wan2.6-r2v": {
+     "id": "wan2.6-r2v",
+     "name": "Wan2.6 Reference-to-Video",
+     "canonical_model_id": "alibaba/wan2.6"
+    },
+    "wan2.6-t2v": {
+     "id": "wan2.6-t2v",
+     "name": "Wan2.6 Text-to-Video",
+     "canonical_model_id": "alibaba/wan2.6"
+    },
+    "happyhorse-1.1-r2v": {
+     "id": "happyhorse-1.1-r2v",
+     "name": "HappyHorse-1.1 Reference-to-Video",
+     "canonical_model_id": "alibaba/happyhorse-1.1"
+    },
+    "happyhorse-1.1-t2v": {
+     "id": "happyhorse-1.1-t2v",
+     "name": "HappyHorse-1.1 Text-to-Video",
+     "canonical_model_id": "alibaba/happyhorse-1.1"
+    },
+    "happyhorse-1.1-i2v": {
+     "id": "happyhorse-1.1-i2v",
+     "name": "HappyHorse-1.1 Image-to-Video",
+     "canonical_model_id": "alibaba/happyhorse-1.1"
+    },
+    "happyhorse-1.0-video-edit": {
+     "id": "happyhorse-1.0-video-edit",
+     "name": "HappyHorse-1.0 Video Edit",
+     "canonical_model_id": "alibaba/happyhorse-1.0"
+    },
+    "happyhorse-1.0-r2v": {
+     "id": "happyhorse-1.0-r2v",
+     "name": "HappyHorse-1.0 Reference-to-Video",
+     "canonical_model_id": "alibaba/happyhorse-1.0"
+    },
+    "happyhorse-1.0-t2v": {
+     "id": "happyhorse-1.0-t2v",
+     "name": "HappyHorse-1.0 Text-to-Video",
+     "canonical_model_id": "alibaba/happyhorse-1.0"
+    },
+    "happyhorse-1.0-i2v": {
+     "id": "happyhorse-1.0-i2v",
+     "name": "HappyHorse-1.0 Image-to-Video",
+     "canonical_model_id": "alibaba/happyhorse-1.0"
+    },
     "qwen3.8-27b": {
      "id": "qwen3.8-27b",
      "name": "Qwen3.8 27B",
@@ -66261,6 +66351,21 @@
      "name": "Seedance 2.5 Flash",
      "canonical_model_id": "bytedance-seed/seedance-2.5-flash"
     },
+    "bytedance/seedream-5.5": {
+     "id": "bytedance/seedream-5.5",
+     "name": "Seedream 5.5",
+     "canonical_model_id": "bytedance-seed/seedream-5.5"
+    },
+    "minimax/minimax-h3-image": {
+     "id": "minimax/minimax-h3-image",
+     "name": "MiniMax H3 Image",
+     "canonical_model_id": "minimax/MiniMax-H3-Image"
+    },
+    "minimax/minimax-h3-image-highspeed": {
+     "id": "minimax/minimax-h3-image-highspeed",
+     "name": "MiniMax H3 Image Highspeed",
+     "canonical_model_id": "minimax/MiniMax-H3-Image-Highspeed"
+    },
     "openai/gpt-live-1.1": {
      "id": "openai/gpt-live-1.1",
      "name": "GPT-Live 1.1",
@@ -83535,6 +83640,21 @@
       "input": 0,
       "output": 0
      }
+    },
+    "wan3.0-video": {
+     "id": "wan3.0-video",
+     "name": "Wan3.0",
+     "canonical_model_id": "alibaba/wan3.0-video"
+    },
+    "qwen-audio-3.0-tts-plus": {
+     "id": "qwen-audio-3.0-tts-plus",
+     "name": "Qwen-Audio-3.0-TTS Plus",
+     "canonical_model_id": "alibaba/qwen-audio-3.0-tts-plus"
+    },
+    "qwen-audio-3.0-asr-flash": {
+     "id": "qwen-audio-3.0-asr-flash",
+     "name": "Qwen-Audio-3.0-ASR Flash",
+     "canonical_model_id": "alibaba/qwen-audio-3.0-asr-flash"
     }
    }
   },
@@ -111480,6 +111600,56 @@
      "id": "MiniMax-H3-Max",
      "name": "MiniMax H3 Max",
      "canonical_model_id": "minimax/MiniMax-H3-Max"
+    },
+    "MiniMax-H3-Image": {
+     "id": "MiniMax-H3-Image",
+     "name": "MiniMax H3 Image",
+     "canonical_model_id": "minimax/MiniMax-H3-Image"
+    },
+    "MiniMax-H3-Image-Highspeed": {
+     "id": "MiniMax-H3-Image-Highspeed",
+     "name": "MiniMax H3 Image Highspeed",
+     "canonical_model_id": "minimax/MiniMax-H3-Image-Highspeed"
+    },
+    "image-01-live": {
+     "id": "image-01-live",
+     "name": "MiniMax image-01-live",
+     "canonical_model_id": "minimax/image-01-live"
+    },
+    "speech-2.8-hd": {
+     "id": "speech-2.8-hd",
+     "name": "Speech 2.8 HD",
+     "canonical_model_id": "minimax/speech-2.8-hd"
+    },
+    "speech-2.8-turbo": {
+     "id": "speech-2.8-turbo",
+     "name": "Speech 2.8 Turbo",
+     "canonical_model_id": "minimax/speech-2.8-turbo"
+    },
+    "speech-2.6-hd": {
+     "id": "speech-2.6-hd",
+     "name": "Speech 2.6 HD",
+     "canonical_model_id": "minimax/speech-2.6-hd"
+    },
+    "speech-2.6-turbo": {
+     "id": "speech-2.6-turbo",
+     "name": "Speech 2.6 Turbo",
+     "canonical_model_id": "minimax/speech-2.6-turbo"
+    },
+    "speech-02-hd": {
+     "id": "speech-02-hd",
+     "name": "Speech 02 HD",
+     "canonical_model_id": "minimax/speech-02-hd"
+    },
+    "speech-02-turbo": {
+     "id": "speech-02-turbo",
+     "name": "Speech 02 Turbo",
+     "canonical_model_id": "minimax/speech-02-turbo"
+    },
+    "asr-1.0": {
+     "id": "asr-1.0",
+     "name": "ASR 1.0",
+     "canonical_model_id": "minimax/asr-1.0"
     },
     "MiniMax-H3": {
      "id": "MiniMax-H3",
@@ -196557,6 +196727,91 @@
      "name": "Qwen3.7 Text Embedding",
      "canonical_model_id": "alibaba/qwen3.7-text-embedding"
     },
+    "wan3.0-video": {
+     "id": "wan3.0-video",
+     "name": "Wan3.0",
+     "canonical_model_id": "alibaba/wan3.0-video"
+    },
+    "wan3.0-video-prime": {
+     "id": "wan3.0-video-prime",
+     "name": "Wan3.0-Video-Prime",
+     "canonical_model_id": "alibaba/wan3.0-video-prime"
+    },
+    "wan2.7-videoedit": {
+     "id": "wan2.7-videoedit",
+     "name": "Wan2.7 Video Edit",
+     "canonical_model_id": "alibaba/wan2.7"
+    },
+    "wan2.7-t2v": {
+     "id": "wan2.7-t2v",
+     "name": "Wan2.7 Text-to-Video",
+     "canonical_model_id": "alibaba/wan2.7"
+    },
+    "wan2.7-i2v": {
+     "id": "wan2.7-i2v",
+     "name": "Wan2.7 Image-to-Video",
+     "canonical_model_id": "alibaba/wan2.7"
+    },
+    "wan2.7-r2v": {
+     "id": "wan2.7-r2v",
+     "name": "Wan2.7 Reference-to-Video",
+     "canonical_model_id": "alibaba/wan2.7"
+    },
+    "wan2.6-i2v-flash": {
+     "id": "wan2.6-i2v-flash",
+     "name": "Wan2.6 Image-to-Video Flash",
+     "canonical_model_id": "alibaba/wan2.6"
+    },
+    "wan2.6-r2v-flash": {
+     "id": "wan2.6-r2v-flash",
+     "name": "Wan2.6 Reference-to-Video Flash",
+     "canonical_model_id": "alibaba/wan2.6"
+    },
+    "wan2.6-i2v": {
+     "id": "wan2.6-i2v",
+     "name": "Wan2.6 Image-to-Video",
+     "canonical_model_id": "alibaba/wan2.6"
+    },
+    "wan2.6-r2v": {
+     "id": "wan2.6-r2v",
+     "name": "Wan2.6 Reference-to-Video",
+     "canonical_model_id": "alibaba/wan2.6"
+    },
+    "wan2.6-t2v": {
+     "id": "wan2.6-t2v",
+     "name": "Wan2.6 Text-to-Video",
+     "canonical_model_id": "alibaba/wan2.6"
+    },
+    "qwen-audio-3.1-tts-plus": {
+     "id": "qwen-audio-3.1-tts-plus",
+     "name": "Qwen-Audio-3.1-TTS Plus",
+     "canonical_model_id": "alibaba/qwen-audio-3.1-tts-plus"
+    },
+    "qwen-audio-3.1-tts-flash": {
+     "id": "qwen-audio-3.1-tts-flash",
+     "name": "Qwen-Audio-3.1-TTS Flash",
+     "canonical_model_id": "alibaba/qwen-audio-3.1-tts-flash"
+    },
+    "qwen-audio-3.0-tts-plus": {
+     "id": "qwen-audio-3.0-tts-plus",
+     "name": "Qwen-Audio-3.0-TTS Plus",
+     "canonical_model_id": "alibaba/qwen-audio-3.0-tts-plus"
+    },
+    "qwen-audio-3.0-tts-flash": {
+     "id": "qwen-audio-3.0-tts-flash",
+     "name": "Qwen-Audio-3.0-TTS Flash",
+     "canonical_model_id": "alibaba/qwen-audio-3.0-tts-flash"
+    },
+    "qwen-audio-3.1-asr-flash": {
+     "id": "qwen-audio-3.1-asr-flash",
+     "name": "Qwen-Audio-3.1-ASR Flash",
+     "canonical_model_id": "alibaba/qwen-audio-3.1-asr-flash"
+    },
+    "qwen-audio-3.0-asr-flash": {
+     "id": "qwen-audio-3.0-asr-flash",
+     "name": "Qwen-Audio-3.0-ASR Flash",
+     "canonical_model_id": "alibaba/qwen-audio-3.0-asr-flash"
+    },
     "tongyi-embedding-vision-plus": {
      "id": "tongyi-embedding-vision-plus",
      "name": "Tongyi Embedding-Vision-Plus",
@@ -196566,6 +196821,41 @@
      "id": "tongyi-embedding-vision-flash",
      "name": "Tongyi Embedding-Vision-Flash",
      "canonical_model_id": "alibaba/tongyi-embedding-vision-flash"
+    },
+    "happyhorse-1.1-r2v": {
+     "id": "happyhorse-1.1-r2v",
+     "name": "HappyHorse-1.1 Reference-to-Video",
+     "canonical_model_id": "alibaba/happyhorse-1.1"
+    },
+    "happyhorse-1.1-t2v": {
+     "id": "happyhorse-1.1-t2v",
+     "name": "HappyHorse-1.1 Text-to-Video",
+     "canonical_model_id": "alibaba/happyhorse-1.1"
+    },
+    "happyhorse-1.1-i2v": {
+     "id": "happyhorse-1.1-i2v",
+     "name": "HappyHorse-1.1 Image-to-Video",
+     "canonical_model_id": "alibaba/happyhorse-1.1"
+    },
+    "happyhorse-1.0-video-edit": {
+     "id": "happyhorse-1.0-video-edit",
+     "name": "HappyHorse-1.0 Video Edit",
+     "canonical_model_id": "alibaba/happyhorse-1.0"
+    },
+    "happyhorse-1.0-r2v": {
+     "id": "happyhorse-1.0-r2v",
+     "name": "HappyHorse-1.0 Reference-to-Video",
+     "canonical_model_id": "alibaba/happyhorse-1.0"
+    },
+    "happyhorse-1.0-t2v": {
+     "id": "happyhorse-1.0-t2v",
+     "name": "HappyHorse-1.0 Text-to-Video",
+     "canonical_model_id": "alibaba/happyhorse-1.0"
+    },
+    "happyhorse-1.0-i2v": {
+     "id": "happyhorse-1.0-i2v",
+     "name": "HappyHorse-1.0 Image-to-Video",
+     "canonical_model_id": "alibaba/happyhorse-1.0"
     },
     "qwen3.8-27b": {
      "id": "qwen3.8-27b",
@@ -225418,6 +225708,96 @@
      "name": "Voxtral Mini TTS",
      "canonical_model_id": "mistral/voxtral-mini-tts-2603"
     },
+    "alibaba/wan-3.0": {
+     "id": "alibaba/wan-3.0",
+     "name": "Wan 3.0",
+     "canonical_model_id": "alibaba/wan3.0-video"
+    },
+    "alibaba/wan-3.0-prime": {
+     "id": "alibaba/wan-3.0-prime",
+     "name": "Wan 3.0 Prime",
+     "canonical_model_id": "alibaba/wan3.0-video-prime"
+    },
+    "qwen/qwen-audio-3.1-tts-plus": {
+     "id": "qwen/qwen-audio-3.1-tts-plus",
+     "name": "Qwen-Audio-3.1-TTS Plus",
+     "canonical_model_id": "alibaba/qwen-audio-3.1-tts-plus"
+    },
+    "qwen/qwen-audio-3.1-tts-flash": {
+     "id": "qwen/qwen-audio-3.1-tts-flash",
+     "name": "Qwen-Audio-3.1-TTS Flash",
+     "canonical_model_id": "alibaba/qwen-audio-3.1-tts-flash"
+    },
+    "qwen/qwen-audio-3.0-tts-plus": {
+     "id": "qwen/qwen-audio-3.0-tts-plus",
+     "name": "Qwen-Audio-3.0-TTS Plus",
+     "canonical_model_id": "alibaba/qwen-audio-3.0-tts-plus"
+    },
+    "qwen/qwen-audio-3.0-tts-flash": {
+     "id": "qwen/qwen-audio-3.0-tts-flash",
+     "name": "Qwen-Audio-3.0-TTS Flash",
+     "canonical_model_id": "alibaba/qwen-audio-3.0-tts-flash"
+    },
+    "qwen/qwen3-asr-1.7b": {
+     "id": "qwen/qwen3-asr-1.7b",
+     "name": "Qwen3 ASR 1.7B",
+     "canonical_model_id": "alibaba/qwen3-asr-1.7b"
+    },
+    "qwen/qwen3-asr-0.6b": {
+     "id": "qwen/qwen3-asr-0.6b",
+     "name": "Qwen3 ASR 0.6B",
+     "canonical_model_id": "alibaba/qwen3-asr-0.6b"
+    },
+    "bytedance-seed/seedream-5-5": {
+     "id": "bytedance-seed/seedream-5-5",
+     "name": "Seedream 5.5",
+     "canonical_model_id": "bytedance-seed/seedream-5.5"
+    },
+    "bytedance-seed/seedream-5-0-pro": {
+     "id": "bytedance-seed/seedream-5-0-pro",
+     "name": "Seedream 5.0 Pro",
+     "canonical_model_id": "bytedance-seed/seedream-5.0-pro"
+    },
+    "bytedance-seed/seedream-5-0-flash": {
+     "id": "bytedance-seed/seedream-5-0-flash",
+     "name": "Seedream 5.0 Flash",
+     "canonical_model_id": "bytedance-seed/seedream-5.0-flash"
+    },
+    "bytedance-seed/seedream-5-0-lite": {
+     "id": "bytedance-seed/seedream-5-0-lite",
+     "name": "Seedream 5.0 Lite",
+     "canonical_model_id": "bytedance-seed/seedream-5.0-lite"
+    },
+    "bytedance-seed/seedream-4.5": {
+     "id": "bytedance-seed/seedream-4.5",
+     "name": "Seedream 4.5",
+     "canonical_model_id": "bytedance-seed/seedream-4.5"
+    },
+    "bytedance-seed/seed-audio-1-0": {
+     "id": "bytedance-seed/seed-audio-1-0",
+     "name": "Seed Audio 1.0",
+     "canonical_model_id": "bytedance-seed/seed-audio-1.0"
+    },
+    "minimax/minimax-h3-image": {
+     "id": "minimax/minimax-h3-image",
+     "name": "MiniMax H3 Image",
+     "canonical_model_id": "minimax/MiniMax-H3-Image"
+    },
+    "minimax/minimax-h3-image-highspeed": {
+     "id": "minimax/minimax-h3-image-highspeed",
+     "name": "MiniMax H3 Image Highspeed",
+     "canonical_model_id": "minimax/MiniMax-H3-Image-Highspeed"
+    },
+    "minimax/speech-2.8-hd": {
+     "id": "minimax/speech-2.8-hd",
+     "name": "Speech 2.8 HD",
+     "canonical_model_id": "minimax/speech-2.8-hd"
+    },
+    "minimax/speech-2.8-turbo": {
+     "id": "minimax/speech-2.8-turbo",
+     "name": "Speech 2.8 Turbo",
+     "canonical_model_id": "minimax/speech-2.8-turbo"
+    },
     "google/chirp-3": {
      "id": "google/chirp-3",
      "name": "Chirp 3",
@@ -225427,6 +225807,31 @@
      "id": "cohere/embed-english-v3.0",
      "name": "Embed English 3",
      "canonical_model_id": "cohere/embed-english-v3.0"
+    },
+    "alibaba/happyhorse-1.1": {
+     "id": "alibaba/happyhorse-1.1",
+     "name": "HappyHorse-1.1",
+     "canonical_model_id": "alibaba/happyhorse-1.1"
+    },
+    "alibaba/happyhorse-1.0": {
+     "id": "alibaba/happyhorse-1.0",
+     "name": "HappyHorse-1.0",
+     "canonical_model_id": "alibaba/happyhorse-1.0"
+    },
+    "amazon/titan-embed-text-v2": {
+     "id": "amazon/titan-embed-text-v2",
+     "name": "Titan Text Embeddings V2",
+     "canonical_model_id": "amazon/titan-embed-text-v2"
+    },
+    "amazon/titan-embed-text-v1": {
+     "id": "amazon/titan-embed-text-v1",
+     "name": "Titan Embeddings G1 - Text",
+     "canonical_model_id": "amazon/titan-embed-text-v1"
+    },
+    "amazon/titan-embed-image-v1": {
+     "id": "amazon/titan-embed-image-v1",
+     "name": "Titan Multimodal Embeddings G1",
+     "canonical_model_id": "amazon/titan-embed-image-v1"
     },
     "google/gemini-embedding-2-preview": {
      "id": "google/gemini-embedding-2-preview",
@@ -235857,10 +236262,40 @@
      "name": "Embed Multilingual 3",
      "canonical_model_id": "cohere/embed-multilingual-v3.0"
     },
+    "amazon.nova-2-5-sonic": {
+     "id": "amazon.nova-2-5-sonic",
+     "name": "Nova 2.5 Sonic",
+     "canonical_model_id": "amazon/nova-2-5-sonic"
+    },
+    "amazon.nova-2-sonic-v1:0": {
+     "id": "amazon.nova-2-sonic-v1:0",
+     "name": "Nova 2 Sonic",
+     "canonical_model_id": "amazon/nova-2-sonic"
+    },
+    "amazon.nova-2-multimodal-embeddings-v1:0": {
+     "id": "amazon.nova-2-multimodal-embeddings-v1:0",
+     "name": "Nova Multimodal Embeddings",
+     "canonical_model_id": "amazon/nova-2-multimodal-embeddings"
+    },
     "cohere.embed-english-v3": {
      "id": "cohere.embed-english-v3",
      "name": "Embed English 3",
      "canonical_model_id": "cohere/embed-english-v3.0"
+    },
+    "amazon.titan-embed-text-v2:0": {
+     "id": "amazon.titan-embed-text-v2:0",
+     "name": "Titan Text Embeddings V2",
+     "canonical_model_id": "amazon/titan-embed-text-v2"
+    },
+    "amazon.titan-embed-text-v1": {
+     "id": "amazon.titan-embed-text-v1",
+     "name": "Titan Embeddings G1 - Text",
+     "canonical_model_id": "amazon/titan-embed-text-v1"
+    },
+    "amazon.titan-embed-image-v1": {
+     "id": "amazon.titan-embed-image-v1",
+     "name": "Titan Multimodal Embeddings G1",
+     "canonical_model_id": "amazon/titan-embed-image-v1"
     }
    }
   },
@@ -264119,6 +264554,66 @@
      "name": "MiniMax H3 Max",
      "canonical_model_id": "minimax/MiniMax-H3-Max"
     },
+    "bytedance/seedream-5.5": {
+     "id": "bytedance/seedream-5.5",
+     "name": "Seedream 5.5",
+     "canonical_model_id": "bytedance-seed/seedream-5.5"
+    },
+    "bytedance/seedream-5-pro": {
+     "id": "bytedance/seedream-5-pro",
+     "name": "Seedream 5 Pro",
+     "canonical_model_id": "bytedance-seed/seedream-5.0-pro"
+    },
+    "bytedance/seedream-5-lite": {
+     "id": "bytedance/seedream-5-lite",
+     "name": "Seedream 5 Lite",
+     "canonical_model_id": "bytedance-seed/seedream-5.0-lite"
+    },
+    "bytedance/seedream-4.5": {
+     "id": "bytedance/seedream-4.5",
+     "name": "Seedream 4.5",
+     "canonical_model_id": "bytedance-seed/seedream-4.5"
+    },
+    "minimax/h3-image": {
+     "id": "minimax/h3-image",
+     "name": "MiniMax H3 Image",
+     "canonical_model_id": "minimax/MiniMax-H3-Image"
+    },
+    "minimax/h3-image-highspeed": {
+     "id": "minimax/h3-image-highspeed",
+     "name": "MiniMax H3 Image Highspeed",
+     "canonical_model_id": "minimax/MiniMax-H3-Image-Highspeed"
+    },
+    "minimax/speech-2.8-hd": {
+     "id": "minimax/speech-2.8-hd",
+     "name": "Speech 2.8 HD",
+     "canonical_model_id": "minimax/speech-2.8-hd"
+    },
+    "minimax/speech-2.8-turbo": {
+     "id": "minimax/speech-2.8-turbo",
+     "name": "Speech 2.8 Turbo",
+     "canonical_model_id": "minimax/speech-2.8-turbo"
+    },
+    "minimax/speech-2.6-hd": {
+     "id": "minimax/speech-2.6-hd",
+     "name": "Speech 2.6 HD",
+     "canonical_model_id": "minimax/speech-2.6-hd"
+    },
+    "minimax/speech-2.6-turbo": {
+     "id": "minimax/speech-2.6-turbo",
+     "name": "Speech 2.6 Turbo",
+     "canonical_model_id": "minimax/speech-2.6-turbo"
+    },
+    "minimax/speech-02-hd": {
+     "id": "minimax/speech-02-hd",
+     "name": "Speech 02 HD",
+     "canonical_model_id": "minimax/speech-02-hd"
+    },
+    "minimax/speech-02-turbo": {
+     "id": "minimax/speech-02-turbo",
+     "name": "Speech 02 Turbo",
+     "canonical_model_id": "minimax/speech-02-turbo"
+    },
     "google/gemini-omni-1.2-flash": {
      "id": "google/gemini-omni-1.2-flash",
      "name": "Gemini Omni 1.2 Flash",
@@ -264133,6 +264628,31 @@
      "id": "black-forest-labs/flux-1-kontext-max",
      "name": "FLUX.1 Kontext [max]",
      "canonical_model_id": "black-forest-labs/flux-kontext-max"
+    },
+    "alibaba/hh1.1-i2v": {
+     "id": "alibaba/hh1.1-i2v",
+     "name": "HappyHorse 1.1 I2V",
+     "canonical_model_id": "alibaba/happyhorse-1.1"
+    },
+    "alibaba/hh1.1-t2v": {
+     "id": "alibaba/hh1.1-t2v",
+     "name": "HappyHorse 1.1 T2V",
+     "canonical_model_id": "alibaba/happyhorse-1.1"
+    },
+    "alibaba/hh1.1-r2v": {
+     "id": "alibaba/hh1.1-r2v",
+     "name": "HappyHorse 1.1 R2V",
+     "canonical_model_id": "alibaba/happyhorse-1.1"
+    },
+    "alibaba/hh1-t2v": {
+     "id": "alibaba/hh1-t2v",
+     "name": "HappyHorse 1.0 T2V",
+     "canonical_model_id": "alibaba/happyhorse-1.0"
+    },
+    "alibaba/hh1-i2v": {
+     "id": "alibaba/hh1-i2v",
+     "name": "HappyHorse 1.0 I2V",
+     "canonical_model_id": "alibaba/happyhorse-1.0"
     },
     "openai/gpt-image-1.5": {
      "id": "openai/gpt-image-1.5",
@@ -352119,6 +352639,21 @@
       "input": 0,
       "output": 0
      }
+    },
+    "wan3.0-video": {
+     "id": "wan3.0-video",
+     "name": "Wan3.0",
+     "canonical_model_id": "alibaba/wan3.0-video"
+    },
+    "qwen-audio-3.0-tts-plus": {
+     "id": "qwen-audio-3.0-tts-plus",
+     "name": "Qwen-Audio-3.0-TTS Plus",
+     "canonical_model_id": "alibaba/qwen-audio-3.0-tts-plus"
+    },
+    "qwen-audio-3.0-asr-flash": {
+     "id": "qwen-audio-3.0-asr-flash",
+     "name": "Qwen-Audio-3.0-ASR Flash",
+     "canonical_model_id": "alibaba/qwen-audio-3.0-asr-flash"
     }
    }
   },
@@ -365844,6 +366379,11 @@
      "name": "Seedance 2.5 Flash",
      "canonical_model_id": "bytedance-seed/seedance-2.5-flash"
     },
+    "doubao-embedding-vision-251215": {
+     "id": "doubao-embedding-vision-251215",
+     "name": "Doubao Embedding Vision",
+     "canonical_model_id": "bytedance-seed/doubao-embedding-vision"
+    },
     "doubao-seedance-2-5-260628": {
      "id": "doubao-seedance-2-5-260628",
      "name": "Seedance 2.5",
@@ -372060,6 +372600,56 @@
      "id": "MiniMax-H3-Max",
      "name": "MiniMax H3 Max",
      "canonical_model_id": "minimax/MiniMax-H3-Max"
+    },
+    "MiniMax-H3-Image": {
+     "id": "MiniMax-H3-Image",
+     "name": "MiniMax H3 Image",
+     "canonical_model_id": "minimax/MiniMax-H3-Image"
+    },
+    "MiniMax-H3-Image-Highspeed": {
+     "id": "MiniMax-H3-Image-Highspeed",
+     "name": "MiniMax H3 Image Highspeed",
+     "canonical_model_id": "minimax/MiniMax-H3-Image-Highspeed"
+    },
+    "image-01-live": {
+     "id": "image-01-live",
+     "name": "MiniMax image-01-live",
+     "canonical_model_id": "minimax/image-01-live"
+    },
+    "speech-2.8-hd": {
+     "id": "speech-2.8-hd",
+     "name": "Speech 2.8 HD",
+     "canonical_model_id": "minimax/speech-2.8-hd"
+    },
+    "speech-2.8-turbo": {
+     "id": "speech-2.8-turbo",
+     "name": "Speech 2.8 Turbo",
+     "canonical_model_id": "minimax/speech-2.8-turbo"
+    },
+    "speech-2.6-hd": {
+     "id": "speech-2.6-hd",
+     "name": "Speech 2.6 HD",
+     "canonical_model_id": "minimax/speech-2.6-hd"
+    },
+    "speech-2.6-turbo": {
+     "id": "speech-2.6-turbo",
+     "name": "Speech 2.6 Turbo",
+     "canonical_model_id": "minimax/speech-2.6-turbo"
+    },
+    "speech-02-hd": {
+     "id": "speech-02-hd",
+     "name": "Speech 02 HD",
+     "canonical_model_id": "minimax/speech-02-hd"
+    },
+    "speech-02-turbo": {
+     "id": "speech-02-turbo",
+     "name": "Speech 02 Turbo",
+     "canonical_model_id": "minimax/speech-02-turbo"
+    },
+    "asr-1.0": {
+     "id": "asr-1.0",
+     "name": "ASR 1.0",
+     "canonical_model_id": "minimax/asr-1.0"
     },
     "MiniMax-H3": {
      "id": "MiniMax-H3",
@@ -476237,6 +476827,198 @@
    "release_date": "2026-03-23",
    "open_weights": true
   },
+  "alibaba/wan3.0-video": {
+   "id": "alibaba/wan3.0-video",
+   "name": "Wan3.0",
+   "release_date": "2026-08-06",
+   "open_weights": false
+  },
+  "alibaba/wan3.0-video-prime": {
+   "id": "alibaba/wan3.0-video-prime",
+   "name": "Wan3.0-Video-Prime",
+   "release_date": "2026-08-20",
+   "open_weights": false
+  },
+  "alibaba/wan2.7": {
+   "id": "alibaba/wan2.7",
+   "name": "Wan2.7 Video Edit",
+   "release_date": "2026-04-03",
+   "open_weights": false
+  },
+  "alibaba/wan2.6": {
+   "id": "alibaba/wan2.6",
+   "name": "Wan2.6 Image-to-Video Flash",
+   "release_date": "2025-12-03",
+   "open_weights": false
+  },
+  "alibaba/qwen-audio-3.1-tts-plus": {
+   "id": "alibaba/qwen-audio-3.1-tts-plus",
+   "name": "Qwen-Audio-3.1-TTS Plus",
+   "release_date": "2026-10-21",
+   "open_weights": false
+  },
+  "alibaba/qwen-audio-3.1-tts-flash": {
+   "id": "alibaba/qwen-audio-3.1-tts-flash",
+   "name": "Qwen-Audio-3.1-TTS Flash",
+   "release_date": "2026-10-12",
+   "open_weights": false
+  },
+  "alibaba/qwen-audio-3.0-tts-plus": {
+   "id": "alibaba/qwen-audio-3.0-tts-plus",
+   "name": "Qwen-Audio-3.0-TTS Plus",
+   "release_date": "2026-07",
+   "open_weights": false
+  },
+  "alibaba/qwen-audio-3.0-tts-flash": {
+   "id": "alibaba/qwen-audio-3.0-tts-flash",
+   "name": "Qwen-Audio-3.0-TTS Flash",
+   "release_date": "2026-07",
+   "open_weights": false
+  },
+  "alibaba/qwen-audio-3.1-asr-flash": {
+   "id": "alibaba/qwen-audio-3.1-asr-flash",
+   "name": "Qwen-Audio-3.1-ASR Flash",
+   "release_date": "2026-09-21",
+   "open_weights": false
+  },
+  "alibaba/qwen-audio-3.0-asr-flash": {
+   "id": "alibaba/qwen-audio-3.0-asr-flash",
+   "name": "Qwen-Audio-3.0-ASR Flash",
+   "release_date": "2026-06",
+   "open_weights": false
+  },
+  "alibaba/qwen3-asr-1.7b": {
+   "id": "alibaba/qwen3-asr-1.7b",
+   "name": "Qwen3 ASR 1.7B",
+   "release_date": "2026-01",
+   "open_weights": true
+  },
+  "alibaba/qwen3-asr-0.6b": {
+   "id": "alibaba/qwen3-asr-0.6b",
+   "name": "Qwen3 ASR 0.6B",
+   "release_date": "2026-01",
+   "open_weights": true
+  },
+  "amazon/nova-2-5-sonic": {
+   "id": "amazon/nova-2-5-sonic",
+   "name": "Nova 2.5 Sonic",
+   "release_date": "2026-10-05",
+   "open_weights": false
+  },
+  "amazon/nova-2-sonic": {
+   "id": "amazon/nova-2-sonic",
+   "name": "Nova 2 Sonic",
+   "release_date": "2025-12-02",
+   "open_weights": false
+  },
+  "amazon/nova-2-multimodal-embeddings": {
+   "id": "amazon/nova-2-multimodal-embeddings",
+   "name": "Nova Multimodal Embeddings",
+   "release_date": "2025-10-28",
+   "open_weights": false
+  },
+  "bytedance-seed/seedream-5.5": {
+   "id": "bytedance-seed/seedream-5.5",
+   "name": "Seedream 5.5",
+   "release_date": "2026-11-09",
+   "open_weights": false
+  },
+  "bytedance-seed/seedream-5.0-pro": {
+   "id": "bytedance-seed/seedream-5.0-pro",
+   "name": "Seedream 5.0 Pro",
+   "release_date": "2026-07-08",
+   "open_weights": false
+  },
+  "bytedance-seed/seedream-5.0-flash": {
+   "id": "bytedance-seed/seedream-5.0-flash",
+   "name": "Seedream 5.0 Flash",
+   "release_date": "2026-09",
+   "open_weights": false
+  },
+  "bytedance-seed/seedream-5.0-lite": {
+   "id": "bytedance-seed/seedream-5.0-lite",
+   "name": "Seedream 5.0 Lite",
+   "release_date": "2026-02-13",
+   "open_weights": false
+  },
+  "bytedance-seed/seedream-4.5": {
+   "id": "bytedance-seed/seedream-4.5",
+   "name": "Seedream 4.5",
+   "release_date": "2025-12-03",
+   "open_weights": false
+  },
+  "bytedance-seed/seed-audio-1.0": {
+   "id": "bytedance-seed/seed-audio-1.0",
+   "name": "Seed Audio 1.0",
+   "release_date": "2026-07-20",
+   "open_weights": false
+  },
+  "bytedance-seed/doubao-embedding-vision": {
+   "id": "bytedance-seed/doubao-embedding-vision",
+   "name": "Doubao Embedding Vision",
+   "release_date": "2024-12-15",
+   "open_weights": false
+  },
+  "minimax/MiniMax-H3-Image": {
+   "id": "minimax/MiniMax-H3-Image",
+   "name": "MiniMax H3 Image",
+   "release_date": "2026-11-10",
+   "open_weights": true
+  },
+  "minimax/MiniMax-H3-Image-Highspeed": {
+   "id": "minimax/MiniMax-H3-Image-Highspeed",
+   "name": "MiniMax H3 Image Highspeed",
+   "release_date": "2026-11-10",
+   "open_weights": true
+  },
+  "minimax/image-01-live": {
+   "id": "minimax/image-01-live",
+   "name": "MiniMax image-01-live",
+   "release_date": "2025-02-15",
+   "open_weights": false
+  },
+  "minimax/speech-2.8-hd": {
+   "id": "minimax/speech-2.8-hd",
+   "name": "Speech 2.8 HD",
+   "release_date": "2026-01-23",
+   "open_weights": false
+  },
+  "minimax/speech-2.8-turbo": {
+   "id": "minimax/speech-2.8-turbo",
+   "name": "Speech 2.8 Turbo",
+   "release_date": "2026-01-23",
+   "open_weights": false
+  },
+  "minimax/speech-2.6-hd": {
+   "id": "minimax/speech-2.6-hd",
+   "name": "Speech 2.6 HD",
+   "release_date": "2025-10-29",
+   "open_weights": false
+  },
+  "minimax/speech-2.6-turbo": {
+   "id": "minimax/speech-2.6-turbo",
+   "name": "Speech 2.6 Turbo",
+   "release_date": "2025-10-29",
+   "open_weights": false
+  },
+  "minimax/speech-02-hd": {
+   "id": "minimax/speech-02-hd",
+   "name": "Speech 02 HD",
+   "release_date": "2025-04-02",
+   "open_weights": false
+  },
+  "minimax/speech-02-turbo": {
+   "id": "minimax/speech-02-turbo",
+   "name": "Speech 02 Turbo",
+   "release_date": "2025-04-02",
+   "open_weights": false
+  },
+  "minimax/asr-1.0": {
+   "id": "minimax/asr-1.0",
+   "name": "ASR 1.0",
+   "release_date": "2026-09-19",
+   "open_weights": false
+  },
   "google/gemini-3.8-live-extended-thinking": {
    "id": "google/gemini-3.8-live-extended-thinking",
    "name": "Gemini 3.8 Live Extended Thinking",
@@ -476356,6 +477138,36 @@
    "name": "Cohere Transcribe Arabic",
    "release_date": "2026-07-07",
    "open_weights": true
+  },
+  "alibaba/happyhorse-1.1": {
+   "id": "alibaba/happyhorse-1.1",
+   "name": "HappyHorse-1.1 Reference-to-Video",
+   "release_date": "2026-06-16",
+   "open_weights": false
+  },
+  "alibaba/happyhorse-1.0": {
+   "id": "alibaba/happyhorse-1.0",
+   "name": "HappyHorse-1.0 Video Edit",
+   "release_date": "2026-04-22",
+   "open_weights": false
+  },
+  "amazon/titan-embed-text-v2": {
+   "id": "amazon/titan-embed-text-v2",
+   "name": "Titan Text Embeddings V2",
+   "release_date": "2024-04-30",
+   "open_weights": false
+  },
+  "amazon/titan-embed-text-v1": {
+   "id": "amazon/titan-embed-text-v1",
+   "name": "Titan Embeddings G1 - Text",
+   "release_date": "2023-09-28",
+   "open_weights": false
+  },
+  "amazon/titan-embed-image-v1": {
+   "id": "amazon/titan-embed-image-v1",
+   "name": "Titan Multimodal Embeddings G1",
+   "release_date": "2023-11-29",
+   "open_weights": false
   },
   "google/gemini-embedding-2-preview": {
    "id": "google/gemini-embedding-2-preview",

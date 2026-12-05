@@ -4647,6 +4647,262 @@ export const CLASSIFICATION = [
     "evidence": "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603",
     "current": true
   },
+  {
+    "id": "alibaba/wan3.0-video",
+    "uri": "model:alibaba/video/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "current": true
+  },
+  {
+    "id": "alibaba/wan3.0-video-prime",
+    "uri": "model:alibaba/video/high:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "current": true
+  },
+  {
+    "id": "alibaba/wan2.7",
+    "uri": "model:alibaba/video/core:2.7",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "current": false
+  },
+  {
+    "id": "alibaba/wan2.6",
+    "uri": "model:alibaba/video/core:2.6",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "current": false
+  },
+  {
+    "id": "alibaba/qwen-audio-3.1-tts-plus",
+    "uri": "model:alibaba/tts/core:3.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.qwencloud.com/models/qwen-audio-3-1-tts-plus",
+    "current": true
+  },
+  {
+    "id": "alibaba/qwen-audio-3.1-tts-flash",
+    "uri": "model:alibaba/tts/light:3.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.qwencloud.com/models/qwen-audio-3-1-tts-flash",
+    "current": true
+  },
+  {
+    "id": "alibaba/qwen-audio-3.0-tts-plus",
+    "uri": "model:alibaba/tts/core:3.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://help.aliyun.com/en/model-studio/qwen-audio-tts-voice-list",
+    "current": false
+  },
+  {
+    "id": "alibaba/qwen-audio-3.0-tts-flash",
+    "uri": "model:alibaba/tts/light:3.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://help.aliyun.com/en/model-studio/qwen-audio-tts-voice-list",
+    "current": false
+  },
+  {
+    "id": "alibaba/qwen-audio-3.1-asr-flash",
+    "uri": "model:alibaba/transcribe/light:3.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.qwencloud.com/models/qwen-audio-3-1-asr-flash.md",
+    "current": true
+  },
+  {
+    "id": "alibaba/qwen-audio-3.0-asr-flash",
+    "uri": "model:alibaba/transcribe/light:3.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.qwencloud.com/developer-guides/speech/speech-to-text-models",
+    "current": false
+  },
+  {
+    "id": "alibaba/qwen3-asr-1.7b",
+    "uri": "model:alibaba/transcribe/core-open/1.7b:3",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B",
+    "current": true
+  },
+  {
+    "id": "alibaba/qwen3-asr-0.6b",
+    "uri": "model:alibaba/transcribe/core-open/0.6b:3",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/Qwen/Qwen3-ASR-0.6B",
+    "current": true
+  },
+  {
+    "id": "amazon/nova-2-5-sonic",
+    "uri": "model:amazon/omni/core-rt:2.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-5-sonic.html",
+    "current": true
+  },
+  {
+    "id": "amazon/nova-2-sonic",
+    "uri": "model:amazon/omni/core-rt:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-sonic.html",
+    "current": false
+  },
+  {
+    "id": "amazon/nova-2-multimodal-embeddings",
+    "uri": "model:amazon/embed/core:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-amazon-nova-multimodal-embeddings.html",
+    "current": true
+  },
+  {
+    "id": "bytedance-seed/seedream-5.5",
+    "uri": "model:bytedance-seed/image/core:5.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.byteplus.com/docs/en/modelark/seedream-5-5.md",
+    "current": true
+  },
+  {
+    "id": "bytedance-seed/seedream-5.0-pro",
+    "uri": "model:bytedance-seed/image/high:5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://seed.bytedance.com/en/seedream5_0_pro",
+    "current": true
+  },
+  {
+    "id": "bytedance-seed/seedream-5.0-flash",
+    "uri": "model:bytedance-seed/image/light:5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://ai.byteplus.com/resources/seedream-5-0-overview-what-we-know-about-this-version",
+    "current": true
+  },
+  {
+    "id": "bytedance-seed/seedream-5.0-lite",
+    "uri": "model:bytedance-seed/image/core:5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://seed.bytedance.com/en/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite",
+    "current": false
+  },
+  {
+    "id": "bytedance-seed/seedream-4.5",
+    "uri": "model:bytedance-seed/image/core:4.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.byteplus.com/en/blog/seedream4-5",
+    "current": false
+  },
+  {
+    "id": "bytedance-seed/seed-audio-1.0",
+    "uri": "model:bytedance-seed/audio/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://seed.bytedance.com/en/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model",
+    "current": true
+  },
+  {
+    "id": "bytedance-seed/doubao-embedding-vision",
+    "uri": "model:bytedance-seed/embed/core:1.6",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://ark.volcengine.com/models/doubao-embedding-vision.md",
+    "current": true
+  },
+  {
+    "id": "minimax/MiniMax-H3-Image",
+    "uri": "model:minimax/image/core-weights:3",
+    "license": "MiniMax H3 Image Community License Agreement",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
+    "current": true
+  },
+  {
+    "id": "minimax/MiniMax-H3-Image-Highspeed",
+    "uri": "model:minimax/image/high:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://platform.minimax.io/docs/guides/image-generation",
+    "current": true
+  },
+  {
+    "id": "minimax/image-01-live",
+    "uri": "model:minimax/image/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://platform.minimax.io/docs/faq/models",
+    "current": true
+  },
+  {
+    "id": "minimax/speech-2.8-hd",
+    "uri": "model:minimax/tts/core:2.8",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.minimax.io/news/minimax-speech-28",
+    "current": true
+  },
+  {
+    "id": "minimax/speech-2.8-turbo",
+    "uri": "model:minimax/tts/light:2.8",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.minimax.io/news/minimax-speech-28",
+    "current": true
+  },
+  {
+    "id": "minimax/speech-2.6-hd",
+    "uri": "model:minimax/tts/core:2.6",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://platform.minimax.io/docs/release-notes/models",
+    "current": false
+  },
+  {
+    "id": "minimax/speech-2.6-turbo",
+    "uri": "model:minimax/tts/light:2.6",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://platform.minimax.io/docs/release-notes/models",
+    "current": false
+  },
+  {
+    "id": "minimax/speech-02-hd",
+    "uri": "model:minimax/tts/core:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://platform.minimax.io/docs/release-notes/models",
+    "current": false
+  },
+  {
+    "id": "minimax/speech-02-turbo",
+    "uri": "model:minimax/tts/light:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://platform.minimax.io/docs/release-notes/models",
+    "current": false
+  },
+  {
+    "id": "minimax/asr-1.0",
+    "uri": "model:minimax/transcribe/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://platform.minimax.io/docs/guides/speech-to-text",
+    "current": true
+  },
 ];
 
 export const INCOMPATIBLE = [
@@ -5818,6 +6074,51 @@ export const INCOMPATIBLE = [
     "conflicts_with": "model:cohere/transcribe/core-open",
     "detail": "Arabic-dialect fine-tune of Cohere Transcribe collides on the general model's open `transcribe/core` slot; language is not a URI axis.",
     "evidence": "https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026"
+  },
+  {
+    "id": "alibaba/happyhorse-1.1",
+    "publisher": "alibaba",
+    "name": "HappyHorse-1.1",
+    "reason": "slot-collision",
+    "conflicts_with": "model:alibaba/video/core",
+    "detail": "Parallel HappyHorse video family, versioned 1.x, collides on Alibaba's closed `video/core` slot held by Wan3.0.",
+    "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+  },
+  {
+    "id": "alibaba/happyhorse-1.0",
+    "publisher": "alibaba",
+    "name": "HappyHorse-1.0",
+    "reason": "slot-collision",
+    "conflicts_with": "model:alibaba/video/core",
+    "detail": "Parallel HappyHorse video family, versioned 1.x, collides on Alibaba's closed `video/core` slot held by Wan3.0.",
+    "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+  },
+  {
+    "id": "amazon/titan-embed-text-v2",
+    "publisher": "amazon",
+    "name": "Titan Text Embeddings V2",
+    "reason": "slot-collision",
+    "conflicts_with": "model:amazon/embed/core",
+    "detail": "Legacy Titan embedding family collides on Amazon's closed `embed/core` slot held by Nova Multimodal Embeddings; its own version numbers overlap Nova's.",
+    "evidence": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-text-embeddings-v2.html"
+  },
+  {
+    "id": "amazon/titan-embed-text-v1",
+    "publisher": "amazon",
+    "name": "Titan Embeddings G1 - Text",
+    "reason": "slot-collision",
+    "conflicts_with": "model:amazon/embed/core",
+    "detail": "Legacy Titan embedding family collides on Amazon's closed `embed/core` slot held by Nova Multimodal Embeddings; its own version numbers overlap Nova's.",
+    "evidence": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-embeddings-g1---text.html"
+  },
+  {
+    "id": "amazon/titan-embed-image-v1",
+    "publisher": "amazon",
+    "name": "Titan Multimodal Embeddings G1",
+    "reason": "slot-collision",
+    "conflicts_with": "model:amazon/embed/core",
+    "detail": "Legacy Titan embedding family collides on Amazon's closed `embed/core` slot held by Nova Multimodal Embeddings; its own version numbers overlap Nova's.",
+    "evidence": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-multimodal-embeddings-g1.html"
   },
 ];
 

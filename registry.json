@@ -118,6 +118,30 @@
       "current": true
     },
     {
+      "uri": "model:alibaba/tts/core:3.1",
+      "native": {
+        "alibaba": "qwen-audio-3.1-tts-plus",
+        "openrouter": "qwen/qwen-audio-3.1-tts-plus"
+      },
+      "released": "2026-10-21",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.qwencloud.com/models/qwen-audio-3-1-tts-plus",
+      "current": true
+    },
+    {
+      "uri": "model:alibaba/tts/light:3.1",
+      "native": {
+        "alibaba": "qwen-audio-3.1-tts-flash",
+        "openrouter": "qwen/qwen-audio-3.1-tts-flash"
+      },
+      "released": "2026-10-12",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.qwencloud.com/models/qwen-audio-3-1-tts-flash",
+      "current": true
+    },
+    {
       "uri": "model:alibaba/image/light-weights:2.1",
       "native": {
         "alibaba": "qwen-image-2.1-turbo",
@@ -139,6 +163,17 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "current": true
+    },
+    {
+      "uri": "model:alibaba/transcribe/light:3.1",
+      "native": {
+        "alibaba": "qwen-audio-3.1-asr-flash"
+      },
+      "released": "2026-09-21",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.qwencloud.com/models/qwen-audio-3-1-asr-flash.md",
       "current": true
     },
     {
@@ -190,6 +225,18 @@
       "current": true
     },
     {
+      "uri": "model:alibaba/video/high:3",
+      "native": {
+        "alibaba": "wan3.0-video-prime",
+        "openrouter": "alibaba/wan-3.0-prime"
+      },
+      "released": "2026-08-20",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "current": true
+    },
+    {
       "uri": "model:alibaba/text/core-open/27b:3.8",
       "native": {
         "alibaba": "qwen3.8-27b",
@@ -218,6 +265,18 @@
       "license": "Qwen3.8-Max License",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
+      "current": true
+    },
+    {
+      "uri": "model:alibaba/video/core:3",
+      "native": {
+        "alibaba": "wan3.0-video",
+        "openrouter": "alibaba/wan-3.0"
+      },
+      "released": "2026-08-06",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
       "current": true
     },
     {
@@ -258,6 +317,30 @@
       "current": false
     },
     {
+      "uri": "model:alibaba/tts/core:3.0",
+      "native": {
+        "alibaba": "qwen-audio-3.0-tts-plus",
+        "openrouter": "qwen/qwen-audio-3.0-tts-plus"
+      },
+      "released": "2026-07",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://help.aliyun.com/en/model-studio/qwen-audio-tts-voice-list",
+      "current": false
+    },
+    {
+      "uri": "model:alibaba/tts/light:3.0",
+      "native": {
+        "alibaba": "qwen-audio-3.0-tts-flash",
+        "openrouter": "qwen/qwen-audio-3.0-tts-flash"
+      },
+      "released": "2026-07",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://help.aliyun.com/en/model-studio/qwen-audio-tts-voice-list",
+      "current": false
+    },
+    {
       "uri": "model:alibaba/text/core:3.7",
       "native": {
         "alibaba": "qwen3.7-plus",
@@ -270,6 +353,17 @@
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/alibaba/qwen3.7-plus.toml",
       "current": true
+    },
+    {
+      "uri": "model:alibaba/transcribe/light:3.0",
+      "native": {
+        "alibaba": "qwen-audio-3.0-asr-flash"
+      },
+      "released": "2026-06",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.qwencloud.com/developer-guides/speech/speech-to-text-models",
+      "current": false
     },
     {
       "uri": "model:alibaba/text/ultra:3.7",
@@ -337,6 +431,17 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
+      "current": false
+    },
+    {
+      "uri": "model:alibaba/video/core:2.7",
+      "native": {
+        "alibaba": "wan2.7-i2v"
+      },
+      "released": "2026-04-03",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
       "current": false
     },
     {
@@ -547,6 +652,39 @@
       "tier_source": "registry",
       "evidence": "https://www.alibabacloud.com/help/en/model-studio/text-rerank-api",
       "current": true
+    },
+    {
+      "uri": "model:alibaba/transcribe/core-open/0.6b:3",
+      "native": {
+        "openrouter": "qwen/qwen3-asr-0.6b"
+      },
+      "released": "2026-01",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/Qwen/Qwen3-ASR-0.6B",
+      "current": true
+    },
+    {
+      "uri": "model:alibaba/transcribe/core-open/1.7b:3",
+      "native": {
+        "openrouter": "qwen/qwen3-asr-1.7b"
+      },
+      "released": "2026-01",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B",
+      "current": true
+    },
+    {
+      "uri": "model:alibaba/video/core:2.6",
+      "native": {
+        "alibaba": "wan2.6-i2v"
+      },
+      "released": "2025-12-03",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "current": false
     },
     {
       "uri": "model:alibaba/text/core:3",
@@ -840,6 +978,28 @@
       "current": true
     },
     {
+      "uri": "model:amazon/omni/core-rt:2.5",
+      "native": {
+        "bedrock": "amazon.nova-2-5-sonic"
+      },
+      "released": "2026-10-05",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-5-sonic.html",
+      "current": true
+    },
+    {
+      "uri": "model:amazon/omni/core-rt:2",
+      "native": {
+        "bedrock": "amazon.nova-2-sonic-v1:0"
+      },
+      "released": "2025-12-02",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-sonic.html",
+      "current": false
+    },
+    {
       "uri": "model:amazon/text/light:2",
       "native": {
         "bedrock": "amazon.nova-2-lite-v1:0",
@@ -860,6 +1020,17 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/amazon/chronos-2",
+      "current": true
+    },
+    {
+      "uri": "model:amazon/embed/core:2",
+      "native": {
+        "bedrock": "amazon.nova-2-multimodal-embeddings-v1:0"
+      },
+      "released": "2025-10-28",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-amazon-nova-multimodal-embeddings.html",
       "current": true
     },
     {
@@ -1484,6 +1655,18 @@
       "current": true
     },
     {
+      "uri": "model:bytedance-seed/image/core:5.5",
+      "native": {
+        "openrouter": "bytedance-seed/seedream-5-5",
+        "vercel": "bytedance/seedream-5.5"
+      },
+      "released": "2026-11-09",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.byteplus.com/docs/en/modelark/seedream-5-5.md",
+      "current": true
+    },
+    {
       "uri": "model:bytedance-seed/text/light:2.1",
       "native": {
         "bytedance-seed": "doubao-seed-2-1-lite-260915"
@@ -1492,6 +1675,17 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/bytedance-seed/seed-2.1-lite.toml",
+      "current": true
+    },
+    {
+      "uri": "model:bytedance-seed/image/light:5",
+      "native": {
+        "openrouter": "bytedance-seed/seedream-5-0-flash"
+      },
+      "released": "2026-09",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://ai.byteplus.com/resources/seedream-5-0-overview-what-we-know-about-this-version",
       "current": true
     },
     {
@@ -1505,6 +1699,28 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+      "current": true
+    },
+    {
+      "uri": "model:bytedance-seed/audio/core:1",
+      "native": {
+        "openrouter": "bytedance-seed/seed-audio-1-0"
+      },
+      "released": "2026-07-20",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://seed.bytedance.com/en/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model",
+      "current": true
+    },
+    {
+      "uri": "model:bytedance-seed/image/high:5",
+      "native": {
+        "openrouter": "bytedance-seed/seedream-5-0-pro"
+      },
+      "released": "2026-07-08",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://seed.bytedance.com/en/seedream5_0_pro",
       "current": true
     },
     {
@@ -1590,6 +1806,17 @@
       "current": false
     },
     {
+      "uri": "model:bytedance-seed/image/core:5",
+      "native": {
+        "openrouter": "bytedance-seed/seedream-5-0-lite"
+      },
+      "released": "2026-02-13",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://seed.bytedance.com/en/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite",
+      "current": false
+    },
+    {
       "uri": "model:bytedance-seed/video/core:2.0",
       "native": {
         "bytedance-seed": "doubao-seedance-2-0-260128",
@@ -1611,6 +1838,17 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/bytedance-seed/seed-1-8.toml",
+      "current": false
+    },
+    {
+      "uri": "model:bytedance-seed/image/core:4.5",
+      "native": {
+        "openrouter": "bytedance-seed/seedream-4.5"
+      },
+      "released": "2025-12-03",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://www.byteplus.com/en/blog/seedream4-5",
       "current": false
     },
     {
@@ -1655,6 +1893,17 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/ByteDance-Seed/Seed-OSS-36B-Instruct",
+      "current": true
+    },
+    {
+      "uri": "model:bytedance-seed/embed/core:1.6",
+      "native": {
+        "bytedance-seed": "doubao-embedding-vision-251215"
+      },
+      "released": "2024-12-15",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://ark.volcengine.com/models/doubao-embedding-vision.md",
       "current": true
     },
     {
@@ -3785,6 +4034,32 @@
       "current": true
     },
     {
+      "uri": "model:minimax/image/core-weights:3",
+      "native": {
+        "minimax": "MiniMax-H3-Image",
+        "openrouter": "minimax/minimax-h3-image",
+        "vercel": "minimax/minimax-h3-image"
+      },
+      "released": "2026-11-10",
+      "license": "MiniMax H3 Image Community License Agreement",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
+      "current": true
+    },
+    {
+      "uri": "model:minimax/image/high:3",
+      "native": {
+        "minimax": "MiniMax-H3-Image-Highspeed",
+        "openrouter": "minimax/minimax-h3-image-highspeed",
+        "vercel": "minimax/minimax-h3-image-highspeed"
+      },
+      "released": "2026-11-10",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://platform.minimax.io/docs/guides/image-generation",
+      "current": true
+    },
+    {
       "uri": "model:minimax/text/light-weights:3.1",
       "native": {
         "minimax": "MiniMax-M3.1-Flash",
@@ -3799,6 +4074,17 @@
       "license": "MiniMax Community License",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+      "current": true
+    },
+    {
+      "uri": "model:minimax/transcribe/core:1",
+      "native": {
+        "minimax": "asr-1.0"
+      },
+      "released": "2026-09-19",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://platform.minimax.io/docs/guides/speech-to-text",
       "current": true
     },
     {
@@ -3873,6 +4159,30 @@
       "current": false
     },
     {
+      "uri": "model:minimax/tts/core:2.8",
+      "native": {
+        "minimax": "speech-2.8-hd",
+        "openrouter": "minimax/speech-2.8-hd"
+      },
+      "released": "2026-01-23",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://www.minimax.io/news/minimax-speech-28",
+      "current": true
+    },
+    {
+      "uri": "model:minimax/tts/light:2.8",
+      "native": {
+        "minimax": "speech-2.8-turbo",
+        "openrouter": "minimax/speech-2.8-turbo"
+      },
+      "released": "2026-01-23",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://www.minimax.io/news/minimax-speech-28",
+      "current": true
+    },
+    {
       "uri": "model:minimax/text/core-weights:2.1",
       "native": {
         "minimax": "MiniMax-M2.1",
@@ -3884,6 +4194,28 @@
       "license": "Modified MIT",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/MiniMaxAI/MiniMax-M2.1",
+      "current": false
+    },
+    {
+      "uri": "model:minimax/tts/core:2.6",
+      "native": {
+        "minimax": "speech-2.6-hd"
+      },
+      "released": "2025-10-29",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://platform.minimax.io/docs/release-notes/models",
+      "current": false
+    },
+    {
+      "uri": "model:minimax/tts/light:2.6",
+      "native": {
+        "minimax": "speech-2.6-turbo"
+      },
+      "released": "2025-10-29",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://platform.minimax.io/docs/release-notes/models",
       "current": false
     },
     {
@@ -3908,6 +4240,39 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/MiniMaxAI/MiniMax-M1-80k",
+      "current": true
+    },
+    {
+      "uri": "model:minimax/tts/core:2",
+      "native": {
+        "minimax": "speech-02-hd"
+      },
+      "released": "2025-04-02",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://platform.minimax.io/docs/release-notes/models",
+      "current": false
+    },
+    {
+      "uri": "model:minimax/tts/light:2",
+      "native": {
+        "minimax": "speech-02-turbo"
+      },
+      "released": "2025-04-02",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://platform.minimax.io/docs/release-notes/models",
+      "current": false
+    },
+    {
+      "uri": "model:minimax/image/core:1",
+      "native": {
+        "minimax": "image-01-live"
+      },
+      "released": "2025-02-15",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://platform.minimax.io/docs/faq/models",
       "current": true
     },
     {
