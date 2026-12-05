@@ -4903,6 +4903,182 @@ export const CLASSIFICATION = [
     "evidence": "https://platform.minimax.io/docs/guides/speech-to-text",
     "current": true
   },
+  {
+    "id": "black-forest-labs/flux-3-video",
+    "uri": "model:black-forest-labs/video/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.bfl.ml/release-notes",
+    "current": true
+  },
+  {
+    "id": "canopylabs/orpheus-3b-0.1-ft",
+    "uri": "model:canopylabs/tts/core-open/3b:0.1",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft",
+    "current": true
+  },
+  {
+    "id": "inclusionai/ming-image-0.1-design",
+    "uri": "model:inclusionai/image/core:0.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/",
+    "current": true
+  },
+  {
+    "id": "meragpt/decider-1",
+    "uri": "model:meragpt/decision/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://meragpt.com/docs/decider",
+    "current": true
+  },
+  {
+    "id": "meta/muse-image-1.0",
+    "uri": "model:meta/image/core:1.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developer.meta.com/ai/resources/blog/build-with-muse-Image/",
+    "current": true
+  },
+  {
+    "id": "meta/muse-voice-transcribe-1.0",
+    "uri": "model:meta/transcribe/core:1.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://research.meta.ai/blog/introducing-muse-voice-transcribe",
+    "current": true
+  },
+  {
+    "id": "mixedbread/mxbai-embed-large-v1",
+    "uri": "model:mixedbread/embed/core-open:1",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1",
+    "current": true
+  },
+  {
+    "id": "nvidia/nemotron-3.5-transcribe-30b-a4b",
+    "uri": "model:nvidia/transcribe/core-weights/30b-a4b:3.5",
+    "license": "OpenMDW-1.1",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+    "current": true
+  },
+  {
+    "id": "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b",
+    "uri": "model:nvidia/transcribe/light-rt-weights/0.6b:3.5",
+    "license": "OpenMDW-1.1",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b",
+    "current": true
+  },
+  {
+    "id": "nvidia/parakeet-tdt-0.6b-v3",
+    "uri": "model:nvidia/transcribe/light-weights/0.6b:3",
+    "license": "CC-BY-4.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3",
+    "current": true
+  },
+  {
+    "id": "perplexity/pplx-decider-v1.2",
+    "uri": "model:perplexity/decision/core-open/27b:1.2",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/perplexity-ai/pplx-decider-v1.2",
+    "current": true
+  },
+  {
+    "id": "perplexity/pplx-decider-flash-v1.2",
+    "uri": "model:perplexity/decision/light-open/4b:1.2",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/perplexity-ai/pplx-decider-flash-v1.2",
+    "current": true
+  },
+  {
+    "id": "perplexity/pplx-embed-v1-4b",
+    "uri": "model:perplexity/embed/core-open/4b:1",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/perplexity-ai/pplx-embed-v1-4b",
+    "current": true
+  },
+  {
+    "id": "perplexity/pplx-embed-v1-0.6b",
+    "uri": "model:perplexity/embed/core-open/0.6b:1",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/perplexity-ai/pplx-embed-v1-0.6b",
+    "current": true
+  },
+  {
+    "id": "subquadratic/subq-snap-1.2",
+    "uri": "model:subquadratic/decision/core:1.2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.subq.ai/using-the-api/models/#subq-snap-12",
+    "current": true
+  },
+  {
+    "id": "tencent/hy-image-v3.5-preview",
+    "uri": "model:tencent/image/core:3.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://stock.10jqka.com.cn/20260922/c680158069.shtml",
+    "current": true
+  },
+  {
+    "id": "xai/grok-voice-3.0",
+    "uri": "model:xai/omni/core-rt:3.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.x.ai/developers/models/grok-voice-3.0",
+    "current": true
+  },
+  {
+    "id": "xiaomi/mimo-v2.5-asr",
+    "uri": "model:xiaomi/transcribe/core-open:2.5",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/XiaomiMiMo/MiMo-V2.5-ASR",
+    "current": true
+  },
+  {
+    "id": "zhipuai/cogvideox-3",
+    "uri": "model:zhipuai/video/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.z.ai/guides/video/cogvideox-3",
+    "current": true
+  },
+  {
+    "id": "zhipuai/embedding-3",
+    "uri": "model:zhipuai/embed/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.bigmodel.cn/cn/guide/models/embedding/embedding-3",
+    "current": true
+  },
+  {
+    "id": "zhipuai/embedding-2",
+    "uri": "model:zhipuai/embed/core:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.bigmodel.cn/cn/guide/models/embedding/embedding-2",
+    "current": false
+  },
+  {
+    "id": "zhipuai/glm-asr-2512",
+    "uri": "model:zhipuai/transcribe/core:2512",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.z.ai/guides/audio/glm-asr-2512",
+    "current": true
+  },
 ];
 
 export const INCOMPATIBLE = [
@@ -6119,6 +6295,99 @@ export const INCOMPATIBLE = [
     "conflicts_with": "model:amazon/embed/core",
     "detail": "Legacy Titan embedding family collides on Amazon's closed `embed/core` slot held by Nova Multimodal Embeddings; its own version numbers overlap Nova's.",
     "evidence": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-multimodal-embeddings-g1.html"
+  },
+  {
+    "id": "black-forest-labs/flux-video-edit",
+    "publisher": "black-forest-labs",
+    "name": "FLUX Video Edit [fast]",
+    "reason": "slot-collision",
+    "conflicts_with": "model:black-forest-labs/video/core",
+    "detail": "Video-editing utility of the FLUX 3 video line collides on Black Forest Labs' closed `video/core` slot held by FLUX 3 Video; the task is not a URI axis.",
+    "evidence": "https://bfl.ai/video-edit"
+  },
+  {
+    "id": "black-forest-labs/flux-video-upscale",
+    "publisher": "black-forest-labs",
+    "name": "FLUX Video Upscale",
+    "reason": "slot-collision",
+    "conflicts_with": "model:black-forest-labs/video/core",
+    "detail": "Super-resolution utility of the FLUX 3 video line collides on Black Forest Labs' closed `video/core` slot held by FLUX 3 Video; the task is not a URI axis.",
+    "evidence": "https://docs.bfl.ml/release-notes"
+  },
+  {
+    "id": "inclusionai/ming-image-0.1-design-layer",
+    "publisher": "inclusionai",
+    "name": "Ming Image 0.1 Design Layer",
+    "reason": "slot-collision",
+    "conflicts_with": "model:inclusionai/image/core",
+    "detail": "Layer-decomposition sibling of Ming Image 0.1 Design collides on the same closed `image/core:0.1` slot; the task is not a URI axis.",
+    "evidence": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/"
+  },
+  {
+    "id": "perplexity/pplx-embed-context-v1-4b",
+    "publisher": "perplexity",
+    "name": "pplx-embed-context-v1-4b",
+    "reason": "slot-collision",
+    "conflicts_with": "model:perplexity/embed/core-open",
+    "detail": "Contextual-chunk sibling of pplx-embed-v1 collides on the same open `embed/core/4b:1` slot; the embedding mode is not a URI axis.",
+    "evidence": "https://www.perplexity.ai/hub/blog/pplx-embed-state-of-the-art-embedding-models-for-web-scale-retrieval"
+  },
+  {
+    "id": "perplexity/pplx-embed-context-v1-0.6b",
+    "publisher": "perplexity",
+    "name": "pplx-embed-context-v1-0.6b",
+    "reason": "slot-collision",
+    "conflicts_with": "model:perplexity/embed/core-open",
+    "detail": "Contextual-chunk sibling of pplx-embed-v1 collides on the same open `embed/core/0.6b:1` slot; the embedding mode is not a URI axis.",
+    "evidence": "https://www.perplexity.ai/hub/blog/pplx-embed-state-of-the-art-embedding-models-for-web-scale-retrieval"
+  },
+  {
+    "id": "inception/mercury-decide",
+    "publisher": "inception",
+    "name": "Mercury Decide",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://docs.inceptionlabs.ai/capabilities/decisions"
+  },
+  {
+    "id": "morph/reflex",
+    "publisher": "morph",
+    "name": "Reflex",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://docs.morphllm.com/models/reflex"
+  },
+  {
+    "id": "meta/muse-video",
+    "publisher": "meta",
+    "name": "Muse Video",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one. Previewed only, with a single aggregator host.",
+    "evidence": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
+  },
+  {
+    "id": "sarvam/sarvam-prism",
+    "publisher": "sarvam",
+    "name": "Sarvam Prism",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://www.sarvam.ai/blogs/sarvam-prism"
+  },
+  {
+    "id": "tencent/kinfra-text-embedding-4b",
+    "publisher": "tencent",
+    "name": "Kinfra Text Embedding 4B",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://cloud.tencent.com/document/product/1823/133515"
+  },
+  {
+    "id": "tencent/kinfra-text-embedding-0.6b",
+    "publisher": "tencent",
+    "name": "Kinfra Text Embedding 0.6B",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://cloud.tencent.com/document/product/1823/133515"
   },
 ];
 

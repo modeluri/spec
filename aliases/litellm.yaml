@@ -556,6 +556,14 @@ model_list:
     litellm_params:
       model: "openai/text-embedding-ada-002"
       api_key: os.environ/OPENAI_API_KEY
+  - model_name: "model:xai/omni/core-rt"
+    litellm_params:
+      model: "xai/grok-voice-3.0"
+      api_key: os.environ/XAI_API_KEY
+  - model_name: "model:xai/omni/core-rt:3.0"
+    litellm_params:
+      model: "xai/grok-voice-3.0"
+      api_key: os.environ/XAI_API_KEY
   - model_name: "model:xai/video/light"
     litellm_params:
       model: "xai/grok-imagine-video-1.5-lite"

@@ -1554,6 +1554,17 @@
       "current": false
     },
     {
+      "uri": "model:black-forest-labs/video/core:3",
+      "native": {
+        "openrouter": "black-forest-labs/flux-3-video"
+      },
+      "released": "2026-08-04",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.bfl.ml/release-notes",
+      "current": true
+    },
+    {
       "uri": "model:black-forest-labs/image/light-open:2",
       "native": {
         "openrouter": "black-forest-labs/flux.2-klein-4b"
@@ -1915,6 +1926,17 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/canopylabs/orpheus-v1-english.toml",
+      "current": true
+    },
+    {
+      "uri": "model:canopylabs/tts/core-open/3b:0.1",
+      "native": {
+        "openrouter": "canopylabs/orpheus-3b-0.1-ft"
+      },
+      "released": "2025-03",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft",
       "current": true
     },
     {
@@ -3323,6 +3345,17 @@
       "current": true
     },
     {
+      "uri": "model:inclusionai/image/core:0.1",
+      "native": {
+        "inclusionai": "Ming-Image-0.1-Design"
+      },
+      "released": "2026-10-27",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/",
+      "current": true
+    },
+    {
       "uri": "model:inclusionai/text/core-open:3.1",
       "native": {
         "inclusionai": "Ling-3.1-flash",
@@ -3505,6 +3538,17 @@
       "current": true
     },
     {
+      "uri": "model:meragpt/decision/core:1",
+      "native": {
+        "meragpt": "decider-1"
+      },
+      "released": "2026-09-22",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://meragpt.com/docs/decider",
+      "current": true
+    },
+    {
       "uri": "model:meragpt/text/core:1",
       "native": {
         "meragpt": "restyler-1"
@@ -3571,6 +3615,17 @@
       "current": true
     },
     {
+      "uri": "model:meta/transcribe/core:1.0",
+      "native": {
+        "openrouter": "meta/muse-voice-transcribe-1.0"
+      },
+      "released": "2026-09-01",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://research.meta.ai/blog/introducing-muse-voice-transcribe",
+      "current": true
+    },
+    {
       "uri": "model:meta/text/light-open/30b:1.0",
       "native": {
         "openrouter": "meta/muse-glimmer-30b",
@@ -3597,6 +3652,19 @@
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/meta/muse-spark-1.2.toml",
       "current": false
+    },
+    {
+      "uri": "model:meta/image/core:1.0",
+      "native": {
+        "meta": "muse-image-1.0",
+        "openrouter": "meta/muse-image",
+        "vercel": "meta/muse-image-1.0"
+      },
+      "released": "2026-07-07",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developer.meta.com/ai/resources/blog/build-with-muse-Image/",
+      "current": true
     },
     {
       "uri": "model:meta/text/core:1.1",
@@ -4711,6 +4779,17 @@
       "current": true
     },
     {
+      "uri": "model:mixedbread/embed/core-open:1",
+      "native": {
+        "fireworks": "mixedbread-ai/mxbai-embed-large-v1"
+      },
+      "released": "2024-03-07",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1",
+      "current": true
+    },
+    {
       "uri": "model:moondream/text/core-weights/9b-a2b:3.1",
       "native": {
         "huggingface": "moondream/moondream3.1-9B-A2B"
@@ -4984,6 +5063,17 @@
       "current": true
     },
     {
+      "uri": "model:nvidia/transcribe/core-weights/30b-a4b:3.5",
+      "native": {
+        "morph": "morph-transcribe"
+      },
+      "released": "2026-10-28",
+      "license": "OpenMDW-1.1",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
+      "current": true
+    },
+    {
       "uri": "model:nvidia/embed/core-weights/1b:3.5",
       "native": {
         "nvidia": "nvidia/nemotron-3.5-embed-1b",
@@ -5052,6 +5142,17 @@
       "license": "OpenMDW-1.1",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+      "current": true
+    },
+    {
+      "uri": "model:nvidia/transcribe/light-rt-weights/0.6b:3.5",
+      "native": {
+        "openrouter": "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b"
+      },
+      "released": "2026-08",
+      "license": "OpenMDW-1.1",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b",
       "current": true
     },
     {
@@ -5195,6 +5296,17 @@
       "license": "NVIDIA Open Model License Agreement",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2",
+      "current": true
+    },
+    {
+      "uri": "model:nvidia/transcribe/light-weights/0.6b:3",
+      "native": {
+        "openrouter": "nvidia/parakeet-tdt-0.6b-v3"
+      },
+      "released": "2025-08",
+      "license": "CC-BY-4.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3",
       "current": true
     },
     {
@@ -6208,6 +6320,50 @@
       "current": false
     },
     {
+      "uri": "model:perplexity/decision/core-open/27b:1.2",
+      "native": {
+        "perplexityagent": "pplx-decider-v1.2"
+      },
+      "released": "2026-10-15",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/perplexity-ai/pplx-decider-v1.2",
+      "current": true
+    },
+    {
+      "uri": "model:perplexity/decision/light-open/4b:1.2",
+      "native": {
+        "perplexityagent": "pplx-decider-flash-v1.2"
+      },
+      "released": "2026-10-15",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/perplexity-ai/pplx-decider-flash-v1.2",
+      "current": true
+    },
+    {
+      "uri": "model:perplexity/embed/core-open/0.6b:1",
+      "native": {
+        "openrouter": "perplexity/pplx-embed-v1-0.6b"
+      },
+      "released": "2026-02-26",
+      "license": "MIT",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/perplexity-ai/pplx-embed-v1-0.6b",
+      "current": true
+    },
+    {
+      "uri": "model:perplexity/embed/core-open/4b:1",
+      "native": {
+        "openrouter": "perplexity/pplx-embed-v1-4b"
+      },
+      "released": "2026-02-26",
+      "license": "MIT",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/perplexity-ai/pplx-embed-v1-4b",
+      "current": true
+    },
+    {
       "uri": "model:perplexity/text/core-research:1",
       "native": {
         "perplexity": "sonar-deep-research"
@@ -6620,6 +6776,17 @@
       "current": true
     },
     {
+      "uri": "model:subquadratic/decision/core:1.2",
+      "native": {
+        "vercel": "subquadratic/subq-snap-1.2"
+      },
+      "released": "2026-11-11",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.subq.ai/using-the-api/models/#subq-snap-12",
+      "current": true
+    },
+    {
       "uri": "model:swiss-ai/text/core-open/8b:1.5",
       "native": {
         "huggingface": "swiss-ai/Apertus-v1.5-8B"
@@ -6730,6 +6897,17 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/tencent/hy4.toml",
+      "current": true
+    },
+    {
+      "uri": "model:tencent/image/core:3.5",
+      "native": {
+        "openrouter": "tencent/hy-image-v3.5-preview"
+      },
+      "released": "2026-09-22",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://stock.10jqka.com.cn/20260922/c680158069.shtml",
       "current": true
     },
     {
@@ -7035,6 +7213,18 @@
       "current": false
     },
     {
+      "uri": "model:xai/omni/core-rt:3.0",
+      "native": {
+        "xai": "grok-voice-3.0",
+        "vercel": "spacexai/grok-voice-3.0"
+      },
+      "released": "2026-10-14",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.x.ai/developers/models/grok-voice-3.0",
+      "current": true
+    },
+    {
       "uri": "model:xai/video/light:1.5",
       "native": {
         "xai": "grok-imagine-video-1.5-lite",
@@ -7265,6 +7455,17 @@
       "license": "MIT",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL",
+      "current": true
+    },
+    {
+      "uri": "model:xiaomi/transcribe/core-open:2.5",
+      "native": {
+        "xiaomi": "mimo-v2.5-asr"
+      },
+      "released": "2026-04-23",
+      "license": "MIT",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/XiaomiMiMo/MiMo-V2.5-ASR",
       "current": true
     },
     {
@@ -7549,6 +7750,17 @@
       "current": true
     },
     {
+      "uri": "model:zhipuai/transcribe/core:2512",
+      "native": {
+        "zhipuai": "glm-asr-2512"
+      },
+      "released": "2025-12-10",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.z.ai/guides/audio/glm-asr-2512",
+      "current": true
+    },
+    {
       "uri": "model:zhipuai/text/nano-open:4.6",
       "native": {
         "zhipuai": "glm-4.6v-flash",
@@ -7615,6 +7827,17 @@
       "current": true
     },
     {
+      "uri": "model:zhipuai/video/core:3",
+      "native": {
+        "zhipuai": "cogvideox-3"
+      },
+      "released": "2025-07-15",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.z.ai/guides/video/cogvideox-3",
+      "current": true
+    },
+    {
       "uri": "model:zhipuai/text/core-open/32b:4.0414",
       "native": {
         "zhipuai": "glm-4-32b-0414-128k",
@@ -7625,6 +7848,28 @@
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/5267124fbd7665693c3375422215717210078d34/models/zhipuai/glm-4-32b-0414-128k.toml",
       "current": true
+    },
+    {
+      "uri": "model:zhipuai/embed/core:3",
+      "native": {
+        "zhipuai": "embedding-3"
+      },
+      "released": "2024-08",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.bigmodel.cn/cn/guide/models/embedding/embedding-3",
+      "current": true
+    },
+    {
+      "uri": "model:zhipuai/embed/core:2",
+      "native": {
+        "zhipuai": "embedding-2"
+      },
+      "released": "2023-12",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.bigmodel.cn/cn/guide/models/embedding/embedding-2",
+      "current": false
     }
   ]
 }

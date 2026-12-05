@@ -10157,6 +10157,16 @@
       "cache_read": 0.022
      },
      "canonical_model_id": "deepseek/deepseek-v4-pro-0813"
+    },
+    "kinfra-text-embedding-4b": {
+     "id": "kinfra-text-embedding-4b",
+     "name": "Kinfra Text Embedding 4B",
+     "canonical_model_id": "tencent/kinfra-text-embedding-4b"
+    },
+    "kinfra-text-embedding-0.6b": {
+     "id": "kinfra-text-embedding-0.6b",
+     "name": "Kinfra Text Embedding 0.6B",
+     "canonical_model_id": "tencent/kinfra-text-embedding-0.6b"
     }
    }
   },
@@ -20039,6 +20049,26 @@
       ]
      },
      "canonical_model_id": "zhipuai/glm-4.5-air"
+    },
+    "cogvideox-3": {
+     "id": "cogvideox-3",
+     "name": "CogVideoX-3",
+     "canonical_model_id": "zhipuai/cogvideox-3"
+    },
+    "embedding-3": {
+     "id": "embedding-3",
+     "name": "Embedding-3",
+     "canonical_model_id": "zhipuai/embedding-3"
+    },
+    "embedding-2": {
+     "id": "embedding-2",
+     "name": "Embedding-2",
+     "canonical_model_id": "zhipuai/embedding-2"
+    },
+    "glm-asr-2512": {
+     "id": "glm-asr-2512",
+     "name": "GLM-ASR-2512",
+     "canonical_model_id": "zhipuai/glm-asr-2512"
     },
     "glm-image": {
      "id": "glm-image",
@@ -34388,6 +34418,11 @@
       "cache_read": 0.00265957
      },
      "canonical_model_id": "sarvam/sarvam-105b"
+    },
+    "sarvam-prism": {
+     "id": "sarvam-prism",
+     "name": "Sarvam Prism",
+     "canonical_model_id": "sarvam/sarvam-prism"
     }
    }
   },
@@ -66366,6 +66401,16 @@
      "name": "MiniMax H3 Image Highspeed",
      "canonical_model_id": "minimax/MiniMax-H3-Image-Highspeed"
     },
+    "subquadratic/subq-snap-1.2": {
+     "id": "subquadratic/subq-snap-1.2",
+     "name": "SubQ Snap 1.2",
+     "canonical_model_id": "subquadratic/subq-snap-1.2"
+    },
+    "spacexai/grok-voice-3.0": {
+     "id": "spacexai/grok-voice-3.0",
+     "name": "Grok Voice 3.0",
+     "canonical_model_id": "xai/grok-voice-3.0"
+    },
     "openai/gpt-live-1.1": {
      "id": "openai/gpt-live-1.1",
      "name": "GPT-Live 1.1",
@@ -79726,6 +79771,16 @@
       "output": 65536
      },
      "canonical_model_id": "google/lyria-3.5"
+    },
+    "muse-image": {
+     "id": "muse-image",
+     "name": "Muse Image",
+     "canonical_model_id": "meta/muse-image-1.0"
+    },
+    "muse-video": {
+     "id": "muse-video",
+     "name": "Muse Video",
+     "canonical_model_id": "meta/muse-video"
     }
    }
   },
@@ -86623,6 +86678,11 @@
       "output": 0
      },
      "canonical_model_id": "xiaomi/mimo-v2.5-tts"
+    },
+    "mimo-v2.5-asr": {
+     "id": "mimo-v2.5-asr",
+     "name": "MiMo-V2.5-ASR",
+     "canonical_model_id": "xiaomi/mimo-v2.5-asr"
     }
    }
   },
@@ -123947,6 +124007,36 @@
       "cache_read": 0.26
      },
      "canonical_model_id": "zhipuai/glm-5.3"
+    },
+    "pplx-decider-v1.2": {
+     "id": "pplx-decider-v1.2",
+     "name": "pplx-decider-v1.2",
+     "canonical_model_id": "perplexity/pplx-decider-v1.2"
+    },
+    "pplx-decider-flash-v1.2": {
+     "id": "pplx-decider-flash-v1.2",
+     "name": "pplx-decider-flash-v1.2",
+     "canonical_model_id": "perplexity/pplx-decider-flash-v1.2"
+    },
+    "pplx-embed-v1-4b": {
+     "id": "pplx-embed-v1-4b",
+     "name": "pplx-embed-v1-4b",
+     "canonical_model_id": "perplexity/pplx-embed-v1-4b"
+    },
+    "pplx-embed-v1-0.6b": {
+     "id": "pplx-embed-v1-0.6b",
+     "name": "pplx-embed-v1-0.6b",
+     "canonical_model_id": "perplexity/pplx-embed-v1-0.6b"
+    },
+    "pplx-embed-context-v1-4b": {
+     "id": "pplx-embed-context-v1-4b",
+     "name": "pplx-embed-context-v1-4b",
+     "canonical_model_id": "perplexity/pplx-embed-context-v1-4b"
+    },
+    "pplx-embed-context-v1-0.6b": {
+     "id": "pplx-embed-context-v1-0.6b",
+     "name": "pplx-embed-context-v1-0.6b",
+     "canonical_model_id": "perplexity/pplx-embed-context-v1-0.6b"
     }
    }
   },
@@ -124315,6 +124405,11 @@
       "cache_read": 0.15
      },
      "canonical_model_id": "meta/muse-spark-1.1"
+    },
+    "muse-image-1.0": {
+     "id": "muse-image-1.0",
+     "name": "Muse Image",
+     "canonical_model_id": "meta/muse-image-1.0"
     }
    }
   },
@@ -225798,6 +225893,51 @@
      "name": "Speech 2.8 Turbo",
      "canonical_model_id": "minimax/speech-2.8-turbo"
     },
+    "black-forest-labs/flux-3-video": {
+     "id": "black-forest-labs/flux-3-video",
+     "name": "FLUX 3 Video",
+     "canonical_model_id": "black-forest-labs/flux-3-video"
+    },
+    "canopylabs/orpheus-3b-0.1-ft": {
+     "id": "canopylabs/orpheus-3b-0.1-ft",
+     "name": "Orpheus 3B",
+     "canonical_model_id": "canopylabs/orpheus-3b-0.1-ft"
+    },
+    "meta/muse-image": {
+     "id": "meta/muse-image",
+     "name": "Muse Image",
+     "canonical_model_id": "meta/muse-image-1.0"
+    },
+    "meta/muse-voice-transcribe-1.0": {
+     "id": "meta/muse-voice-transcribe-1.0",
+     "name": "Muse Voice Transcribe 1.0",
+     "canonical_model_id": "meta/muse-voice-transcribe-1.0"
+    },
+    "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b": {
+     "id": "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b",
+     "name": "Nemotron 3.5 ASR Streaming Multilingual 0.6B",
+     "canonical_model_id": "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b"
+    },
+    "nvidia/parakeet-tdt-0.6b-v3": {
+     "id": "nvidia/parakeet-tdt-0.6b-v3",
+     "name": "Parakeet TDT 0.6B v3",
+     "canonical_model_id": "nvidia/parakeet-tdt-0.6b-v3"
+    },
+    "perplexity/pplx-embed-v1-4b": {
+     "id": "perplexity/pplx-embed-v1-4b",
+     "name": "pplx-embed-v1-4b",
+     "canonical_model_id": "perplexity/pplx-embed-v1-4b"
+    },
+    "perplexity/pplx-embed-v1-0.6b": {
+     "id": "perplexity/pplx-embed-v1-0.6b",
+     "name": "pplx-embed-v1-0.6b",
+     "canonical_model_id": "perplexity/pplx-embed-v1-0.6b"
+    },
+    "tencent/hy-image-v3.5-preview": {
+     "id": "tencent/hy-image-v3.5-preview",
+     "name": "Hy Image 3.5 Preview",
+     "canonical_model_id": "tencent/hy-image-v3.5-preview"
+    },
     "google/chirp-3": {
      "id": "google/chirp-3",
      "name": "Chirp 3",
@@ -225832,6 +225972,16 @@
      "id": "amazon/titan-embed-image-v1",
      "name": "Titan Multimodal Embeddings G1",
      "canonical_model_id": "amazon/titan-embed-image-v1"
+    },
+    "black-forest-labs/flux-video-edit": {
+     "id": "black-forest-labs/flux-video-edit",
+     "name": "FLUX Video Edit [fast]",
+     "canonical_model_id": "black-forest-labs/flux-video-edit"
+    },
+    "black-forest-labs/flux-video-upscale": {
+     "id": "black-forest-labs/flux-video-upscale",
+     "name": "FLUX Video Upscale",
+     "canonical_model_id": "black-forest-labs/flux-video-upscale"
     },
     "google/gemini-embedding-2-preview": {
      "id": "google/gemini-embedding-2-preview",
@@ -258551,6 +258701,11 @@
      },
      "canonical_model_id": "zhipuai/glm-5.3"
     },
+    "mixedbread-ai/mxbai-embed-large-v1": {
+     "id": "mixedbread-ai/mxbai-embed-large-v1",
+     "name": "mxbai-embed-large-v1",
+     "canonical_model_id": "mixedbread/mxbai-embed-large-v1"
+    },
     "accounts/fireworks/models/qwen3-embedding-8b": {
      "id": "accounts/fireworks/models/qwen3-embedding-8b",
      "name": "Qwen3 Embedding 8B",
@@ -264614,6 +264769,11 @@
      "name": "Speech 02 Turbo",
      "canonical_model_id": "minimax/speech-02-turbo"
     },
+    "black-forest-labs/flux-3-video": {
+     "id": "black-forest-labs/flux-3-video",
+     "name": "FLUX 3 Video",
+     "canonical_model_id": "black-forest-labs/flux-3-video"
+    },
     "google/gemini-omni-1.2-flash": {
      "id": "google/gemini-omni-1.2-flash",
      "name": "Gemini Omni 1.2 Flash",
@@ -264653,6 +264813,11 @@
      "id": "alibaba/hh1-i2v",
      "name": "HappyHorse 1.0 I2V",
      "canonical_model_id": "alibaba/happyhorse-1.0"
+    },
+    "black-forest-labs/flux-video-upscale": {
+     "id": "black-forest-labs/flux-video-upscale",
+     "name": "FLUX Video Upscale",
+     "canonical_model_id": "black-forest-labs/flux-video-upscale"
     },
     "openai/gpt-image-1.5": {
      "id": "openai/gpt-image-1.5",
@@ -279566,6 +279731,11 @@
       "cache_read": 0.01
      },
      "canonical_model_id": "inception/mercury-3"
+    },
+    "mercury-decide": {
+     "id": "mercury-decide",
+     "name": "Mercury Decide",
+     "canonical_model_id": "inception/mercury-decide"
     }
    }
   },
@@ -284716,6 +284886,11 @@
       "output": 0
      },
      "canonical_model_id": "xai/grok-imagine-video-1.5"
+    },
+    "grok-voice-3.0": {
+     "id": "grok-voice-3.0",
+     "name": "Grok Voice 3.0",
+     "canonical_model_id": "xai/grok-voice-3.0"
     },
     "grok-imagine-image-2.0": {
      "id": "grok-imagine-image-2.0",
@@ -313294,6 +313469,11 @@
       "output": 0
      },
      "canonical_model_id": "xiaomi/mimo-v2.5-tts"
+    },
+    "mimo-v2.5-asr": {
+     "id": "mimo-v2.5-asr",
+     "name": "MiMo-V2.5-ASR",
+     "canonical_model_id": "xiaomi/mimo-v2.5-asr"
     }
    }
   },
@@ -335840,6 +336020,21 @@
       "cache_read": 0.0359375
      },
      "canonical_model_id": "deepseek/deepseek-v4-flash-0731"
+    },
+    "morph-transcribe": {
+     "id": "morph-transcribe",
+     "name": "Nemotron 3.5 Transcribe",
+     "canonical_model_id": "nvidia/nemotron-3.5-transcribe-30b-a4b"
+    },
+    "morph-transcribe-live": {
+     "id": "morph-transcribe-live",
+     "name": "Nemotron 3.5 ASR Streaming Multilingual 0.6B",
+     "canonical_model_id": "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b"
+    },
+    "reflex": {
+     "id": "reflex",
+     "name": "Reflex",
+     "canonical_model_id": "morph/reflex"
     }
    }
   },
@@ -336716,6 +336911,11 @@
       "output": 0.16
      },
      "canonical_model_id": "meragpt/restyler-1"
+    },
+    "decider-1": {
+     "id": "decider-1",
+     "name": "Decider 1",
+     "canonical_model_id": "meragpt/decider-1"
     }
    }
   },
@@ -350628,6 +350828,11 @@
       "cache_read": 0.0028
      },
      "canonical_model_id": "xiaomi/mimo-v2.6-flash"
+    },
+    "mimo-v2.5-asr": {
+     "id": "mimo-v2.5-asr",
+     "name": "MiMo-V2.5-ASR",
+     "canonical_model_id": "xiaomi/mimo-v2.5-asr"
     }
    }
   },
@@ -353747,6 +353952,11 @@
       "output": 0
      },
      "canonical_model_id": "xiaomi/mimo-v2.5-tts"
+    },
+    "mimo-v2.5-asr": {
+     "id": "mimo-v2.5-asr",
+     "name": "MiMo-V2.5-ASR",
+     "canonical_model_id": "xiaomi/mimo-v2.5-asr"
     }
    }
   },
@@ -364456,6 +364666,11 @@
      "id": "gemini-decision-1",
      "name": "Gemini Decision 1",
      "canonical_model_id": "google/gemini-decision-1"
+    },
+    "mercury-decide": {
+     "id": "mercury-decide",
+     "name": "Mercury Decide",
+     "canonical_model_id": "inception/mercury-decide"
     }
    }
   },
@@ -365369,6 +365584,16 @@
       "cache_write": 0
      },
      "canonical_model_id": "zhipuai/glm-4.5-air"
+    },
+    "cogvideox-3": {
+     "id": "cogvideox-3",
+     "name": "CogVideoX-3",
+     "canonical_model_id": "zhipuai/cogvideox-3"
+    },
+    "glm-asr-2512": {
+     "id": "glm-asr-2512",
+     "name": "GLM-ASR-2512",
+     "canonical_model_id": "zhipuai/glm-asr-2512"
     },
     "glm-image": {
      "id": "glm-image",
@@ -368995,6 +369220,16 @@
       "cache_read": 0.015
      },
      "canonical_model_id": "inclusionai/ling-3.0-flash-vl"
+    },
+    "Ming-Image-0.1-Design": {
+     "id": "Ming-Image-0.1-Design",
+     "name": "Ming Image 0.1 Design",
+     "canonical_model_id": "inclusionai/ming-image-0.1-design"
+    },
+    "Ming-Image-0.1-Design-Layer": {
+     "id": "Ming-Image-0.1-Design-Layer",
+     "name": "Ming Image 0.1 Design Layer",
+     "canonical_model_id": "inclusionai/ming-image-0.1-design-layer"
     }
    }
   },
@@ -477019,6 +477254,138 @@
    "release_date": "2026-09-19",
    "open_weights": false
   },
+  "black-forest-labs/flux-3-video": {
+   "id": "black-forest-labs/flux-3-video",
+   "name": "FLUX 3 Video",
+   "release_date": "2026-08-04",
+   "open_weights": false
+  },
+  "canopylabs/orpheus-3b-0.1-ft": {
+   "id": "canopylabs/orpheus-3b-0.1-ft",
+   "name": "Orpheus 3B",
+   "release_date": "2025-03",
+   "open_weights": true
+  },
+  "inclusionai/ming-image-0.1-design": {
+   "id": "inclusionai/ming-image-0.1-design",
+   "name": "Ming Image 0.1 Design",
+   "release_date": "2026-10-27",
+   "open_weights": false
+  },
+  "meragpt/decider-1": {
+   "id": "meragpt/decider-1",
+   "name": "Decider 1",
+   "release_date": "2026-09-22",
+   "open_weights": false
+  },
+  "meta/muse-image-1.0": {
+   "id": "meta/muse-image-1.0",
+   "name": "Muse Image",
+   "release_date": "2026-07-07",
+   "open_weights": false
+  },
+  "meta/muse-voice-transcribe-1.0": {
+   "id": "meta/muse-voice-transcribe-1.0",
+   "name": "Muse Voice Transcribe 1.0",
+   "release_date": "2026-09-01",
+   "open_weights": false
+  },
+  "mixedbread/mxbai-embed-large-v1": {
+   "id": "mixedbread/mxbai-embed-large-v1",
+   "name": "mxbai-embed-large-v1",
+   "release_date": "2024-03-07",
+   "open_weights": true
+  },
+  "nvidia/nemotron-3.5-transcribe-30b-a4b": {
+   "id": "nvidia/nemotron-3.5-transcribe-30b-a4b",
+   "name": "Nemotron 3.5 Transcribe",
+   "release_date": "2026-10-28",
+   "open_weights": true
+  },
+  "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b": {
+   "id": "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b",
+   "name": "Nemotron 3.5 ASR Streaming Multilingual 0.6B",
+   "release_date": "2026-08",
+   "open_weights": true
+  },
+  "nvidia/parakeet-tdt-0.6b-v3": {
+   "id": "nvidia/parakeet-tdt-0.6b-v3",
+   "name": "Parakeet TDT 0.6B v3",
+   "release_date": "2025-08",
+   "open_weights": true
+  },
+  "perplexity/pplx-decider-v1.2": {
+   "id": "perplexity/pplx-decider-v1.2",
+   "name": "pplx-decider-v1.2",
+   "release_date": "2026-10-15",
+   "open_weights": true
+  },
+  "perplexity/pplx-decider-flash-v1.2": {
+   "id": "perplexity/pplx-decider-flash-v1.2",
+   "name": "pplx-decider-flash-v1.2",
+   "release_date": "2026-10-15",
+   "open_weights": true
+  },
+  "perplexity/pplx-embed-v1-4b": {
+   "id": "perplexity/pplx-embed-v1-4b",
+   "name": "pplx-embed-v1-4b",
+   "release_date": "2026-02-26",
+   "open_weights": true
+  },
+  "perplexity/pplx-embed-v1-0.6b": {
+   "id": "perplexity/pplx-embed-v1-0.6b",
+   "name": "pplx-embed-v1-0.6b",
+   "release_date": "2026-02-26",
+   "open_weights": true
+  },
+  "subquadratic/subq-snap-1.2": {
+   "id": "subquadratic/subq-snap-1.2",
+   "name": "SubQ Snap 1.2",
+   "release_date": "2026-11-11",
+   "open_weights": false
+  },
+  "tencent/hy-image-v3.5-preview": {
+   "id": "tencent/hy-image-v3.5-preview",
+   "name": "Hy Image 3.5 Preview",
+   "release_date": "2026-09-22",
+   "open_weights": false
+  },
+  "xai/grok-voice-3.0": {
+   "id": "xai/grok-voice-3.0",
+   "name": "Grok Voice 3.0",
+   "release_date": "2026-10-14",
+   "open_weights": false
+  },
+  "xiaomi/mimo-v2.5-asr": {
+   "id": "xiaomi/mimo-v2.5-asr",
+   "name": "MiMo-V2.5-ASR",
+   "release_date": "2026-04-23",
+   "open_weights": true
+  },
+  "zhipuai/cogvideox-3": {
+   "id": "zhipuai/cogvideox-3",
+   "name": "CogVideoX-3",
+   "release_date": "2025-07-15",
+   "open_weights": false
+  },
+  "zhipuai/embedding-3": {
+   "id": "zhipuai/embedding-3",
+   "name": "Embedding-3",
+   "release_date": "2024-08",
+   "open_weights": false
+  },
+  "zhipuai/embedding-2": {
+   "id": "zhipuai/embedding-2",
+   "name": "Embedding-2",
+   "release_date": "2023-12",
+   "open_weights": false
+  },
+  "zhipuai/glm-asr-2512": {
+   "id": "zhipuai/glm-asr-2512",
+   "name": "GLM-ASR-2512",
+   "release_date": "2025-12-10",
+   "open_weights": false
+  },
   "google/gemini-3.8-live-extended-thinking": {
    "id": "google/gemini-3.8-live-extended-thinking",
    "name": "Gemini 3.8 Live Extended Thinking",
@@ -477167,6 +477534,72 @@
    "id": "amazon/titan-embed-image-v1",
    "name": "Titan Multimodal Embeddings G1",
    "release_date": "2023-11-29",
+   "open_weights": false
+  },
+  "black-forest-labs/flux-video-edit": {
+   "id": "black-forest-labs/flux-video-edit",
+   "name": "FLUX Video Edit [fast]",
+   "release_date": "2026-09",
+   "open_weights": false
+  },
+  "black-forest-labs/flux-video-upscale": {
+   "id": "black-forest-labs/flux-video-upscale",
+   "name": "FLUX Video Upscale",
+   "release_date": "2026-08-20",
+   "open_weights": false
+  },
+  "inclusionai/ming-image-0.1-design-layer": {
+   "id": "inclusionai/ming-image-0.1-design-layer",
+   "name": "Ming Image 0.1 Design Layer",
+   "release_date": "2026-10-27",
+   "open_weights": false
+  },
+  "perplexity/pplx-embed-context-v1-4b": {
+   "id": "perplexity/pplx-embed-context-v1-4b",
+   "name": "pplx-embed-context-v1-4b",
+   "release_date": "2026-02-26",
+   "open_weights": true
+  },
+  "perplexity/pplx-embed-context-v1-0.6b": {
+   "id": "perplexity/pplx-embed-context-v1-0.6b",
+   "name": "pplx-embed-context-v1-0.6b",
+   "release_date": "2026-02-26",
+   "open_weights": true
+  },
+  "inception/mercury-decide": {
+   "id": "inception/mercury-decide",
+   "name": "Mercury Decide",
+   "release_date": "2026-09-30",
+   "open_weights": false
+  },
+  "morph/reflex": {
+   "id": "morph/reflex",
+   "name": "Reflex",
+   "release_date": "2026-11-03",
+   "open_weights": false
+  },
+  "meta/muse-video": {
+   "id": "meta/muse-video",
+   "name": "Muse Video",
+   "release_date": "2026-07-07",
+   "open_weights": false
+  },
+  "sarvam/sarvam-prism": {
+   "id": "sarvam/sarvam-prism",
+   "name": "Sarvam Prism",
+   "release_date": "2026-11-03",
+   "open_weights": true
+  },
+  "tencent/kinfra-text-embedding-4b": {
+   "id": "tencent/kinfra-text-embedding-4b",
+   "name": "Kinfra Text Embedding 4B",
+   "release_date": "2026-07",
+   "open_weights": false
+  },
+  "tencent/kinfra-text-embedding-0.6b": {
+   "id": "tencent/kinfra-text-embedding-0.6b",
+   "name": "Kinfra Text Embedding 0.6B",
+   "release_date": "2026-07",
    "open_weights": false
   },
   "google/gemini-embedding-2-preview": {

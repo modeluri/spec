@@ -259,6 +259,24 @@
       "evidence": "https://bfl.ai/announcements/flux-1-kontext"
     },
     {
+      "id": "black-forest-labs/flux-video-edit",
+      "publisher": "black-forest-labs",
+      "name": "FLUX Video Edit [fast]",
+      "reason": "slot-collision",
+      "conflicts_with": "model:black-forest-labs/video/core",
+      "detail": "Video-editing utility of the FLUX 3 video line collides on Black Forest Labs' closed `video/core` slot held by FLUX 3 Video; the task is not a URI axis.",
+      "evidence": "https://bfl.ai/video-edit"
+    },
+    {
+      "id": "black-forest-labs/flux-video-upscale",
+      "publisher": "black-forest-labs",
+      "name": "FLUX Video Upscale",
+      "reason": "slot-collision",
+      "conflicts_with": "model:black-forest-labs/video/core",
+      "detail": "Super-resolution utility of the FLUX 3 video line collides on Black Forest Labs' closed `video/core` slot held by FLUX 3 Video; the task is not a URI axis.",
+      "evidence": "https://docs.bfl.ml/release-notes"
+    },
+    {
       "id": "bytedance-seed/seed-1-6-vision",
       "publisher": "bytedance-seed",
       "name": "Seed 1.6 Vision",
@@ -621,6 +639,14 @@
       "evidence": "https://huggingface.co/openpangu/openPangu-2.0-Pro"
     },
     {
+      "id": "inception/mercury-decide",
+      "publisher": "inception",
+      "name": "Mercury Decide",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://docs.inceptionlabs.ai/capabilities/decisions"
+    },
+    {
       "id": "inclusionai/ling-3.0-flash-vl",
       "publisher": "inclusionai",
       "name": "Ling 3.0 Flash VL",
@@ -628,6 +654,23 @@
       "conflicts_with": "model:inclusionai/text/core-open:3.0",
       "detail": "Separate multimodal vision-language checkpoint of Ling 3.0 Flash under MIT at identical pricing ($0.075/$0.224), colliding with `inclusionai/ling-3.0-flash` on `model:inclusionai/text/core-open:3.0`.",
       "evidence": "https://huggingface.co/inclusionAI/Ling-3.0-flash-VL"
+    },
+    {
+      "id": "inclusionai/ming-image-0.1-design-layer",
+      "publisher": "inclusionai",
+      "name": "Ming Image 0.1 Design Layer",
+      "reason": "slot-collision",
+      "conflicts_with": "model:inclusionai/image/core",
+      "detail": "Layer-decomposition sibling of Ming Image 0.1 Design collides on the same closed `image/core:0.1` slot; the task is not a URI axis.",
+      "evidence": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/"
+    },
+    {
+      "id": "meta/muse-video",
+      "publisher": "meta",
+      "name": "Muse Video",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one. Previewed only, with a single aggregator host.",
+      "evidence": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
     },
     {
       "id": "microsoft/phi-4-mini-reasoning",
@@ -849,6 +892,14 @@
       "evidence": "https://github.com/anomalyco/models.dev/blob/5267124fbd7665693c3375422215717210078d34/models/moonshotai/kimi-k3.1-pro-highspeed.toml"
     },
     {
+      "id": "morph/reflex",
+      "publisher": "morph",
+      "name": "Reflex",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://docs.morphllm.com/models/reflex"
+    },
+    {
       "id": "nvidia/llama-nemotron-embed-vl-1b-v2",
       "publisher": "nvidia",
       "name": "Llama Nemotron Embed VL 1B v2",
@@ -1055,6 +1106,24 @@
       "evidence": "https://huggingface.co/openbmb/MiniCPM-V-4.7-1B"
     },
     {
+      "id": "perplexity/pplx-embed-context-v1-0.6b",
+      "publisher": "perplexity",
+      "name": "pplx-embed-context-v1-0.6b",
+      "reason": "slot-collision",
+      "conflicts_with": "model:perplexity/embed/core-open",
+      "detail": "Contextual-chunk sibling of pplx-embed-v1 collides on the same open `embed/core/0.6b:1` slot; the embedding mode is not a URI axis.",
+      "evidence": "https://www.perplexity.ai/hub/blog/pplx-embed-state-of-the-art-embedding-models-for-web-scale-retrieval"
+    },
+    {
+      "id": "perplexity/pplx-embed-context-v1-4b",
+      "publisher": "perplexity",
+      "name": "pplx-embed-context-v1-4b",
+      "reason": "slot-collision",
+      "conflicts_with": "model:perplexity/embed/core-open",
+      "detail": "Contextual-chunk sibling of pplx-embed-v1 collides on the same open `embed/core/4b:1` slot; the embedding mode is not a URI axis.",
+      "evidence": "https://www.perplexity.ai/hub/blog/pplx-embed-state-of-the-art-embedding-models-for-web-scale-retrieval"
+    },
+    {
       "id": "perplexity/sonar-reasoning-pro",
       "publisher": "perplexity",
       "name": "Sonar Reasoning Pro",
@@ -1062,6 +1131,14 @@
       "conflicts_with": "model:perplexity/text/high:1",
       "detail": "Reasoning-mode variant of Sonar Pro exposed as a separate model ID rather than a request parameter.",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/perplexity/sonar-reasoning-pro.toml"
+    },
+    {
+      "id": "sarvam/sarvam-prism",
+      "publisher": "sarvam",
+      "name": "Sarvam Prism",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://www.sarvam.ai/blogs/sarvam-prism"
     },
     {
       "id": "sdaia/allam-2-7b",
@@ -1102,6 +1179,22 @@
       "reason": "missing-evidence",
       "detail": "Marked `open_weights: true`, but Hugging Face returned `license: \"other\"` with no `license_name`, leaving `normalized_license: null`.",
       "evidence": "https://huggingface.co/tencent/Hy3-preview"
+    },
+    {
+      "id": "tencent/kinfra-text-embedding-0.6b",
+      "publisher": "tencent",
+      "name": "Kinfra Text Embedding 0.6B",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://cloud.tencent.com/document/product/1823/133515"
+    },
+    {
+      "id": "tencent/kinfra-text-embedding-4b",
+      "publisher": "tencent",
+      "name": "Kinfra Text Embedding 4B",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://cloud.tencent.com/document/product/1823/133515"
     },
     {
       "id": "typesafe/jev-latest",
