@@ -198,6 +198,14 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
+    "current": false
+  },
+  {
+    "id": "alibaba/qwen4-35b-a3b",
+    "uri": "model:alibaba/text/core-open/35b-a3b:4",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
     "current": true
   },
   {
@@ -4773,6 +4781,22 @@ export const INCOMPATIBLE = [
     "reason": "missing-evidence",
     "detail": "Marked open_weights=true, but Hugging Face returned license=\"other\" with a custom LICENSE.txt and normalized_license is null.",
     "evidence": "https://huggingface.co/stepfun-ai/Step-5-Preview"
+  },
+  {
+    "id": "substrate-ai/orion-plus",
+    "publisher": "substrate-ai",
+    "name": "Orion Plus",
+    "reason": "rolling-alias",
+    "detail": "Unpinned ID (pinned: false in the Serenity Edge model list) that follows the Orion family to its next version; the pinned release orion-plus-26.1 is not listed in models.dev.",
+    "evidence": "https://docs.serenityedge.ai/docs/models/"
+  },
+  {
+    "id": "substrate-ai/orion-pro",
+    "publisher": "substrate-ai",
+    "name": "Orion Pro",
+    "reason": "rolling-alias",
+    "detail": "Unpinned ID (pinned: false in the Serenity Edge model list) that follows the Orion family to its next version; the pinned release orion-pro-26.2 is not listed in models.dev.",
+    "evidence": "https://docs.serenityedge.ai/docs/models/"
   },
   {
     "id": "tencent/hy3-preview",

@@ -64,7 +64,7 @@ test("lookup_native_model finds current, superseded, and incompatible entries", 
   const hit = old.data.registry_matches.find((m) => m.uri === "model:alibaba/text/core-open/35b-a3b:3.5");
   assert.ok(hit);
   assert.equal(hit.current, false);
-  assert.equal(hit.superseded_by, "model:alibaba/text/core-open/35b-a3b:3.6");
+  assert.equal(hit.superseded_by, "model:alibaba/text/core-open/35b-a3b:4");
 
   const inc = callTool("lookup_native_model", { query: "qwen-flash" });
   assert.ok(inc.data.incompatible_matches.some((m) => m.id === "alibaba/qwen-flash" && m.reason === "rolling-alias"));
