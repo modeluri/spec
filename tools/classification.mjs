@@ -5569,7 +5569,7 @@ export const CLASSIFICATION = [
   },
   {
     "id": "baseten/bison-1",
-    "uri": "model:baseten/decision/core-weights/31b:1",
+    "uri": "model:baseten/decision/core-open/31b:1",
     "license": "MIT AND Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/baselabs/bison-1",
@@ -5577,7 +5577,7 @@ export const CLASSIFICATION = [
   },
   {
     "id": "baseten/mammoth-1",
-    "uri": "model:baseten/decision/core-weights/27b:1",
+    "uri": "model:baseten/decision/core-open/27b:1",
     "license": "MIT AND Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/baselabs/mammoth-1",
@@ -5585,7 +5585,7 @@ export const CLASSIFICATION = [
   },
   {
     "id": "baseten/groundhog-1",
-    "uri": "model:baseten/decision/core-weights/26b-a4b:1",
+    "uri": "model:baseten/decision/core-open/26b-a4b:1",
     "license": "MIT AND Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/baselabs/groundhog-1",
@@ -5593,7 +5593,7 @@ export const CLASSIFICATION = [
   },
   {
     "id": "baseten/elephant-1",
-    "uri": "model:baseten/decision/core-weights/9b:1",
+    "uri": "model:baseten/decision/core-open/9b:1",
     "license": "MIT AND Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/baselabs/elephant-1",
@@ -5601,7 +5601,7 @@ export const CLASSIFICATION = [
   },
   {
     "id": "baseten/joey-1",
-    "uri": "model:baseten/decision/core-weights/2b:1",
+    "uri": "model:baseten/decision/core-open/2b:1",
     "license": "MIT AND Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/baselabs/joey-1",
@@ -5893,6 +5893,14 @@ export const CLASSIFICATION = [
     "license": "MIT",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/WhereIsAI/UAE-Large-V1",
+    "current": true
+  },
+  {
+    "id": "hexgrad/kokoro-82m",
+    "uri": "model:hexgrad/tts/core-open/0.08b:1.0",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/hexgrad/Kokoro-82M",
     "current": true
   },
 ];
@@ -7556,14 +7564,6 @@ export const INCOMPATIBLE = [
     "reason": "missing-evidence",
     "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
     "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/deepgram/flux-tts.toml"
-  },
-  {
-    "id": "hexgrad/kokoro-82m",
-    "publisher": "hexgrad",
-    "name": "Kokoro 82M",
-    "reason": "missing-evidence",
-    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
-    "evidence": "https://huggingface.co/hexgrad/Kokoro-82M"
   },
   {
     "id": "intfloat/multilingual-e5-large",

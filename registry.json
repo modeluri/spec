@@ -1688,7 +1688,7 @@
       "current": true
     },
     {
-      "uri": "model:baseten/decision/core-weights/26b-a4b:1",
+      "uri": "model:baseten/decision/core-open/26b-a4b:1",
       "native": {
         "baseten": "decision-models/baseten-groundhog-latest",
         "vercel": "baseten/groundhog-1"
@@ -1700,7 +1700,7 @@
       "current": true
     },
     {
-      "uri": "model:baseten/decision/core-weights/31b:1",
+      "uri": "model:baseten/decision/core-open/31b:1",
       "native": {
         "baseten": "decision-models/baseten-bison-latest",
         "vercel": "baseten/bison-1"
@@ -1712,7 +1712,7 @@
       "current": true
     },
     {
-      "uri": "model:baseten/decision/core-weights/2b:1",
+      "uri": "model:baseten/decision/core-open/2b:1",
       "native": {
         "baseten": "decision-models/baseten-joey-2b-latest",
         "vercel": "baseten/joey-1"
@@ -1724,7 +1724,7 @@
       "current": true
     },
     {
-      "uri": "model:baseten/decision/core-weights/27b:1",
+      "uri": "model:baseten/decision/core-open/27b:1",
       "native": {
         "baseten": "decision-models/baseten-mammoth-27b-latest"
       },
@@ -1735,7 +1735,7 @@
       "current": true
     },
     {
-      "uri": "model:baseten/decision/core-weights/9b:1",
+      "uri": "model:baseten/decision/core-open/9b:1",
       "native": {
         "baseten": "decision-models/baseten-elephant-9b-latest"
       },
@@ -3694,6 +3694,17 @@
       "tier_source": "registry",
       "evidence": "https://huggingface.co/google/gemma-2-27b-it",
       "current": false
+    },
+    {
+      "uri": "model:hexgrad/tts/core-open/0.08b:1.0",
+      "native": {
+        "openrouter": "hexgrad/kokoro-82m"
+      },
+      "released": "2024-12",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "current": true
     },
     {
       "uri": "model:heygen/tts/core:1",

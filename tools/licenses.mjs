@@ -65,6 +65,7 @@ const ALIASES = new Map([
   ["llama3", "Llama 3 Community License"],
   ["llama2", "Llama 2 Community License"],
   ["modified-mit", "Modified MIT"],
+  ["mit-and-apache-2.0", "MIT AND Apache-2.0"],
   ["modified mit", "Modified MIT"],
   ["jamba-open-model-license", "Jamba Open Model License Agreement"],
   ["qwen-research", "Qwen Research License Agreement"],
@@ -100,6 +101,11 @@ export function normalizeLicense(raw) {
   return ALIASES.get(key) ?? trimmed;
 }
 
+/** An SPDX identifier, or an AND/OR expression of them, whose every licence is OSI-approved and unmodified. */
+function isOsi(license) {
+  return license.split(/ (?:AND|OR) /).every((id) => OSI_SPDX.has(id));
+}
+
 /**
  * Return `"open"`, `"weights"`, `undefined` (closed proprietary), or `null` (unverifiable).
  */
@@ -107,7 +113,7 @@ export function weightsSuffixFor(raw) {
   const norm = normalizeLicense(raw);
   if (norm === null) return null;
   if (norm === "proprietary") return undefined;
-  return OSI_SPDX.has(norm) ? "open" : "weights";
+  return isOsi(norm) ? "open" : "weights";
 }
 
 /**
@@ -127,12 +133,12 @@ export function checkLicenseConsistency(weightsSuffix, license) {
       : { ok: false, error: `closed model without weights suffix must use "proprietary", got ${license}` };
   }
   if (weightsSuffix === "open") {
-    return OSI_SPDX.has(license)
+    return isOsi(license)
       ? { ok: true }
       : { ok: false, error: `-open requires an unmodified OSI-approved SPDX licence, got ${license}` };
   }
   if (weightsSuffix === "weights") {
-    return license !== "proprietary" && !OSI_SPDX.has(license)
+    return license !== "proprietary" && !isOsi(license)
       ? { ok: true }
       : { ok: false, error: `-weights cannot be used with ${license}` };
   }

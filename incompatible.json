@@ -709,14 +709,6 @@
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/veo-3.1-fast-generate-preview.toml"
     },
     {
-      "id": "hexgrad/kokoro-82m",
-      "publisher": "hexgrad",
-      "name": "Kokoro 82M",
-      "reason": "missing-evidence",
-      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
-      "evidence": "https://huggingface.co/hexgrad/Kokoro-82M"
-    },
-    {
       "id": "heygen/avatar-iv",
       "publisher": "heygen",
       "name": "Avatar IV",

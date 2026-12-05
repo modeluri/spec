@@ -404,6 +404,11 @@ test("license normalization and strict OSI boundary (-open vs -weights)", () => 
   }
 
   assert.equal(checkLicenseConsistency("open", "Apache-2.0").ok, true);
+  assert.equal(normalizeLicense("mit-and-apache-2.0"), "MIT AND Apache-2.0");
+  assert.equal(weightsSuffixFor("MIT AND Apache-2.0"), "open");
+  assert.equal(weightsSuffixFor("MIT AND CC-BY-NC-4.0"), "weights");
+  assert.equal(checkLicenseConsistency("open", "MIT AND Apache-2.0").ok, true);
+  assert.equal(checkLicenseConsistency("weights", "MIT AND Apache-2.0").ok, false);
   assert.equal(checkLicenseConsistency("weights", "Modified MIT").ok, true);
   assert.equal(checkLicenseConsistency("weights", "OpenMDW-1.1").ok, true);
   assert.equal(checkLicenseConsistency(undefined, "proprietary").ok, true);

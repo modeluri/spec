@@ -1,7 +1,7 @@
 {
   "source": "https://models.dev/catalog.json?type=all",
   "fetched_at": "2026-12-05",
-  "models_dev_commit": "96e6812f5219280f1f2b70b982a2af4bfda631c7",
+  "models_dev_commit": "b65289972e4eb3638d1f877368e393de480d066c",
   "carried_over_v2_only": [
     "google/gemini-4-live",
     "google/gemini-3.8-live",
@@ -244,6 +244,7 @@
     "sourceful/riverflow-v2-fast",
     "twelvelabs/marengo3.0",
     "whereisai/uae-large-v1",
+    "hexgrad/kokoro-82m",
     "google/gemini-3.8-live-extended-thinking",
     "google/gemini-robotics-er-2-streaming-preview",
     "google/lyria-realtime-exp",
@@ -320,7 +321,6 @@
     "k2-fsa/omnivoice",
     "butler/cicero",
     "deepgram/flux-tts",
-    "hexgrad/kokoro-82m",
     "intfloat/multilingual-e5-large",
     "intfloat/multilingual-e5-large-instruct",
     "jaredpalmer/kev-4b",
