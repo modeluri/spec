@@ -14476,6 +14476,16 @@
      "id": "BAAI/bge-en-icl",
      "name": "BGE EN ICL",
      "canonical_model_id": "baai/bge-en-icl"
+    },
+    "intfloat/multilingual-e5-large": {
+     "id": "intfloat/multilingual-e5-large",
+     "name": "Multilingual E5 Large",
+     "canonical_model_id": "intfloat/multilingual-e5-large"
+    },
+    "intfloat/multilingual-e5-large-instruct": {
+     "id": "intfloat/multilingual-e5-large-instruct",
+     "name": "Multilingual E5 Large Instruct",
+     "canonical_model_id": "intfloat/multilingual-e5-large-instruct"
     }
    }
   },
@@ -47063,6 +47073,21 @@
       "cache_read": 0.03
      },
      "canonical_model_id": "thinkingmachines/inkling-2-small"
+    },
+    "decision-large": {
+     "id": "decision-large",
+     "name": "Decision Large",
+     "canonical_model_id": "vllm-sr/d3"
+    },
+    "decision-medium": {
+     "id": "decision-medium",
+     "name": "Decision Medium",
+     "canonical_model_id": "vllm-sr/d3-flash"
+    },
+    "decision-small": {
+     "id": "decision-small",
+     "name": "Decision Small",
+     "canonical_model_id": "vllm-sr/d3-mini"
     }
    }
   },
@@ -69620,6 +69645,31 @@
       "cache_read": 0.04
      },
      "canonical_model_id": "reflection/beam-1.0-501b-a23b"
+    },
+    "decision-models/baseten-bison-latest": {
+     "id": "decision-models/baseten-bison-latest",
+     "name": "bison-1",
+     "canonical_model_id": "baseten/bison-1"
+    },
+    "decision-models/baseten-mammoth-27b-latest": {
+     "id": "decision-models/baseten-mammoth-27b-latest",
+     "name": "mammoth-1",
+     "canonical_model_id": "baseten/mammoth-1"
+    },
+    "decision-models/baseten-groundhog-latest": {
+     "id": "decision-models/baseten-groundhog-latest",
+     "name": "groundhog-1",
+     "canonical_model_id": "baseten/groundhog-1"
+    },
+    "decision-models/baseten-elephant-9b-latest": {
+     "id": "decision-models/baseten-elephant-9b-latest",
+     "name": "elephant-1",
+     "canonical_model_id": "baseten/elephant-1"
+    },
+    "decision-models/baseten-joey-2b-latest": {
+     "id": "decision-models/baseten-joey-2b-latest",
+     "name": "joey-1",
+     "canonical_model_id": "baseten/joey-1"
     }
    }
   },
@@ -146440,6 +146490,21 @@
      "name": "BGE Small EN v1.5",
      "canonical_model_id": "baai/bge-small-en-v1.5"
     },
+    "@cf/leonardo/phoenix-1.0": {
+     "id": "@cf/leonardo/phoenix-1.0",
+     "name": "Phoenix 1.0",
+     "canonical_model_id": "leonardo/phoenix-1.0"
+    },
+    "@cf/leonardo/lucid-origin": {
+     "id": "@cf/leonardo/lucid-origin",
+     "name": "Lucid Origin",
+     "canonical_model_id": "leonardo/lucid-origin"
+    },
+    "@cf/pfnet/plamo-embedding-1b": {
+     "id": "@cf/pfnet/plamo-embedding-1b",
+     "name": "PLaMo Embedding 1B",
+     "canonical_model_id": "pfnet/plamo-embedding-1b"
+    },
     "@cf/moondream/moondream3.1-9B-A2B": {
      "id": "@cf/moondream/moondream3.1-9B-A2B",
      "name": "Moondream 3.1",
@@ -148900,6 +148965,11 @@
       "output": 1.35,
       "cache_read": 0.018
      }
+    },
+    "levanto/sage-2": {
+     "id": "levanto/sage-2",
+     "name": "Levanto Sage 2",
+     "canonical_model_id": "levanto/levanto-sage-2"
     }
    }
   },
@@ -175902,6 +175972,11 @@
      "id": "nvidia/nemotron-3.5-rerank-8b",
      "name": "Nemotron 3.5 Rerank 8B",
      "canonical_model_id": "nvidia/nemotron-3.5-rerank-8b"
+    },
+    "fastino/gliner2-pii": {
+     "id": "fastino/gliner2-pii",
+     "name": "GLiNER2 PII",
+     "canonical_model_id": "fastino/gliner2-pii"
     }
    }
   },
@@ -177481,6 +177556,11 @@
       "cache_read": 0.03
      },
      "canonical_model_id": "alibaba/qwen3-vl-30b-a3b-instruct"
+    },
+    "jaredpalmer/kev-4b": {
+     "id": "jaredpalmer/kev-4b",
+     "name": "Kev 4B",
+     "canonical_model_id": "jaredpalmer/kev-4b"
     }
    }
   },
@@ -226303,6 +226383,146 @@
      "name": "voyage-code-4",
      "canonical_model_id": "voyageai/voyage-code-4"
     },
+    "assemblyai/universal-3-6-pro": {
+     "id": "assemblyai/universal-3-6-pro",
+     "name": "Universal-3.6 Pro",
+     "canonical_model_id": "assemblyai/universal-3-6-pro"
+    },
+    "assemblyai/universal-3-5-pro": {
+     "id": "assemblyai/universal-3-5-pro",
+     "name": "Universal-3.5 Pro",
+     "canonical_model_id": "assemblyai/universal-3-5-pro"
+    },
+    "deepgram/aura-2": {
+     "id": "deepgram/aura-2",
+     "name": "Aura-2",
+     "canonical_model_id": "deepgram/aura-2"
+    },
+    "deepgram/nova-3": {
+     "id": "deepgram/nova-3",
+     "name": "Nova-3",
+     "canonical_model_id": "deepgram/nova-3"
+    },
+    "fish-audio/s2.1-pro-free:free": {
+     "id": "fish-audio/s2.1-pro-free:free",
+     "name": "S2.1 Pro Free (free)",
+     "canonical_model_id": "fish-audio/s2.1-pro"
+    },
+    "fish-audio/s2.1-pro": {
+     "id": "fish-audio/s2.1-pro",
+     "name": "S2.1 Pro",
+     "canonical_model_id": "fish-audio/s2.1-pro"
+    },
+    "fish-audio/s2-pro": {
+     "id": "fish-audio/s2-pro",
+     "name": "S2 Pro",
+     "canonical_model_id": "fish-audio/s2-pro"
+    },
+    "fish-audio/s1": {
+     "id": "fish-audio/s1",
+     "name": "S1",
+     "canonical_model_id": "fish-audio/s1"
+    },
+    "fish-audio/transcribe-1-pro": {
+     "id": "fish-audio/transcribe-1-pro",
+     "name": "Transcribe 1 Pro",
+     "canonical_model_id": "fish-audio/transcribe-1-pro"
+    },
+    "fish-audio/transcribe-1": {
+     "id": "fish-audio/transcribe-1",
+     "name": "Transcribe 1",
+     "canonical_model_id": "fish-audio/transcribe-1"
+    },
+    "heygen/heygen-voice-1": {
+     "id": "heygen/heygen-voice-1",
+     "name": "HeyGen Voice",
+     "canonical_model_id": "heygen/heygen-voice-1"
+    },
+    "heygen/heygen-voice-1-turbo:free": {
+     "id": "heygen/heygen-voice-1-turbo:free",
+     "name": "HeyGen Voice Turbo (free)",
+     "canonical_model_id": "heygen/heygen-voice-1-turbo"
+    },
+    "heygen/heygen-voice-1-turbo": {
+     "id": "heygen/heygen-voice-1-turbo",
+     "name": "HeyGen Voice Turbo",
+     "canonical_model_id": "heygen/heygen-voice-1-turbo"
+    },
+    "heygen/heygen-video-1": {
+     "id": "heygen/heygen-video-1",
+     "name": "HeyGen Video",
+     "canonical_model_id": "heygen/heygen-video-1"
+    },
+    "intfloat/e5-large-v2": {
+     "id": "intfloat/e5-large-v2",
+     "name": "E5 Large v2",
+     "canonical_model_id": "intfloat/e5-large-v2"
+    },
+    "intfloat/e5-base-v2": {
+     "id": "intfloat/e5-base-v2",
+     "name": "E5 Base v2",
+     "canonical_model_id": "intfloat/e5-base-v2"
+    },
+    "krea/k3-edit": {
+     "id": "krea/k3-edit",
+     "name": "K3 Edit",
+     "canonical_model_id": "krea/krea-3"
+    },
+    "krea/krea-2-large": {
+     "id": "krea/krea-2-large",
+     "name": "Krea 2 Large",
+     "canonical_model_id": "krea/krea-2-large"
+    },
+    "krea/krea-2-medium": {
+     "id": "krea/krea-2-medium",
+     "name": "Krea 2 Medium",
+     "canonical_model_id": "krea/krea-2-medium"
+    },
+    "krea/krea-2-medium-turbo": {
+     "id": "krea/krea-2-medium-turbo",
+     "name": "Krea 2 Turbo",
+     "canonical_model_id": "krea/krea-2-medium-turbo"
+    },
+    "runway/gen-4.5": {
+     "id": "runway/gen-4.5",
+     "name": "Gen-4.5",
+     "canonical_model_id": "runway/gen-4.5"
+    },
+    "sentence-transformers/all-mpnet-base-v2": {
+     "id": "sentence-transformers/all-mpnet-base-v2",
+     "name": "all-mpnet-base-v2",
+     "canonical_model_id": "sentence-transformers/all-mpnet-base-v2"
+    },
+    "sentence-transformers/all-minilm-l12-v2": {
+     "id": "sentence-transformers/all-minilm-l12-v2",
+     "name": "all-MiniLM-L12-v2",
+     "canonical_model_id": "sentence-transformers/all-minilm-l12-v2"
+    },
+    "sentence-transformers/all-minilm-l6-v2": {
+     "id": "sentence-transformers/all-minilm-l6-v2",
+     "name": "all-MiniLM-L6-v2",
+     "canonical_model_id": "sentence-transformers/all-minilm-l6-v2"
+    },
+    "sourceful/riverflow-v2.5-pro": {
+     "id": "sourceful/riverflow-v2.5-pro",
+     "name": "Riverflow 2.5 Pro",
+     "canonical_model_id": "sourceful/riverflow-v2.5-pro"
+    },
+    "sourceful/riverflow-v2.5-fast": {
+     "id": "sourceful/riverflow-v2.5-fast",
+     "name": "Riverflow 2.5 Fast",
+     "canonical_model_id": "sourceful/riverflow-v2.5-fast"
+    },
+    "sourceful/riverflow-v2-pro": {
+     "id": "sourceful/riverflow-v2-pro",
+     "name": "Riverflow 2.0 Pro",
+     "canonical_model_id": "sourceful/riverflow-v2-pro"
+    },
+    "sourceful/riverflow-v2-fast": {
+     "id": "sourceful/riverflow-v2-fast",
+     "name": "Riverflow 2.0 Fast",
+     "canonical_model_id": "sourceful/riverflow-v2-fast"
+    },
     "google/chirp-3": {
      "id": "google/chirp-3",
      "name": "Chirp 3",
@@ -226417,6 +226637,61 @@
      "id": "mongodb/voyage-multimodal-3.5",
      "name": "voyage-multimodal-3.5",
      "canonical_model_id": "voyageai/voyage-multimodal-3.5"
+    },
+    "fish-audio/drama-3": {
+     "id": "fish-audio/drama-3",
+     "name": "Drama 3",
+     "canonical_model_id": "fish-audio/drama-3"
+    },
+    "heygen/avatar-iv": {
+     "id": "heygen/avatar-iv",
+     "name": "Avatar IV",
+     "canonical_model_id": "heygen/avatar-iv"
+    },
+    "runway/aleph-2": {
+     "id": "runway/aleph-2",
+     "name": "Aleph 2.0",
+     "canonical_model_id": "runway/aleph-2"
+    },
+    "sentence-transformers/paraphrase-minilm-l6-v2": {
+     "id": "sentence-transformers/paraphrase-minilm-l6-v2",
+     "name": "paraphrase-MiniLM-L6-v2",
+     "canonical_model_id": "sentence-transformers/paraphrase-minilm-l6-v2"
+    },
+    "sentence-transformers/multi-qa-mpnet-base-dot-v1": {
+     "id": "sentence-transformers/multi-qa-mpnet-base-dot-v1",
+     "name": "multi-qa-mpnet-base-dot-v1",
+     "canonical_model_id": "sentence-transformers/multi-qa-mpnet-base-dot-v1"
+    },
+    "deepgram/flux-tts": {
+     "id": "deepgram/flux-tts",
+     "name": "Flux TTS",
+     "canonical_model_id": "deepgram/flux-tts"
+    },
+    "hexgrad/kokoro-82m": {
+     "id": "hexgrad/kokoro-82m",
+     "name": "Kokoro 82M",
+     "canonical_model_id": "hexgrad/kokoro-82m"
+    },
+    "intfloat/multilingual-e5-large": {
+     "id": "intfloat/multilingual-e5-large",
+     "name": "Multilingual E5 Large",
+     "canonical_model_id": "intfloat/multilingual-e5-large"
+    },
+    "sesame/csm-1b": {
+     "id": "sesame/csm-1b",
+     "name": "CSM 1B",
+     "canonical_model_id": "sesame/csm-1b"
+    },
+    "thenlper/gte-large": {
+     "id": "thenlper/gte-large",
+     "name": "GTE Large",
+     "canonical_model_id": "thenlper/gte-large"
+    },
+    "thenlper/gte-base": {
+     "id": "thenlper/gte-base",
+     "name": "GTE Base",
+     "canonical_model_id": "thenlper/gte-base"
     },
     "google/gemini-embedding-2-preview": {
      "id": "google/gemini-embedding-2-preview",
@@ -236862,6 +237137,26 @@
      "name": "Nova Multimodal Embeddings",
      "canonical_model_id": "amazon/nova-2-multimodal-embeddings"
     },
+    "luma.ray-v2:0": {
+     "id": "luma.ray-v2:0",
+     "name": "Ray2",
+     "canonical_model_id": "luma/ray-2"
+    },
+    "eu.twelvelabs.marengo-embed-3-0-v1:0": {
+     "id": "eu.twelvelabs.marengo-embed-3-0-v1:0",
+     "name": "Marengo 3.0",
+     "canonical_model_id": "twelvelabs/marengo3.0"
+    },
+    "us.twelvelabs.marengo-embed-3-0-v1:0": {
+     "id": "us.twelvelabs.marengo-embed-3-0-v1:0",
+     "name": "Marengo 3.0",
+     "canonical_model_id": "twelvelabs/marengo3.0"
+    },
+    "twelvelabs.marengo-embed-3-0-v1:0": {
+     "id": "twelvelabs.marengo-embed-3-0-v1:0",
+     "name": "Marengo 3.0",
+     "canonical_model_id": "twelvelabs/marengo3.0"
+    },
     "cohere.embed-english-v3": {
      "id": "cohere.embed-english-v3",
      "name": "Embed English 3",
@@ -242048,6 +242343,16 @@
      "id": "bge-small-en-v1.5",
      "name": "BGE Small EN v1.5",
      "canonical_model_id": "baai/bge-small-en-v1.5"
+    },
+    "all-minilm-l6-v2": {
+     "id": "all-minilm-l6-v2",
+     "name": "all-MiniLM-L6-v2",
+     "canonical_model_id": "sentence-transformers/all-minilm-l6-v2"
+    },
+    "chatterbox-nano": {
+     "id": "chatterbox-nano",
+     "name": "Chatterbox Nano",
+     "canonical_model_id": "resemble-ai/chatterbox-nano"
     }
    }
   },
@@ -259161,6 +259466,41 @@
      "name": "BGE Small EN v1.5",
      "canonical_model_id": "baai/bge-small-en-v1.5"
     },
+    "nomic-ai/nomic-embed-text-v1.5": {
+     "id": "nomic-ai/nomic-embed-text-v1.5",
+     "name": "Nomic Embed Text v1.5",
+     "canonical_model_id": "nomic-ai/nomic-embed-text-v1.5"
+    },
+    "nomic-ai/nomic-embed-text-v1": {
+     "id": "nomic-ai/nomic-embed-text-v1",
+     "name": "Nomic Embed Text v1",
+     "canonical_model_id": "nomic-ai/nomic-embed-text-v1"
+    },
+    "WhereIsAI/UAE-Large-V1": {
+     "id": "WhereIsAI/UAE-Large-V1",
+     "name": "UAE Large V1",
+     "canonical_model_id": "whereisai/uae-large-v1"
+    },
+    "accounts/fireworks/models/rune": {
+     "id": "accounts/fireworks/models/rune",
+     "name": "Rune 26B-A4B",
+     "canonical_model_id": "surogate/rune-26b-a4b"
+    },
+    "accounts/fireworks/routers/rune": {
+     "id": "accounts/fireworks/routers/rune",
+     "name": "Rune 26B-A4B",
+     "canonical_model_id": "surogate/rune-26b-a4b"
+    },
+    "thenlper/gte-large": {
+     "id": "thenlper/gte-large",
+     "name": "GTE Large",
+     "canonical_model_id": "thenlper/gte-large"
+    },
+    "thenlper/gte-base": {
+     "id": "thenlper/gte-base",
+     "name": "GTE Base",
+     "canonical_model_id": "thenlper/gte-base"
+    },
     "accounts/fireworks/models/qwen3-embedding-8b": {
      "id": "accounts/fireworks/models/qwen3-embedding-8b",
      "name": "Qwen3 Embedding 8B",
@@ -265369,6 +265709,71 @@
      "name": "Scribe v3",
      "canonical_model_id": "elevenlabs/scribe_v3"
     },
+    "assemblyai/universal-3.5-pro": {
+     "id": "assemblyai/universal-3.5-pro",
+     "name": "Universal-3.5 Pro",
+     "canonical_model_id": "assemblyai/universal-3-5-pro"
+    },
+    "assemblyai/universal-3-pro": {
+     "id": "assemblyai/universal-3-pro",
+     "name": "Universal-3 Pro",
+     "canonical_model_id": "assemblyai/universal-3-pro"
+    },
+    "inworld/tts-2": {
+     "id": "inworld/tts-2",
+     "name": "Inworld TTS 2",
+     "canonical_model_id": "inworld/inworld-tts-2"
+    },
+    "inworld/tts-1.5-max": {
+     "id": "inworld/tts-1.5-max",
+     "name": "TTS-1.5 Max",
+     "canonical_model_id": "inworld/inworld-tts-1.5-max"
+    },
+    "inworld/tts-1.5-mini": {
+     "id": "inworld/tts-1.5-mini",
+     "name": "TTS-1.5 Mini",
+     "canonical_model_id": "inworld/inworld-tts-1.5-mini"
+    },
+    "krea/krea-3": {
+     "id": "krea/krea-3",
+     "name": "Krea 3",
+     "canonical_model_id": "krea/krea-3"
+    },
+    "krea/krea-2-large": {
+     "id": "krea/krea-2-large",
+     "name": "Krea 2 Large",
+     "canonical_model_id": "krea/krea-2-large"
+    },
+    "krea/krea-2-medium": {
+     "id": "krea/krea-2-medium",
+     "name": "Krea 2 Medium",
+     "canonical_model_id": "krea/krea-2-medium"
+    },
+    "krea/krea-2-medium-turbo": {
+     "id": "krea/krea-2-medium-turbo",
+     "name": "Krea 2 Turbo",
+     "canonical_model_id": "krea/krea-2-medium-turbo"
+    },
+    "lightricks/audio-to-video": {
+     "id": "lightricks/audio-to-video",
+     "name": "LTX Audio-to-Video",
+     "canonical_model_id": "lightricks/ltx-2.3-pro"
+    },
+    "lightricks/ltx-2-retake": {
+     "id": "lightricks/ltx-2-retake",
+     "name": "LTX-2 Retake",
+     "canonical_model_id": "lightricks/ltx-2.3-pro"
+    },
+    "lightricks/ltx-2-3-pro": {
+     "id": "lightricks/ltx-2-3-pro",
+     "name": "LTX-2.3 Pro",
+     "canonical_model_id": "lightricks/ltx-2.3-pro"
+    },
+    "runwayml/gen-4.5": {
+     "id": "runwayml/gen-4.5",
+     "name": "Gen-4.5",
+     "canonical_model_id": "runway/gen-4.5"
+    },
     "google/gemini-omni-1.2-flash": {
      "id": "google/gemini-omni-1.2-flash",
      "name": "Gemini Omni 1.2 Flash",
@@ -265488,6 +265893,21 @@
      "id": "elevenlabs/eleven-turbo-v2-5",
      "name": "Eleven Turbo v2.5",
      "canonical_model_id": "elevenlabs/eleven_turbo_v2_5"
+    },
+    "runwayml/aleph-2": {
+     "id": "runwayml/aleph-2",
+     "name": "Aleph 2.0",
+     "canonical_model_id": "runway/aleph-2"
+    },
+    "pruna/p-image-edit": {
+     "id": "pruna/p-image-edit",
+     "name": "P-Image-Edit",
+     "canonical_model_id": "pruna/p-image-edit"
+    },
+    "pruna/p-image-edit-lora": {
+     "id": "pruna/p-image-edit-lora",
+     "name": "P-Image-Edit-LoRA",
+     "canonical_model_id": "pruna/p-image-edit-lora"
     },
     "openai/gpt-image-1.5": {
      "id": "openai/gpt-image-1.5",
@@ -338633,6 +339053,21 @@
      },
      "canonical_model_id": "openbmb/minicpm-v-4.7-35b-a3b"
     },
+    "OmniVoice": {
+     "id": "OmniVoice",
+     "name": "OmniVoice",
+     "canonical_model_id": "k2-fsa/omnivoice"
+    },
+    "d3": {
+     "id": "d3",
+     "name": "d3",
+     "canonical_model_id": "vllm-sr/d3"
+    },
+    "d3-flash": {
+     "id": "d3-flash",
+     "name": "d3-flash",
+     "canonical_model_id": "vllm-sr/d3-flash"
+    },
     "Clef": {
      "id": "Clef",
      "name": "Clef",
@@ -365356,6 +365791,16 @@
      "id": "gemini-decision-1",
      "name": "Gemini Decision 1",
      "canonical_model_id": "google/gemini-decision-1"
+    },
+    "mammoth-1": {
+     "id": "mammoth-1",
+     "name": "mammoth-1",
+     "canonical_model_id": "baseten/mammoth-1"
+    },
+    "elephant-1": {
+     "id": "elephant-1",
+     "name": "elephant-1",
+     "canonical_model_id": "baseten/elephant-1"
     },
     "mercury-decide": {
      "id": "mercury-decide",
@@ -445975,6 +446420,76 @@
      "name": "BGE EN ICL",
      "canonical_model_id": "baai/bge-en-icl"
     },
+    "intfloat/e5-large-v2": {
+     "id": "intfloat/e5-large-v2",
+     "name": "E5 Large v2",
+     "canonical_model_id": "intfloat/e5-large-v2"
+    },
+    "intfloat/e5-base-v2": {
+     "id": "intfloat/e5-base-v2",
+     "name": "E5 Base v2",
+     "canonical_model_id": "intfloat/e5-base-v2"
+    },
+    "sentence-transformers/all-mpnet-base-v2": {
+     "id": "sentence-transformers/all-mpnet-base-v2",
+     "name": "all-mpnet-base-v2",
+     "canonical_model_id": "sentence-transformers/all-mpnet-base-v2"
+    },
+    "sentence-transformers/all-MiniLM-L12-v2": {
+     "id": "sentence-transformers/all-MiniLM-L12-v2",
+     "name": "all-MiniLM-L12-v2",
+     "canonical_model_id": "sentence-transformers/all-minilm-l12-v2"
+    },
+    "sentence-transformers/all-MiniLM-L6-v2": {
+     "id": "sentence-transformers/all-MiniLM-L6-v2",
+     "name": "all-MiniLM-L6-v2",
+     "canonical_model_id": "sentence-transformers/all-minilm-l6-v2"
+    },
+    "sentence-transformers/paraphrase-MiniLM-L6-v2": {
+     "id": "sentence-transformers/paraphrase-MiniLM-L6-v2",
+     "name": "paraphrase-MiniLM-L6-v2",
+     "canonical_model_id": "sentence-transformers/paraphrase-minilm-l6-v2"
+    },
+    "sentence-transformers/clip-ViT-B-32-multilingual-v1": {
+     "id": "sentence-transformers/clip-ViT-B-32-multilingual-v1",
+     "name": "CLIP ViT-B-32 Multilingual v1",
+     "canonical_model_id": "sentence-transformers/clip-vit-b-32-multilingual-v1"
+    },
+    "sentence-transformers/clip-ViT-B-32": {
+     "id": "sentence-transformers/clip-ViT-B-32",
+     "name": "CLIP ViT-B-32",
+     "canonical_model_id": "sentence-transformers/clip-vit-b-32"
+    },
+    "sentence-transformers/multi-qa-mpnet-base-dot-v1": {
+     "id": "sentence-transformers/multi-qa-mpnet-base-dot-v1",
+     "name": "multi-qa-mpnet-base-dot-v1",
+     "canonical_model_id": "sentence-transformers/multi-qa-mpnet-base-dot-v1"
+    },
+    "intfloat/multilingual-e5-large": {
+     "id": "intfloat/multilingual-e5-large",
+     "name": "Multilingual E5 Large",
+     "canonical_model_id": "intfloat/multilingual-e5-large"
+    },
+    "intfloat/multilingual-e5-large-instruct": {
+     "id": "intfloat/multilingual-e5-large-instruct",
+     "name": "Multilingual E5 Large Instruct",
+     "canonical_model_id": "intfloat/multilingual-e5-large-instruct"
+    },
+    "shibing624/text2vec-base-chinese": {
+     "id": "shibing624/text2vec-base-chinese",
+     "name": "text2vec-base-chinese",
+     "canonical_model_id": "shibing624/text2vec-base-chinese"
+    },
+    "thenlper/gte-large": {
+     "id": "thenlper/gte-large",
+     "name": "GTE Large",
+     "canonical_model_id": "thenlper/gte-large"
+    },
+    "thenlper/gte-base": {
+     "id": "thenlper/gte-base",
+     "name": "GTE Base",
+     "canonical_model_id": "thenlper/gte-base"
+    },
     "BAAI/bge-m3-multi": {
      "id": "BAAI/bge-m3-multi",
      "name": "BGE M3",
@@ -446245,6 +446760,17 @@
      "id": "eleven_turbo_v2",
      "name": "Eleven Turbo v2",
      "canonical_model_id": "elevenlabs/eleven_turbo_v2"
+    }
+   }
+  },
+  "turion": {
+   "id": "turion",
+   "name": "Turion",
+   "models": {
+    "turion-jev-31b": {
+     "id": "turion-jev-31b",
+     "name": "Turion Jev 31B",
+     "canonical_model_id": "turion/turion-jev-31b"
     }
    }
   },
@@ -478621,6 +479147,270 @@
    "release_date": "2026-08-13",
    "open_weights": false
   },
+  "assemblyai/universal-3-6-pro": {
+   "id": "assemblyai/universal-3-6-pro",
+   "name": "Universal-3.6 Pro",
+   "release_date": "2026-09-29",
+   "open_weights": false
+  },
+  "assemblyai/universal-3-5-pro": {
+   "id": "assemblyai/universal-3-5-pro",
+   "name": "Universal-3.5 Pro",
+   "release_date": "2026-06-15",
+   "open_weights": false
+  },
+  "assemblyai/universal-3-pro": {
+   "id": "assemblyai/universal-3-pro",
+   "name": "Universal-3 Pro",
+   "release_date": "2026-02-03",
+   "open_weights": false
+  },
+  "baseten/bison-1": {
+   "id": "baseten/bison-1",
+   "name": "bison-1",
+   "release_date": "2026-11-20",
+   "open_weights": true
+  },
+  "baseten/mammoth-1": {
+   "id": "baseten/mammoth-1",
+   "name": "mammoth-1",
+   "release_date": "2026-10-19",
+   "open_weights": true
+  },
+  "baseten/groundhog-1": {
+   "id": "baseten/groundhog-1",
+   "name": "groundhog-1",
+   "release_date": "2026-11-20",
+   "open_weights": true
+  },
+  "baseten/elephant-1": {
+   "id": "baseten/elephant-1",
+   "name": "elephant-1",
+   "release_date": "2026-10-19",
+   "open_weights": true
+  },
+  "baseten/joey-1": {
+   "id": "baseten/joey-1",
+   "name": "joey-1",
+   "release_date": "2026-10-27",
+   "open_weights": true
+  },
+  "deepgram/aura-2": {
+   "id": "deepgram/aura-2",
+   "name": "Aura-2",
+   "release_date": "2025-04-15",
+   "open_weights": false
+  },
+  "deepgram/nova-3": {
+   "id": "deepgram/nova-3",
+   "name": "Nova-3",
+   "release_date": "2025-02-12",
+   "open_weights": false
+  },
+  "fish-audio/s2.1-pro": {
+   "id": "fish-audio/s2.1-pro",
+   "name": "S2.1 Pro Free (free)",
+   "release_date": "2026-06-23",
+   "open_weights": false
+  },
+  "fish-audio/s2-pro": {
+   "id": "fish-audio/s2-pro",
+   "name": "S2 Pro",
+   "release_date": "2026-03",
+   "open_weights": true
+  },
+  "fish-audio/s1": {
+   "id": "fish-audio/s1",
+   "name": "S1",
+   "release_date": "2025-06",
+   "open_weights": false
+  },
+  "fish-audio/transcribe-1-pro": {
+   "id": "fish-audio/transcribe-1-pro",
+   "name": "Transcribe 1 Pro",
+   "release_date": "2026-09-18",
+   "open_weights": false
+  },
+  "fish-audio/transcribe-1": {
+   "id": "fish-audio/transcribe-1",
+   "name": "Transcribe 1",
+   "release_date": "2025-09",
+   "open_weights": false
+  },
+  "heygen/heygen-voice-1": {
+   "id": "heygen/heygen-voice-1",
+   "name": "HeyGen Voice",
+   "release_date": "2026-10-13",
+   "open_weights": false
+  },
+  "heygen/heygen-voice-1-turbo": {
+   "id": "heygen/heygen-voice-1-turbo",
+   "name": "HeyGen Voice Turbo (free)",
+   "release_date": "2026-10-13",
+   "open_weights": false
+  },
+  "heygen/heygen-video-1": {
+   "id": "heygen/heygen-video-1",
+   "name": "HeyGen Video",
+   "release_date": "2026-09-30",
+   "open_weights": false
+  },
+  "intfloat/e5-large-v2": {
+   "id": "intfloat/e5-large-v2",
+   "name": "E5 Large v2",
+   "release_date": "2023-05",
+   "open_weights": true
+  },
+  "intfloat/e5-base-v2": {
+   "id": "intfloat/e5-base-v2",
+   "name": "E5 Base v2",
+   "release_date": "2023-05",
+   "open_weights": true
+  },
+  "inworld/inworld-tts-2": {
+   "id": "inworld/inworld-tts-2",
+   "name": "Inworld TTS 2",
+   "release_date": "2026-05-05",
+   "open_weights": false
+  },
+  "inworld/inworld-tts-1.5-max": {
+   "id": "inworld/inworld-tts-1.5-max",
+   "name": "TTS-1.5 Max",
+   "release_date": "2026-01-21",
+   "open_weights": false
+  },
+  "inworld/inworld-tts-1.5-mini": {
+   "id": "inworld/inworld-tts-1.5-mini",
+   "name": "TTS-1.5 Mini",
+   "release_date": "2026-01-21",
+   "open_weights": false
+  },
+  "krea/krea-3": {
+   "id": "krea/krea-3",
+   "name": "K3 Edit",
+   "release_date": "2026-10-15",
+   "open_weights": false
+  },
+  "krea/krea-2-large": {
+   "id": "krea/krea-2-large",
+   "name": "Krea 2 Large",
+   "release_date": "2026-05-12",
+   "open_weights": false
+  },
+  "krea/krea-2-medium": {
+   "id": "krea/krea-2-medium",
+   "name": "Krea 2 Medium",
+   "release_date": "2026-05-12",
+   "open_weights": false
+  },
+  "krea/krea-2-medium-turbo": {
+   "id": "krea/krea-2-medium-turbo",
+   "name": "Krea 2 Turbo",
+   "release_date": "2026-06-03",
+   "open_weights": true
+  },
+  "leonardo/phoenix-1.0": {
+   "id": "leonardo/phoenix-1.0",
+   "name": "Phoenix 1.0",
+   "release_date": "2024-12-18",
+   "open_weights": false
+  },
+  "levanto/levanto-sage-2": {
+   "id": "levanto/levanto-sage-2",
+   "name": "Levanto Sage 2",
+   "release_date": "2026-11-02",
+   "open_weights": false
+  },
+  "lightricks/ltx-2.3-pro": {
+   "id": "lightricks/ltx-2.3-pro",
+   "name": "LTX Audio-to-Video",
+   "release_date": "2026-03-05",
+   "open_weights": true
+  },
+  "luma/ray-2": {
+   "id": "luma/ray-2",
+   "name": "Ray2",
+   "release_date": "2025-01-15",
+   "open_weights": false
+  },
+  "nomic-ai/nomic-embed-text-v1.5": {
+   "id": "nomic-ai/nomic-embed-text-v1.5",
+   "name": "Nomic Embed Text v1.5",
+   "release_date": "2024-02-10",
+   "open_weights": true
+  },
+  "nomic-ai/nomic-embed-text-v1": {
+   "id": "nomic-ai/nomic-embed-text-v1",
+   "name": "Nomic Embed Text v1",
+   "release_date": "2024-01-31",
+   "open_weights": true
+  },
+  "pixilabai/blink-v0.3-26b-a4b": {
+   "id": "pixilabai/blink-v0.3-26b-a4b",
+   "name": "s1-vision",
+   "release_date": "2026-10-02",
+   "open_weights": true
+  },
+  "runway/gen-4.5": {
+   "id": "runway/gen-4.5",
+   "name": "Gen-4.5",
+   "release_date": "2025-12-01",
+   "open_weights": false
+  },
+  "sentence-transformers/all-mpnet-base-v2": {
+   "id": "sentence-transformers/all-mpnet-base-v2",
+   "name": "all-mpnet-base-v2",
+   "release_date": "2021-08-30",
+   "open_weights": true
+  },
+  "sentence-transformers/all-minilm-l12-v2": {
+   "id": "sentence-transformers/all-minilm-l12-v2",
+   "name": "All-MiniLM-L12-v2",
+   "release_date": "2021-08-30",
+   "open_weights": true
+  },
+  "sentence-transformers/all-minilm-l6-v2": {
+   "id": "sentence-transformers/all-minilm-l6-v2",
+   "name": "All-MiniLM-L6-v2",
+   "release_date": "2021-08-30",
+   "open_weights": true
+  },
+  "sourceful/riverflow-v2.5-pro": {
+   "id": "sourceful/riverflow-v2.5-pro",
+   "name": "Riverflow 2.5 Pro",
+   "release_date": "2026-06-05",
+   "open_weights": false
+  },
+  "sourceful/riverflow-v2.5-fast": {
+   "id": "sourceful/riverflow-v2.5-fast",
+   "name": "Riverflow 2.5 Fast",
+   "release_date": "2026-06-05",
+   "open_weights": false
+  },
+  "sourceful/riverflow-v2-pro": {
+   "id": "sourceful/riverflow-v2-pro",
+   "name": "Riverflow 2.0 Pro",
+   "release_date": "2026-02-02",
+   "open_weights": false
+  },
+  "sourceful/riverflow-v2-fast": {
+   "id": "sourceful/riverflow-v2-fast",
+   "name": "Riverflow 2.0 Fast",
+   "release_date": "2026-02-02",
+   "open_weights": false
+  },
+  "twelvelabs/marengo3.0": {
+   "id": "twelvelabs/marengo3.0",
+   "name": "Marengo 3.0",
+   "release_date": "2025-12-01",
+   "open_weights": false
+  },
+  "whereisai/uae-large-v1": {
+   "id": "whereisai/uae-large-v1",
+   "name": "UAE Large V1",
+   "release_date": "2023-12-04",
+   "open_weights": true
+  },
   "google/gemini-3.8-live-extended-thinking": {
    "id": "google/gemini-3.8-live-extended-thinking",
    "name": "Gemini 3.8 Live Extended Thinking",
@@ -479010,6 +479800,180 @@
    "name": "voyage-multimodal-3.5",
    "release_date": "2026-01-15",
    "open_weights": false
+  },
+  "fastino/gliner2-pii": {
+   "id": "fastino/gliner2-pii",
+   "name": "GLiNER2 PII",
+   "release_date": "2026-05-10",
+   "open_weights": true
+  },
+  "fish-audio/drama-3": {
+   "id": "fish-audio/drama-3",
+   "name": "Drama 3",
+   "release_date": "2026-10-13",
+   "open_weights": false
+  },
+  "heygen/avatar-iv": {
+   "id": "heygen/avatar-iv",
+   "name": "Avatar IV",
+   "release_date": "2025-05",
+   "open_weights": false
+  },
+  "runway/aleph-2": {
+   "id": "runway/aleph-2",
+   "name": "Aleph 2.0",
+   "release_date": "2026-06-02",
+   "open_weights": false
+  },
+  "sentence-transformers/paraphrase-minilm-l6-v2": {
+   "id": "sentence-transformers/paraphrase-minilm-l6-v2",
+   "name": "paraphrase-MiniLM-L6-v2",
+   "release_date": "2021-05-19",
+   "open_weights": true
+  },
+  "sentence-transformers/clip-vit-b-32-multilingual-v1": {
+   "id": "sentence-transformers/clip-vit-b-32-multilingual-v1",
+   "name": "CLIP ViT-B-32 Multilingual v1",
+   "release_date": "2021-06-22",
+   "open_weights": true
+  },
+  "sentence-transformers/clip-vit-b-32": {
+   "id": "sentence-transformers/clip-vit-b-32",
+   "name": "CLIP ViT-B-32",
+   "release_date": "2021-06-22",
+   "open_weights": true
+  },
+  "sentence-transformers/multi-qa-mpnet-base-dot-v1": {
+   "id": "sentence-transformers/multi-qa-mpnet-base-dot-v1",
+   "name": "Multi-QA-mpnet-base-dot-v1",
+   "release_date": "2021-08-23",
+   "open_weights": true
+  },
+  "k2-fsa/omnivoice": {
+   "id": "k2-fsa/omnivoice",
+   "name": "OmniVoice",
+   "release_date": "2026-03-30",
+   "open_weights": true
+  },
+  "butler/cicero": {
+   "id": "butler/cicero",
+   "name": "Cicero",
+   "release_date": "2026-11-05",
+   "open_weights": true
+  },
+  "deepgram/flux-tts": {
+   "id": "deepgram/flux-tts",
+   "name": "Flux TTS",
+   "release_date": "2026-08-12",
+   "open_weights": false
+  },
+  "hexgrad/kokoro-82m": {
+   "id": "hexgrad/kokoro-82m",
+   "name": "Kokoro 82M",
+   "release_date": "2024-12",
+   "open_weights": true
+  },
+  "intfloat/multilingual-e5-large": {
+   "id": "intfloat/multilingual-e5-large",
+   "name": "Multilingual E5 Large",
+   "release_date": "2023-06",
+   "open_weights": true
+  },
+  "intfloat/multilingual-e5-large-instruct": {
+   "id": "intfloat/multilingual-e5-large-instruct",
+   "name": "Multilingual E5 Large Instruct",
+   "release_date": "2024-02-08",
+   "open_weights": true
+  },
+  "jaredpalmer/kev-4b": {
+   "id": "jaredpalmer/kev-4b",
+   "name": "Kev 4B",
+   "release_date": "2026-09-24",
+   "open_weights": true
+  },
+  "leonardo/lucid-origin": {
+   "id": "leonardo/lucid-origin",
+   "name": "Lucid Origin",
+   "release_date": "2025-08-05",
+   "open_weights": false
+  },
+  "pfnet/plamo-embedding-1b": {
+   "id": "pfnet/plamo-embedding-1b",
+   "name": "PLaMo Embedding 1B",
+   "release_date": "2025-04-11",
+   "open_weights": true
+  },
+  "pruna/p-image-edit": {
+   "id": "pruna/p-image-edit",
+   "name": "P-Image-Edit",
+   "release_date": "2025-12-01",
+   "open_weights": false
+  },
+  "pruna/p-image-edit-lora": {
+   "id": "pruna/p-image-edit-lora",
+   "name": "P-Image-Edit-LoRA",
+   "release_date": "2026-02-12",
+   "open_weights": false
+  },
+  "resemble-ai/chatterbox-nano": {
+   "id": "resemble-ai/chatterbox-nano",
+   "name": "Chatterbox Nano",
+   "release_date": "2026-04-14",
+   "open_weights": true
+  },
+  "sesame/csm-1b": {
+   "id": "sesame/csm-1b",
+   "name": "CSM 1B",
+   "release_date": "2025-03",
+   "open_weights": true
+  },
+  "shibing624/text2vec-base-chinese": {
+   "id": "shibing624/text2vec-base-chinese",
+   "name": "text2vec-base-chinese",
+   "release_date": "2022-01-23",
+   "open_weights": true
+  },
+  "surogate/rune-26b-a4b": {
+   "id": "surogate/rune-26b-a4b",
+   "name": "Rune 26B-A4B",
+   "release_date": "2026-09-21",
+   "open_weights": true
+  },
+  "thenlper/gte-large": {
+   "id": "thenlper/gte-large",
+   "name": "GTE Large",
+   "release_date": "2023-07",
+   "open_weights": true
+  },
+  "thenlper/gte-base": {
+   "id": "thenlper/gte-base",
+   "name": "GTE Base",
+   "release_date": "2023-07",
+   "open_weights": true
+  },
+  "turion/turion-jev-31b": {
+   "id": "turion/turion-jev-31b",
+   "name": "Turion Jev 31B",
+   "release_date": "2026-10-24",
+   "open_weights": true
+  },
+  "vllm-sr/d3": {
+   "id": "vllm-sr/d3",
+   "name": "Decision Large",
+   "release_date": "2026-10-10",
+   "open_weights": true
+  },
+  "vllm-sr/d3-flash": {
+   "id": "vllm-sr/d3-flash",
+   "name": "Decision Medium",
+   "release_date": "2026-10-10",
+   "open_weights": true
+  },
+  "vllm-sr/d3-mini": {
+   "id": "vllm-sr/d3-mini",
+   "name": "Decision Small",
+   "release_date": "2026-10-10",
+   "open_weights": true
   },
   "google/gemini-embedding-2-preview": {
    "id": "google/gemini-embedding-2-preview",

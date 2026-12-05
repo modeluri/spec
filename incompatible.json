@@ -303,6 +303,14 @@
       "evidence": "https://docs.bfl.ml/release-notes"
     },
     {
+      "id": "butler/cicero",
+      "publisher": "butler",
+      "name": "Cicero",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://butlercompute.com/models/"
+    },
+    {
       "id": "bytedance-seed/seed-1-6-vision",
       "publisher": "bytedance-seed",
       "name": "Seed 1.6 Vision",
@@ -443,6 +451,14 @@
       "evidence": "https://huggingface.co/CohereLabs/tiny-aya-water"
     },
     {
+      "id": "deepgram/flux-tts",
+      "publisher": "deepgram",
+      "name": "Flux TTS",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/deepgram/flux-tts.toml"
+    },
+    {
       "id": "deepreinforce/ornith-1.0-31b",
       "publisher": "deepreinforce",
       "name": "Ornith 1.0 31B",
@@ -501,6 +517,23 @@
       "conflicts_with": "model:elevenlabs/tts/core",
       "detail": "Agent-tuned edition of Eleven v3 collides on the same closed `tts/core:3` slot; the use case is not a URI axis.",
       "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/eleven_v3_conversational.toml"
+    },
+    {
+      "id": "fastino/gliner2-pii",
+      "publisher": "fastino",
+      "name": "GLiNER2 PII",
+      "reason": "unmapped-scope",
+      "detail": "Returns PII entity spans with confidence scores, an output contract outside the closed scope set.",
+      "evidence": "https://huggingface.co/fastino/gliner2-privacy-filter-PII-multi"
+    },
+    {
+      "id": "fish-audio/drama-3",
+      "publisher": "fish-audio",
+      "name": "Drama 3",
+      "reason": "slot-collision",
+      "conflicts_with": "model:fish-audio/tts/core",
+      "detail": "Parallel Drama TTS line runs beside the numbered S-series that holds Fish Audio's closed `tts/core` slot.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/fish-audio/drama-3.toml"
     },
     {
       "id": "google/chirp-3",
@@ -676,6 +709,23 @@
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/veo-3.1-fast-generate-preview.toml"
     },
     {
+      "id": "hexgrad/kokoro-82m",
+      "publisher": "hexgrad",
+      "name": "Kokoro 82M",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/hexgrad/Kokoro-82M"
+    },
+    {
+      "id": "heygen/avatar-iv",
+      "publisher": "heygen",
+      "name": "Avatar IV",
+      "reason": "slot-collision",
+      "conflicts_with": "model:heygen/video/core",
+      "detail": "Parallel Avatar line (photo-to-avatar video) runs beside HeyGen Video, which holds the closed `video/core` slot; its version IV would overlap HeyGen Video's numbering.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/heygen/avatar-iv.toml"
+    },
+    {
       "id": "huawei/openpangu-2.0-flash",
       "publisher": "huawei",
       "name": "openPangu 2.0 Flash",
@@ -718,6 +768,38 @@
       "evidence": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/"
     },
     {
+      "id": "intfloat/multilingual-e5-large",
+      "publisher": "intfloat",
+      "name": "Multilingual E5 Large",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/intfloat/multilingual-e5-large"
+    },
+    {
+      "id": "intfloat/multilingual-e5-large-instruct",
+      "publisher": "intfloat",
+      "name": "Multilingual E5 Large Instruct",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/intfloat/multilingual-e5-large-instruct"
+    },
+    {
+      "id": "jaredpalmer/kev-4b",
+      "publisher": "jaredpalmer",
+      "name": "Kev 4B",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/jaredpalmer/kev-4b"
+    },
+    {
+      "id": "k2-fsa/omnivoice",
+      "publisher": "k2-fsa",
+      "name": "OmniVoice",
+      "reason": "missing-evidence",
+      "detail": "No licence is declared on the Hugging Face model card, so the `weights` or `open` suffix cannot be assigned.",
+      "evidence": "https://huggingface.co/k2-fsa/OmniVoice"
+    },
+    {
       "id": "kuaishou/kling-image-o1",
       "publisher": "kuaishou",
       "name": "Kling IMAGE O1",
@@ -752,6 +834,14 @@
       "conflicts_with": "model:kuaishou/video/core",
       "detail": "Parallel O-series unified video line runs beside the numbered Kling VIDEO releases that hold the closed `video/core` slot.",
       "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-video-o1.toml"
+    },
+    {
+      "id": "leonardo/lucid-origin",
+      "publisher": "leonardo",
+      "name": "Lucid Origin",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://leonardo.ai/news/lucid-origin-ai-image-model"
     },
     {
       "id": "meta/muse-video",
@@ -1222,6 +1312,30 @@
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/perplexity/sonar-reasoning-pro.toml"
     },
     {
+      "id": "pfnet/plamo-embedding-1b",
+      "publisher": "pfnet",
+      "name": "PLaMo Embedding 1B",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/pfnet/plamo-embedding-1b"
+    },
+    {
+      "id": "pruna/p-image-edit",
+      "publisher": "pruna",
+      "name": "P-Image-Edit",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/pruna/p-image-edit.toml"
+    },
+    {
+      "id": "pruna/p-image-edit-lora",
+      "publisher": "pruna",
+      "name": "P-Image-Edit-LoRA",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://docs.api.pruna.ai/guides/models/p-image-edit-lora"
+    },
+    {
       "id": "recraft/recraft-creative-upscale",
       "publisher": "recraft",
       "name": "Recraft Creative Upscale",
@@ -1366,6 +1480,23 @@
       "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4.1-vector.toml"
     },
     {
+      "id": "resemble-ai/chatterbox-nano",
+      "publisher": "resemble-ai",
+      "name": "Chatterbox Nano",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/ResembleAI/chatterbox-nano"
+    },
+    {
+      "id": "runway/aleph-2",
+      "publisher": "runway",
+      "name": "Aleph 2.0",
+      "reason": "slot-collision",
+      "conflicts_with": "model:runway/video/core",
+      "detail": "Parallel Aleph video-editing line runs beside the Gen series that holds Runway's closed `video/core` slot; the task is not a URI axis.",
+      "evidence": "https://www.youtube.com/watch?v=mO5PAxbE5Cs"
+    },
+    {
       "id": "sarvam/sarvam-prism",
       "publisher": "sarvam",
       "name": "Sarvam Prism",
@@ -1380,6 +1511,56 @@
       "reason": "missing-evidence",
       "detail": "Marked open_weights=true, but the Hugging Face weights repository returned HTTP 401 and raw_license is null, leaving normalized_license unverifiable.",
       "evidence": "https://huggingface.co/ALLaM-AI/ALLaM-2.0-7B-Instruct"
+    },
+    {
+      "id": "sentence-transformers/clip-vit-b-32",
+      "publisher": "sentence-transformers",
+      "name": "CLIP ViT-B-32",
+      "reason": "missing-evidence",
+      "detail": "No licence is declared on the Hugging Face model card, so the `weights` or `open` suffix cannot be assigned.",
+      "evidence": "https://huggingface.co/sentence-transformers/clip-ViT-B-32"
+    },
+    {
+      "id": "sentence-transformers/clip-vit-b-32-multilingual-v1",
+      "publisher": "sentence-transformers",
+      "name": "CLIP ViT-B-32 Multilingual v1",
+      "reason": "slot-collision",
+      "conflicts_with": "model:sentence-transformers/embed/core-open",
+      "detail": "Multilingual CLIP text encoder collides on the open `embed/core/0.1b` slot held by all-mpnet-base-v2; the embedding space is not a URI axis.",
+      "evidence": "https://huggingface.co/sentence-transformers/clip-ViT-B-32-multilingual-v1"
+    },
+    {
+      "id": "sentence-transformers/multi-qa-mpnet-base-dot-v1",
+      "publisher": "sentence-transformers",
+      "name": "multi-qa-mpnet-base-dot-v1",
+      "reason": "missing-evidence",
+      "detail": "No licence is declared on the Hugging Face model card, so the `weights` or `open` suffix cannot be assigned.",
+      "evidence": "https://huggingface.co/sentence-transformers/multi-qa-mpnet-base-dot-v1"
+    },
+    {
+      "id": "sentence-transformers/paraphrase-minilm-l6-v2",
+      "publisher": "sentence-transformers",
+      "name": "paraphrase-MiniLM-L6-v2",
+      "reason": "slot-collision",
+      "conflicts_with": "model:sentence-transformers/embed/core-open",
+      "detail": "Paraphrase-trained sibling of all-MiniLM-L6-v2 collides on the same open `embed/core/0.02b:2` slot; the training objective is not a URI axis.",
+      "evidence": "https://huggingface.co/sentence-transformers/paraphrase-MiniLM-L6-v2"
+    },
+    {
+      "id": "sesame/csm-1b",
+      "publisher": "sesame",
+      "name": "CSM 1B",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/sesame/csm-1b"
+    },
+    {
+      "id": "shibing624/text2vec-base-chinese",
+      "publisher": "shibing624",
+      "name": "text2vec-base-chinese",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/shibing624/text2vec-base-chinese"
     },
     {
       "id": "stepfun/step-5-preview",
@@ -1406,6 +1587,14 @@
       "evidence": "https://docs.serenityedge.ai/docs/models/"
     },
     {
+      "id": "surogate/rune-26b-a4b",
+      "publisher": "surogate",
+      "name": "Rune 26B-A4B",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/surogate/rune-26b-a4b-GGUF"
+    },
+    {
       "id": "tencent/hy3-preview",
       "publisher": "tencent",
       "name": "Hy3 preview",
@@ -1430,6 +1619,30 @@
       "evidence": "https://cloud.tencent.com/document/product/1823/133515"
     },
     {
+      "id": "thenlper/gte-base",
+      "publisher": "thenlper",
+      "name": "GTE Base",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/thenlper/gte-base"
+    },
+    {
+      "id": "thenlper/gte-large",
+      "publisher": "thenlper",
+      "name": "GTE Large",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/thenlper/gte-large"
+    },
+    {
+      "id": "turion/turion-jev-31b",
+      "publisher": "turion",
+      "name": "Turion JEV 31B",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://turion.ai/docs/guides/decision-models/#turion-jev-31b"
+    },
+    {
       "id": "typesafe/jev-latest",
       "publisher": "typesafe",
       "name": "Jev",
@@ -1444,6 +1657,30 @@
       "reason": "rolling-alias",
       "detail": "Unpinned rolling pointer sharing first_party_id `pareto` with the versioned `unbiased/pareto-26.10` release.",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/unbiased/pareto.toml"
+    },
+    {
+      "id": "vllm-sr/d3",
+      "publisher": "vllm-sr",
+      "name": "d3",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/vllm-sr/d3"
+    },
+    {
+      "id": "vllm-sr/d3-flash",
+      "publisher": "vllm-sr",
+      "name": "d3-flash",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/vllm-sr/d3-flash"
+    },
+    {
+      "id": "vllm-sr/d3-mini",
+      "publisher": "vllm-sr",
+      "name": "d3-mini",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/vllm-sr/d3-mini"
     },
     {
       "id": "voyageai/voyage-multimodal-3.5",

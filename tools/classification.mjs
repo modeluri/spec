@@ -5543,6 +5543,358 @@ export const CLASSIFICATION = [
     "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/voyage-code-4.toml",
     "current": true
   },
+  {
+    "id": "assemblyai/universal-3-6-pro",
+    "uri": "model:assemblyai/transcribe/core:3.6",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/assemblyai/universal-3-6-pro.toml",
+    "current": true
+  },
+  {
+    "id": "assemblyai/universal-3-5-pro",
+    "uri": "model:assemblyai/transcribe/core:3.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/assemblyai/universal-3-5-pro.toml",
+    "current": false
+  },
+  {
+    "id": "assemblyai/universal-3-pro",
+    "uri": "model:assemblyai/transcribe/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.assemblyai.com/blog/introducing-universal-3-pro",
+    "current": false
+  },
+  {
+    "id": "baseten/bison-1",
+    "uri": "model:baseten/decision/core-weights/31b:1",
+    "license": "MIT AND Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/baselabs/bison-1",
+    "current": true
+  },
+  {
+    "id": "baseten/mammoth-1",
+    "uri": "model:baseten/decision/core-weights/27b:1",
+    "license": "MIT AND Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/baselabs/mammoth-1",
+    "current": true
+  },
+  {
+    "id": "baseten/groundhog-1",
+    "uri": "model:baseten/decision/core-weights/26b-a4b:1",
+    "license": "MIT AND Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/baselabs/groundhog-1",
+    "current": true
+  },
+  {
+    "id": "baseten/elephant-1",
+    "uri": "model:baseten/decision/core-weights/9b:1",
+    "license": "MIT AND Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/baselabs/elephant-1",
+    "current": true
+  },
+  {
+    "id": "baseten/joey-1",
+    "uri": "model:baseten/decision/core-weights/2b:1",
+    "license": "MIT AND Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/baselabs/joey-1",
+    "current": true
+  },
+  {
+    "id": "deepgram/aura-2",
+    "uri": "model:deepgram/tts/core:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://deepgram.com/learn/introducing-aura-2-enterprise-text-to-speech",
+    "current": true
+  },
+  {
+    "id": "deepgram/nova-3",
+    "uri": "model:deepgram/transcribe/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://deepgram.com/learn/introducing-nova-3-speech-to-text-api",
+    "current": true
+  },
+  {
+    "id": "fish-audio/s2.1-pro",
+    "uri": "model:fish-audio/tts/core:2.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/fish-audio/s2.1-pro.toml",
+    "current": true
+  },
+  {
+    "id": "fish-audio/s2-pro",
+    "uri": "model:fish-audio/tts/core-weights/4.6b:2",
+    "license": "Fish Audio Research License",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/fishaudio/s2-pro",
+    "current": true
+  },
+  {
+    "id": "fish-audio/s1",
+    "uri": "model:fish-audio/tts/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/fish-audio/s1.toml",
+    "current": false
+  },
+  {
+    "id": "fish-audio/transcribe-1-pro",
+    "uri": "model:fish-audio/transcribe/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/fish-audio/transcribe-1-pro.toml",
+    "current": true
+  },
+  {
+    "id": "fish-audio/transcribe-1",
+    "uri": "model:fish-audio/transcribe/light:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/fish-audio/transcribe-1.toml",
+    "current": true
+  },
+  {
+    "id": "heygen/heygen-voice-1",
+    "uri": "model:heygen/tts/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/heygen/heygen-voice-1.toml",
+    "current": true
+  },
+  {
+    "id": "heygen/heygen-voice-1-turbo",
+    "uri": "model:heygen/tts/light:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/heygen/heygen-voice-1-turbo.toml",
+    "current": true
+  },
+  {
+    "id": "heygen/heygen-video-1",
+    "uri": "model:heygen/video/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.heygen.com/heygen-video-1.0-catalog",
+    "current": true
+  },
+  {
+    "id": "intfloat/e5-large-v2",
+    "uri": "model:intfloat/embed/core-open/0.3b:2",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/intfloat/e5-large-v2",
+    "current": true
+  },
+  {
+    "id": "intfloat/e5-base-v2",
+    "uri": "model:intfloat/embed/core-open/0.1b:2",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/intfloat/e5-base-v2",
+    "current": true
+  },
+  {
+    "id": "inworld/inworld-tts-2",
+    "uri": "model:inworld/tts/core-rt:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.inworld.ai/release-notes/tts",
+    "current": true
+  },
+  {
+    "id": "inworld/inworld-tts-1.5-max",
+    "uri": "model:inworld/tts/max-rt:1.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.inworld.ai/release-notes/tts",
+    "current": true
+  },
+  {
+    "id": "inworld/inworld-tts-1.5-mini",
+    "uri": "model:inworld/tts/light-rt:1.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.inworld.ai/release-notes/tts",
+    "current": true
+  },
+  {
+    "id": "krea/krea-3",
+    "uri": "model:krea/image/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.krea.ai/blog/introducing-krea-3",
+    "current": true
+  },
+  {
+    "id": "krea/krea-2-large",
+    "uri": "model:krea/image/high:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.krea.ai/krea-2",
+    "current": true
+  },
+  {
+    "id": "krea/krea-2-medium",
+    "uri": "model:krea/image/core:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.krea.ai/krea-2",
+    "current": false
+  },
+  {
+    "id": "krea/krea-2-medium-turbo",
+    "uri": "model:krea/image/light-weights/13b:2",
+    "license": "Krea 2 Community License",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/krea/Krea-2-Turbo",
+    "current": true
+  },
+  {
+    "id": "leonardo/phoenix-1.0",
+    "uri": "model:leonardo/image/core:1.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/leonardo/phoenix-1.0.toml",
+    "current": false
+  },
+  {
+    "id": "levanto/levanto-sage-2",
+    "uri": "model:levanto/decision/core:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://levanto.ai/blog/introducing-sage2",
+    "current": true
+  },
+  {
+    "id": "lightricks/ltx-2.3-pro",
+    "uri": "model:lightricks/video/core-weights:2.3",
+    "license": "LTX-2 Community License Agreement",
+    "tier_source": "registry",
+    "evidence": "https://docs.ltx.io/changelog/2026/3/5",
+    "current": true
+  },
+  {
+    "id": "luma/ray-2",
+    "uri": "model:luma/video/core:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://lumalabs.ai/changelog/introducing-ray2",
+    "current": true
+  },
+  {
+    "id": "nomic-ai/nomic-embed-text-v1.5",
+    "uri": "model:nomic-ai/embed/core-open/0.1b:1.5",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/nomic-ai/nomic-embed-text-v1.5",
+    "current": true
+  },
+  {
+    "id": "nomic-ai/nomic-embed-text-v1",
+    "uri": "model:nomic-ai/embed/core-open/0.1b:1",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/nomic-ai/nomic-embed-text-v1",
+    "current": false
+  },
+  {
+    "id": "pixilabai/blink-v0.3-26b-a4b",
+    "uri": "model:pixilabai/decision/core-open/26b-a4b:0.3",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/PixilabAI/Blink-v0.3-26B-A4B-NVFP4",
+    "current": true
+  },
+  {
+    "id": "runway/gen-4.5",
+    "uri": "model:runway/video/core:4.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://runway.com/research/introducing-runway-gen-4.5",
+    "current": true
+  },
+  {
+    "id": "sentence-transformers/all-mpnet-base-v2",
+    "uri": "model:sentence-transformers/embed/core-open/0.1b:2",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+    "current": true
+  },
+  {
+    "id": "sentence-transformers/all-minilm-l12-v2",
+    "uri": "model:sentence-transformers/embed/core-open/0.03b:2",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/sentence-transformers/all-MiniLM-L12-v2",
+    "current": true
+  },
+  {
+    "id": "sentence-transformers/all-minilm-l6-v2",
+    "uri": "model:sentence-transformers/embed/core-open/0.02b:2",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+    "current": true
+  },
+  {
+    "id": "sourceful/riverflow-v2.5-pro",
+    "uri": "model:sourceful/image/core:2.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.riverflow.ai/research/introducing-riverflow-2-5",
+    "current": true
+  },
+  {
+    "id": "sourceful/riverflow-v2.5-fast",
+    "uri": "model:sourceful/image/light:2.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.riverflow.ai/research/introducing-riverflow-2-5",
+    "current": true
+  },
+  {
+    "id": "sourceful/riverflow-v2-pro",
+    "uri": "model:sourceful/image/core:2.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.riverflow.ai/research/introducing-riverflow-2-0",
+    "current": false
+  },
+  {
+    "id": "sourceful/riverflow-v2-fast",
+    "uri": "model:sourceful/image/light:2.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.riverflow.ai/research/introducing-riverflow-2-0",
+    "current": false
+  },
+  {
+    "id": "twelvelabs/marengo3.0",
+    "uri": "model:twelvelabs/embed/core:3.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.twelvelabs.io/api-reference/create-embeddings-v2/create-embeddings",
+    "current": true
+  },
+  {
+    "id": "whereisai/uae-large-v1",
+    "uri": "model:whereisai/embed/core-open/0.3b:1",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/WhereIsAI/UAE-Large-V1",
+    "current": true
+  },
 ];
 
 export const INCOMPATIBLE = [
@@ -7111,6 +7463,243 @@ export const INCOMPATIBLE = [
     "conflicts_with": "model:voyageai/embed/core",
     "detail": "Multimodal embedding line runs beside the voyage-4 text embeddings that hold the closed `embed/core` slot; the input modality is not a URI axis.",
     "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/voyage-multimodal-3.5.toml"
+  },
+  {
+    "id": "fastino/gliner2-pii",
+    "publisher": "fastino",
+    "name": "GLiNER2 PII",
+    "reason": "unmapped-scope",
+    "detail": "Returns PII entity spans with confidence scores, an output contract outside the closed scope set.",
+    "evidence": "https://huggingface.co/fastino/gliner2-privacy-filter-PII-multi"
+  },
+  {
+    "id": "fish-audio/drama-3",
+    "publisher": "fish-audio",
+    "name": "Drama 3",
+    "reason": "slot-collision",
+    "conflicts_with": "model:fish-audio/tts/core",
+    "detail": "Parallel Drama TTS line runs beside the numbered S-series that holds Fish Audio's closed `tts/core` slot.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/fish-audio/drama-3.toml"
+  },
+  {
+    "id": "heygen/avatar-iv",
+    "publisher": "heygen",
+    "name": "Avatar IV",
+    "reason": "slot-collision",
+    "conflicts_with": "model:heygen/video/core",
+    "detail": "Parallel Avatar line (photo-to-avatar video) runs beside HeyGen Video, which holds the closed `video/core` slot; its version IV would overlap HeyGen Video's numbering.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/heygen/avatar-iv.toml"
+  },
+  {
+    "id": "runway/aleph-2",
+    "publisher": "runway",
+    "name": "Aleph 2.0",
+    "reason": "slot-collision",
+    "conflicts_with": "model:runway/video/core",
+    "detail": "Parallel Aleph video-editing line runs beside the Gen series that holds Runway's closed `video/core` slot; the task is not a URI axis.",
+    "evidence": "https://www.youtube.com/watch?v=mO5PAxbE5Cs"
+  },
+  {
+    "id": "sentence-transformers/paraphrase-minilm-l6-v2",
+    "publisher": "sentence-transformers",
+    "name": "paraphrase-MiniLM-L6-v2",
+    "reason": "slot-collision",
+    "conflicts_with": "model:sentence-transformers/embed/core-open",
+    "detail": "Paraphrase-trained sibling of all-MiniLM-L6-v2 collides on the same open `embed/core/0.02b:2` slot; the training objective is not a URI axis.",
+    "evidence": "https://huggingface.co/sentence-transformers/paraphrase-MiniLM-L6-v2"
+  },
+  {
+    "id": "sentence-transformers/clip-vit-b-32-multilingual-v1",
+    "publisher": "sentence-transformers",
+    "name": "CLIP ViT-B-32 Multilingual v1",
+    "reason": "slot-collision",
+    "conflicts_with": "model:sentence-transformers/embed/core-open",
+    "detail": "Multilingual CLIP text encoder collides on the open `embed/core/0.1b` slot held by all-mpnet-base-v2; the embedding space is not a URI axis.",
+    "evidence": "https://huggingface.co/sentence-transformers/clip-ViT-B-32-multilingual-v1"
+  },
+  {
+    "id": "sentence-transformers/clip-vit-b-32",
+    "publisher": "sentence-transformers",
+    "name": "CLIP ViT-B-32",
+    "reason": "missing-evidence",
+    "detail": "No licence is declared on the Hugging Face model card, so the `weights` or `open` suffix cannot be assigned.",
+    "evidence": "https://huggingface.co/sentence-transformers/clip-ViT-B-32"
+  },
+  {
+    "id": "sentence-transformers/multi-qa-mpnet-base-dot-v1",
+    "publisher": "sentence-transformers",
+    "name": "multi-qa-mpnet-base-dot-v1",
+    "reason": "missing-evidence",
+    "detail": "No licence is declared on the Hugging Face model card, so the `weights` or `open` suffix cannot be assigned.",
+    "evidence": "https://huggingface.co/sentence-transformers/multi-qa-mpnet-base-dot-v1"
+  },
+  {
+    "id": "k2-fsa/omnivoice",
+    "publisher": "k2-fsa",
+    "name": "OmniVoice",
+    "reason": "missing-evidence",
+    "detail": "No licence is declared on the Hugging Face model card, so the `weights` or `open` suffix cannot be assigned.",
+    "evidence": "https://huggingface.co/k2-fsa/OmniVoice"
+  },
+  {
+    "id": "butler/cicero",
+    "publisher": "butler",
+    "name": "Cicero",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://butlercompute.com/models/"
+  },
+  {
+    "id": "deepgram/flux-tts",
+    "publisher": "deepgram",
+    "name": "Flux TTS",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/deepgram/flux-tts.toml"
+  },
+  {
+    "id": "hexgrad/kokoro-82m",
+    "publisher": "hexgrad",
+    "name": "Kokoro 82M",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/hexgrad/Kokoro-82M"
+  },
+  {
+    "id": "intfloat/multilingual-e5-large",
+    "publisher": "intfloat",
+    "name": "Multilingual E5 Large",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/intfloat/multilingual-e5-large"
+  },
+  {
+    "id": "intfloat/multilingual-e5-large-instruct",
+    "publisher": "intfloat",
+    "name": "Multilingual E5 Large Instruct",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/intfloat/multilingual-e5-large-instruct"
+  },
+  {
+    "id": "jaredpalmer/kev-4b",
+    "publisher": "jaredpalmer",
+    "name": "Kev 4B",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/jaredpalmer/kev-4b"
+  },
+  {
+    "id": "leonardo/lucid-origin",
+    "publisher": "leonardo",
+    "name": "Lucid Origin",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://leonardo.ai/news/lucid-origin-ai-image-model"
+  },
+  {
+    "id": "pfnet/plamo-embedding-1b",
+    "publisher": "pfnet",
+    "name": "PLaMo Embedding 1B",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/pfnet/plamo-embedding-1b"
+  },
+  {
+    "id": "pruna/p-image-edit",
+    "publisher": "pruna",
+    "name": "P-Image-Edit",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/pruna/p-image-edit.toml"
+  },
+  {
+    "id": "pruna/p-image-edit-lora",
+    "publisher": "pruna",
+    "name": "P-Image-Edit-LoRA",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://docs.api.pruna.ai/guides/models/p-image-edit-lora"
+  },
+  {
+    "id": "resemble-ai/chatterbox-nano",
+    "publisher": "resemble-ai",
+    "name": "Chatterbox Nano",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/ResembleAI/chatterbox-nano"
+  },
+  {
+    "id": "sesame/csm-1b",
+    "publisher": "sesame",
+    "name": "CSM 1B",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/sesame/csm-1b"
+  },
+  {
+    "id": "shibing624/text2vec-base-chinese",
+    "publisher": "shibing624",
+    "name": "text2vec-base-chinese",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/shibing624/text2vec-base-chinese"
+  },
+  {
+    "id": "surogate/rune-26b-a4b",
+    "publisher": "surogate",
+    "name": "Rune 26B-A4B",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/surogate/rune-26b-a4b-GGUF"
+  },
+  {
+    "id": "thenlper/gte-large",
+    "publisher": "thenlper",
+    "name": "GTE Large",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/thenlper/gte-large"
+  },
+  {
+    "id": "thenlper/gte-base",
+    "publisher": "thenlper",
+    "name": "GTE Base",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/thenlper/gte-base"
+  },
+  {
+    "id": "turion/turion-jev-31b",
+    "publisher": "turion",
+    "name": "Turion JEV 31B",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://turion.ai/docs/guides/decision-models/#turion-jev-31b"
+  },
+  {
+    "id": "vllm-sr/d3",
+    "publisher": "vllm-sr",
+    "name": "d3",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/vllm-sr/d3"
+  },
+  {
+    "id": "vllm-sr/d3-flash",
+    "publisher": "vllm-sr",
+    "name": "d3-flash",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/vllm-sr/d3-flash"
+  },
+  {
+    "id": "vllm-sr/d3-mini",
+    "publisher": "vllm-sr",
+    "name": "d3-mini",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/vllm-sr/d3-mini"
   },
 ];
 
