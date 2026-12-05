@@ -2557,6 +2557,94 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "openai/gpt-realtime-1.5",
+    "uri": "model:openai/omni/core-rt:1.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/models/gpt-realtime-1.5",
+    "current": false
+  },
+  {
+    "id": "openai/gpt-realtime-2.1-mini",
+    "uri": "model:openai/omni/light-rt:2.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini",
+    "current": true
+  },
+  {
+    "id": "openai/gpt-realtime-translate",
+    "uri": "model:openai/omni/core-translate:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/models/gpt-realtime-translate",
+    "current": true
+  },
+  {
+    "id": "openai/gpt-audio-1.5",
+    "uri": "model:openai/omni/core:1.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/models/gpt-audio-1.5",
+    "current": true
+  },
+  {
+    "id": "openai/gpt-transcribe",
+    "uri": "model:openai/transcribe/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/models/gpt-transcribe",
+    "current": true
+  },
+  {
+    "id": "openai/whisper-tiny",
+    "uri": "model:openai/transcribe/core-open/39m:1",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/openai/whisper-tiny",
+    "current": true
+  },
+  {
+    "id": "openai/gpt-image-2.6-flare",
+    "uri": "model:openai/image/core:2.6",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare",
+    "current": true
+  },
+  {
+    "id": "openai/gpt-image-2.6-sunburst",
+    "uri": "model:openai/image/high:2.6",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
+    "current": true
+  },
+  {
+    "id": "openai/text-embedding-3-large",
+    "uri": "model:openai/embed/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/models/text-embedding-3-large",
+    "current": true
+  },
+  {
+    "id": "openai/text-embedding-3-small",
+    "uri": "model:openai/embed/light:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/models/text-embedding-3-small",
+    "current": true
+  },
+  {
+    "id": "openai/text-embedding-ada-002",
+    "uri": "model:openai/embed/core:002",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/models/text-embedding-ada-002",
+    "current": false
+  },
+  {
     "id": "openai/gpt-5-codex",
     "uri": "model:openai/text/core-code:5",
     "license": "proprietary",
@@ -4755,6 +4843,40 @@ export const INCOMPATIBLE = [
     "reason": "missing-evidence",
     "detail": "Published alongside gpt-image-2.5-flare with identical description, zero pricing data, and no parameter count; tier cannot be assigned without guessing.",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/openai/gpt-image-2.5-sunburst.toml"
+  },
+  {
+    "id": "openai/gpt-live-1.1",
+    "publisher": "openai",
+    "name": "GPT-Live 1.1",
+    "reason": "slot-collision",
+    "conflicts_with": "model:openai/omni/core-rt:2.1",
+    "detail": "Parallel GPT-Live full-duplex voice family (v1/live endpoint) colliding on the openai/omni/core-rt slot with GPT-Realtime-2.1; neither is deprecated or presented as the other's successor.",
+    "evidence": "https://developers.openai.com/api/docs/models/gpt-live-1.1"
+  },
+  {
+    "id": "openai/gpt-live-transcribe",
+    "publisher": "openai",
+    "name": "GPT-Live-Transcribe",
+    "reason": "slot-collision",
+    "conflicts_with": "model:openai/transcribe/core-rt:1",
+    "detail": "Streaming speech-to-text at the same price as gpt-realtime-whisper, colliding on the openai/transcribe/core-rt slot; neither is deprecated or presented as the other's successor.",
+    "evidence": "https://developers.openai.com/api/docs/models/gpt-live-transcribe"
+  },
+  {
+    "id": "openai/omni-moderation-latest",
+    "publisher": "openai",
+    "name": "omni-moderation",
+    "reason": "rolling-alias",
+    "detail": "Unpinned -latest ID whose default snapshot is omni-moderation-2024-09-26; the pinned snapshot is not listed in models.dev.",
+    "evidence": "https://developers.openai.com/api/docs/models/omni-moderation-latest"
+  },
+  {
+    "id": "openai/gpt-5-search-api",
+    "publisher": "openai",
+    "name": "GPT-5 Search API",
+    "reason": "missing-evidence",
+    "detail": "The publisher's model page returns 404 and the models index does not list it, so availability and tier cannot be verified.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/openai/gpt-5-search-api.toml"
   },
   {
     "id": "openbmb/minicpm-v-4.7-1b",

@@ -66165,6 +66165,31 @@
      "provider": {
       "api": "https://ai-gateway.vercel.sh/v4/ai"
      }
+    },
+    "openai/gpt-transcribe": {
+     "id": "openai/gpt-transcribe",
+     "name": "GPT Transcribe",
+     "canonical_model_id": "openai/gpt-transcribe"
+    },
+    "openai/gpt-image-2.6-flare": {
+     "id": "openai/gpt-image-2.6-flare",
+     "name": "GPT Image 2.6 Flare",
+     "canonical_model_id": "openai/gpt-image-2.6-flare"
+    },
+    "openai/gpt-image-2.6-sunburst": {
+     "id": "openai/gpt-image-2.6-sunburst",
+     "name": "GPT Image 2.6 Sunburst",
+     "canonical_model_id": "openai/gpt-image-2.6-sunburst"
+    },
+    "openai/gpt-live-1.1": {
+     "id": "openai/gpt-live-1.1",
+     "name": "GPT-Live 1.1",
+     "canonical_model_id": "openai/gpt-live-1.1"
+    },
+    "openai/gpt-live-transcribe": {
+     "id": "openai/gpt-live-transcribe",
+     "name": "GPT Live Transcribe",
+     "canonical_model_id": "openai/gpt-live-transcribe"
     }
    }
   },
@@ -110634,6 +110659,11 @@
       "cache_write": 0.375
      },
      "canonical_model_id": "minimax/MiniMax-M2.7"
+    },
+    "openai/gpt-realtime-1.5": {
+     "id": "openai/gpt-realtime-1.5",
+     "name": "GPT Realtime 1.5",
+     "canonical_model_id": "openai/gpt-realtime-1.5"
     }
    }
   },
@@ -224713,6 +224743,36 @@
       "cache_read": 0.012
      }
     },
+    "openai/gpt-transcribe": {
+     "id": "openai/gpt-transcribe",
+     "name": "GPT-Transcribe",
+     "canonical_model_id": "openai/gpt-transcribe"
+    },
+    "openai/gpt-image-2.6-flare": {
+     "id": "openai/gpt-image-2.6-flare",
+     "name": "GPT Image 2.6 Flare",
+     "canonical_model_id": "openai/gpt-image-2.6-flare"
+    },
+    "openai/gpt-image-2.6-sunburst": {
+     "id": "openai/gpt-image-2.6-sunburst",
+     "name": "GPT Image 2.6 Sunburst",
+     "canonical_model_id": "openai/gpt-image-2.6-sunburst"
+    },
+    "openai/text-embedding-3-large": {
+     "id": "openai/text-embedding-3-large",
+     "name": "text-embedding-3-large",
+     "canonical_model_id": "openai/text-embedding-3-large"
+    },
+    "openai/text-embedding-3-small": {
+     "id": "openai/text-embedding-3-small",
+     "name": "text-embedding-3-small",
+     "canonical_model_id": "openai/text-embedding-3-small"
+    },
+    "openai/text-embedding-ada-002": {
+     "id": "openai/text-embedding-ada-002",
+     "name": "text-embedding-ada-002",
+     "canonical_model_id": "openai/text-embedding-ada-002"
+    },
     "google/veo-3.1": {
      "id": "google/veo-3.1",
      "name": "Veo 3.1",
@@ -240223,6 +240283,11 @@
       "output": 0.35
      },
      "canonical_model_id": "zhipuai/glm-5.3-flash"
+    },
+    "whisper-tiny": {
+     "id": "whisper-tiny",
+     "name": "Whisper Tiny",
+     "canonical_model_id": "openai/whisper-tiny"
     }
    }
   },
@@ -263269,6 +263334,16 @@
      },
      "canonical_model_id": "fireworks/ember-1"
     },
+    "openai/gpt-image-2.6-flare": {
+     "id": "openai/gpt-image-2.6-flare",
+     "name": "GPT Image 2.6 Flare",
+     "canonical_model_id": "openai/gpt-image-2.6-flare"
+    },
+    "openai/gpt-image-2.6-sunburst": {
+     "id": "openai/gpt-image-2.6-sunburst",
+     "name": "GPT Image 2.6 Sunburst",
+     "canonical_model_id": "openai/gpt-image-2.6-sunburst"
+    },
     "google/veo-3.1": {
      "id": "google/veo-3.1",
      "name": "Veo 3.1",
@@ -271755,6 +271830,61 @@
      "id": "gpt-realtime-2.1",
      "name": "GPT-Realtime-2.1",
      "canonical_model_id": "openai/gpt-realtime-2.1"
+    },
+    "gpt-realtime-1.5": {
+     "id": "gpt-realtime-1.5",
+     "name": "GPT-Realtime-1.5",
+     "canonical_model_id": "openai/gpt-realtime-1.5"
+    },
+    "gpt-realtime-2.1-mini": {
+     "id": "gpt-realtime-2.1-mini",
+     "name": "GPT-Realtime-2.1 Mini",
+     "canonical_model_id": "openai/gpt-realtime-2.1-mini"
+    },
+    "gpt-realtime-translate": {
+     "id": "gpt-realtime-translate",
+     "name": "GPT-Realtime-Translate",
+     "canonical_model_id": "openai/gpt-realtime-translate"
+    },
+    "gpt-audio-1.5": {
+     "id": "gpt-audio-1.5",
+     "name": "GPT-Audio-1.5",
+     "canonical_model_id": "openai/gpt-audio-1.5"
+    },
+    "gpt-transcribe": {
+     "id": "gpt-transcribe",
+     "name": "GPT-Transcribe",
+     "canonical_model_id": "openai/gpt-transcribe"
+    },
+    "gpt-image-2.6-flare": {
+     "id": "gpt-image-2.6-flare",
+     "name": "GPT Image 2.6 Flare",
+     "canonical_model_id": "openai/gpt-image-2.6-flare"
+    },
+    "gpt-image-2.6-sunburst": {
+     "id": "gpt-image-2.6-sunburst",
+     "name": "GPT Image 2.6 Sunburst",
+     "canonical_model_id": "openai/gpt-image-2.6-sunburst"
+    },
+    "gpt-live-1.1": {
+     "id": "gpt-live-1.1",
+     "name": "GPT-Live 1.1",
+     "canonical_model_id": "openai/gpt-live-1.1"
+    },
+    "gpt-live-transcribe": {
+     "id": "gpt-live-transcribe",
+     "name": "GPT-Live-Transcribe",
+     "canonical_model_id": "openai/gpt-live-transcribe"
+    },
+    "omni-moderation-latest": {
+     "id": "omni-moderation-latest",
+     "name": "omni-moderation",
+     "canonical_model_id": "openai/omni-moderation-latest"
+    },
+    "gpt-5-search-api": {
+     "id": "gpt-5-search-api",
+     "name": "GPT-5 Search API",
+     "canonical_model_id": "openai/gpt-5-search-api"
     }
    }
   },
@@ -291900,6 +292030,26 @@
       }
      },
      "canonical_model_id": "openai/gpt-5.5"
+    },
+    "gpt-transcribe": {
+     "id": "gpt-transcribe",
+     "name": "GPT-Transcribe",
+     "canonical_model_id": "openai/gpt-transcribe"
+    },
+    "text-embedding-3-large": {
+     "id": "text-embedding-3-large",
+     "name": "text-embedding-3-large",
+     "canonical_model_id": "openai/text-embedding-3-large"
+    },
+    "text-embedding-3-small": {
+     "id": "text-embedding-3-small",
+     "name": "text-embedding-3-small",
+     "canonical_model_id": "openai/text-embedding-3-small"
+    },
+    "gpt-live-1.1": {
+     "id": "gpt-live-1.1",
+     "name": "GPT-Live 1.1",
+     "canonical_model_id": "openai/gpt-live-1.1"
     }
    }
   },
@@ -320826,6 +320976,16 @@
       }
      },
      "canonical_model_id": "openai/gpt-5.5"
+    },
+    "gpt-image-2.6-flare": {
+     "id": "gpt-image-2.6-flare",
+     "name": "GPT Image 2.6 Flare",
+     "canonical_model_id": "openai/gpt-image-2.6-flare"
+    },
+    "gpt-image-2.6-sunburst": {
+     "id": "gpt-image-2.6-sunburst",
+     "name": "GPT Image 2.6 Sunburst",
+     "canonical_model_id": "openai/gpt-image-2.6-sunburst"
     }
    }
   },
@@ -377293,6 +377453,11 @@
       "cache_read": 0.0028
      },
      "canonical_model_id": "xiaomi/mimo-v2.6-flash"
+    },
+    "text-embedding-3-small": {
+     "id": "text-embedding-3-small",
+     "name": "text-embedding-3-small",
+     "canonical_model_id": "openai/text-embedding-3-small"
     }
    }
   },
@@ -439594,6 +439759,11 @@
       "context": 1000000,
       "output": 128000
      }
+    },
+    "openai/gpt-5-search-api": {
+     "id": "openai/gpt-5-search-api",
+     "name": "GPT-5 Search API",
+     "canonical_model_id": "openai/gpt-5-search-api"
     }
    }
   },
@@ -474417,6 +474587,72 @@
    "release_date": "2026-07-06",
    "open_weights": false
   },
+  "openai/gpt-realtime-1.5": {
+   "id": "openai/gpt-realtime-1.5",
+   "name": "GPT-Realtime-1.5",
+   "release_date": "2026-02-23",
+   "open_weights": false
+  },
+  "openai/gpt-realtime-2.1-mini": {
+   "id": "openai/gpt-realtime-2.1-mini",
+   "name": "GPT-Realtime-2.1 Mini",
+   "release_date": "2026-07-06",
+   "open_weights": false
+  },
+  "openai/gpt-realtime-translate": {
+   "id": "openai/gpt-realtime-translate",
+   "name": "GPT-Realtime-Translate",
+   "release_date": "2026-05-07",
+   "open_weights": false
+  },
+  "openai/gpt-audio-1.5": {
+   "id": "openai/gpt-audio-1.5",
+   "name": "GPT-Audio-1.5",
+   "release_date": "2026-02-23",
+   "open_weights": false
+  },
+  "openai/gpt-transcribe": {
+   "id": "openai/gpt-transcribe",
+   "name": "GPT-Transcribe",
+   "release_date": "2026-07-28",
+   "open_weights": false
+  },
+  "openai/whisper-tiny": {
+   "id": "openai/whisper-tiny",
+   "name": "Whisper Tiny",
+   "release_date": "2022-09-21",
+   "open_weights": true
+  },
+  "openai/gpt-image-2.6-flare": {
+   "id": "openai/gpt-image-2.6-flare",
+   "name": "GPT Image 2.6 Flare",
+   "release_date": "2026-10-28",
+   "open_weights": false
+  },
+  "openai/gpt-image-2.6-sunburst": {
+   "id": "openai/gpt-image-2.6-sunburst",
+   "name": "GPT Image 2.6 Sunburst",
+   "release_date": "2026-10-28",
+   "open_weights": false
+  },
+  "openai/text-embedding-3-large": {
+   "id": "openai/text-embedding-3-large",
+   "name": "text-embedding-3-large",
+   "release_date": "2024-01-25",
+   "open_weights": false
+  },
+  "openai/text-embedding-3-small": {
+   "id": "openai/text-embedding-3-small",
+   "name": "text-embedding-3-small",
+   "release_date": "2024-01-25",
+   "open_weights": false
+  },
+  "openai/text-embedding-ada-002": {
+   "id": "openai/text-embedding-ada-002",
+   "name": "text-embedding-ada-002",
+   "release_date": "2022-12-15",
+   "open_weights": false
+  },
   "xiaomi/mimo-v2.5-tts-voiceclone": {
    "id": "xiaomi/mimo-v2.5-tts-voiceclone",
    "type": "speech",
@@ -474494,6 +474730,30 @@
     "context": 8192,
     "output": 8192
    }
+  },
+  "openai/gpt-live-1.1": {
+   "id": "openai/gpt-live-1.1",
+   "name": "GPT-Live 1.1",
+   "release_date": "2026-11-19",
+   "open_weights": false
+  },
+  "openai/gpt-live-transcribe": {
+   "id": "openai/gpt-live-transcribe",
+   "name": "GPT-Live-Transcribe",
+   "release_date": "2026-07-28",
+   "open_weights": false
+  },
+  "openai/omni-moderation-latest": {
+   "id": "openai/omni-moderation-latest",
+   "name": "omni-moderation",
+   "release_date": "2024-09-26",
+   "open_weights": false
+  },
+  "openai/gpt-5-search-api": {
+   "id": "openai/gpt-5-search-api",
+   "name": "GPT-5 Search API",
+   "release_date": "2025-10-14",
+   "open_weights": false
   }
  }
 }

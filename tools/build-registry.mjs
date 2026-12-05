@@ -47,7 +47,7 @@ const incompatibleIds = new Set(INCOMPATIBLE.map((x) => x.id));
 let carriedOver = [];
 if (fetchMode) {
   const previous = await loadCatalog(DEFAULT_CATALOG_PATH);
-  const gone = CLASSIFICATION.map((x) => x.id).filter(
+  const gone = [...CLASSIFICATION, ...INCOMPATIBLE].map((x) => x.id).filter(
     (id) => !rawCatalog.models[id] && !Object.hasOwn(supplement?.models || {}, id),
   );
   const v1ByCanonical = indexProvidersByCanonical(rawCatalog);

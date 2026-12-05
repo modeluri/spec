@@ -4038,6 +4038,32 @@
       "current": true
     },
     {
+      "uri": "model:openai/image/core:2.6",
+      "native": {
+        "openai": "gpt-image-2.6-flare",
+        "openrouter": "openai/gpt-image-2.6-flare",
+        "vercel": "openai/gpt-image-2.6-flare"
+      },
+      "released": "2026-10-28",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/models/gpt-image-2.6-flare",
+      "current": true
+    },
+    {
+      "uri": "model:openai/image/high:2.6",
+      "native": {
+        "openai": "gpt-image-2.6-sunburst",
+        "openrouter": "openai/gpt-image-2.6-sunburst",
+        "vercel": "openai/gpt-image-2.6-sunburst"
+      },
+      "released": "2026-10-28",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
+      "current": true
+    },
+    {
       "uri": "model:openai/text/light:6.1",
       "native": {
         "openai": "gpt-6.1-terra",
@@ -4124,6 +4150,19 @@
       "current": false
     },
     {
+      "uri": "model:openai/transcribe/core:1",
+      "native": {
+        "openai": "gpt-transcribe",
+        "openrouter": "openai/gpt-transcribe",
+        "vercel": "openai/gpt-transcribe"
+      },
+      "released": "2026-07-28",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/models/gpt-transcribe",
+      "current": true
+    },
+    {
       "uri": "model:openai/text/core:5.6",
       "native": {
         "openai": "gpt-5.6-terra",
@@ -4178,6 +4217,28 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/openai/gpt-realtime-2.1.toml",
+      "current": true
+    },
+    {
+      "uri": "model:openai/omni/light-rt:2.1",
+      "native": {
+        "openai": "gpt-realtime-2.1-mini"
+      },
+      "released": "2026-07-06",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini",
+      "current": true
+    },
+    {
+      "uri": "model:openai/omni/core-translate:1",
+      "native": {
+        "openai": "gpt-realtime-translate"
+      },
+      "released": "2026-05-07",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/models/gpt-realtime-translate",
       "current": true
     },
     {
@@ -4288,6 +4349,29 @@
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/e11ad7c01a9ed6989222bc30b0c062b595f60838/providers/openai/models/gpt-5.4-pro.toml",
       "current": false
+    },
+    {
+      "uri": "model:openai/omni/core-rt:1.5",
+      "native": {
+        "openai": "gpt-realtime-1.5",
+        "vercel": "openai/gpt-realtime-1.5"
+      },
+      "released": "2026-02-23",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/models/gpt-realtime-1.5",
+      "current": false
+    },
+    {
+      "uri": "model:openai/omni/core:1.5",
+      "native": {
+        "openai": "gpt-audio-1.5"
+      },
+      "released": "2026-02-23",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/models/gpt-audio-1.5",
+      "current": true
     },
     {
       "uri": "model:openai/text/core-code:5.3",
@@ -4737,6 +4821,32 @@
       "current": false
     },
     {
+      "uri": "model:openai/embed/core:3",
+      "native": {
+        "openai": "text-embedding-3-large",
+        "openrouter": "openai/text-embedding-3-large",
+        "vercel": "openai/text-embedding-3-large"
+      },
+      "released": "2024-01-25",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/models/text-embedding-3-large",
+      "current": true
+    },
+    {
+      "uri": "model:openai/embed/light:3",
+      "native": {
+        "openai": "text-embedding-3-small",
+        "openrouter": "openai/text-embedding-3-small",
+        "vercel": "openai/text-embedding-3-small"
+      },
+      "released": "2024-01-25",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/models/text-embedding-3-small",
+      "current": true
+    },
+    {
       "uri": "model:openai/text/core:4",
       "native": {
         "openrouter": "openai/gpt-4"
@@ -4780,6 +4890,30 @@
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/openai/gpt-3.5-turbo.toml",
       "current": false
+    },
+    {
+      "uri": "model:openai/embed/core:002",
+      "native": {
+        "openai": "text-embedding-ada-002",
+        "openrouter": "openai/text-embedding-ada-002",
+        "vercel": "openai/text-embedding-ada-002"
+      },
+      "released": "2022-12-15",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/models/text-embedding-ada-002",
+      "current": false
+    },
+    {
+      "uri": "model:openai/transcribe/core-open/39m:1",
+      "native": {
+        "zerogpu": "whisper-tiny"
+      },
+      "released": "2022-09-21",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/openai/whisper-tiny",
+      "current": true
     },
     {
       "uri": "model:openbmb/text/core-open/35b-a3b:4.7",
