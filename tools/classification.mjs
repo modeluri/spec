@@ -814,7 +814,7 @@ export const CLASSIFICATION = [
     "license": "FLUX.1 [dev] Non-Commercial License",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
-    "current": true
+    "current": false
   },
   {
     "id": "black-forest-labs/flux-1-schnell",
@@ -822,7 +822,7 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
-    "current": true
+    "current": false
   },
   {
     "id": "bytedance-seed/seed-2.0-code",
@@ -2505,7 +2505,7 @@ export const CLASSIFICATION = [
     "license": "NVIDIA Open Model License Agreement",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/nvidia/llama-nemotron-embed-1b-v2",
-    "current": true
+    "current": false
   },
   {
     "id": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -2585,7 +2585,7 @@ export const CLASSIFICATION = [
     "license": "NVIDIA Open Model License Agreement",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/nvidia/llama-nemotron-rerank-vl-1b-v2",
-    "current": true
+    "current": false
   },
   {
     "id": "nvidia/riva-translate-4b-instruct-v2",
@@ -4190,7 +4190,207 @@ export const CLASSIFICATION = [
     "tier_source": "registry",
     "evidence": "https://huggingface.co/Salesforce/moirai-1.1-R-small",
     "current": false
-  }
+  },
+  {
+    "id": "alibaba/qwen-image-2.1-pro",
+    "uri": "model:alibaba/image/high:2.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+    "current": true
+  },
+  {
+    "id": "alibaba/qwen-image-2.1-turbo",
+    "uri": "model:alibaba/image/light-weights:2.1",
+    "license": "Qwen Research License Agreement",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo",
+    "current": true
+  },
+  {
+    "id": "alibaba/qwen3-rerank",
+    "uri": "model:alibaba/rerank/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.alibabacloud.com/help/en/model-studio/text-rerank-api",
+    "current": true
+  },
+  {
+    "id": "alibaba/qwen3.7-text-embedding",
+    "uri": "model:alibaba/embed/core:3.7",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.alibabacloud.com/help/en/model-studio/embedding",
+    "current": true
+  },
+  {
+    "id": "alibaba/qwen3.7-text-embedding-flash",
+    "uri": "model:alibaba/embed/light:3.7",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.alibabacloud.com/help/en/model-studio/embedding",
+    "current": true
+  },
+  {
+    "id": "black-forest-labs/flux-3.1-image",
+    "uri": "model:black-forest-labs/image/core:3.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.bfl.ml/flux_3_1/flux31_image_overview",
+    "current": true
+  },
+  {
+    "id": "black-forest-labs/flux-3-image",
+    "uri": "model:black-forest-labs/image/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.bfl.ml/release-notes",
+    "current": false
+  },
+  {
+    "id": "black-forest-labs/flux-3-image-klein",
+    "uri": "model:black-forest-labs/image/light-weights:3",
+    "license": "FLUX Kommunity License",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/black-forest-labs/flux-3-image-klein",
+    "current": true
+  },
+  {
+    "id": "black-forest-labs/flux-2-pro",
+    "uri": "model:black-forest-labs/image/core:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://bfl.ai/blog/flux-2",
+    "current": false
+  },
+  {
+    "id": "black-forest-labs/flux-2-flex",
+    "uri": "model:black-forest-labs/image/high:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://bfl.ai/blog/flux-2",
+    "current": true
+  },
+  {
+    "id": "black-forest-labs/flux-2-max",
+    "uri": "model:black-forest-labs/image/ultra:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.bfl.ml/release-notes",
+    "current": true
+  },
+  {
+    "id": "black-forest-labs/flux-2-dev",
+    "uri": "model:black-forest-labs/image/core-weights:2",
+    "license": "FLUX Non-Commercial License",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/black-forest-labs/FLUX.2-dev",
+    "current": true
+  },
+  {
+    "id": "black-forest-labs/flux-2-klein-9b",
+    "uri": "model:black-forest-labs/image/light-weights:2",
+    "license": "FLUX Non-Commercial License",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/black-forest-labs/FLUX.2-klein-9B",
+    "current": false
+  },
+  {
+    "id": "black-forest-labs/flux-2-klein-4b",
+    "uri": "model:black-forest-labs/image/light-open:2",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B",
+    "current": true
+  },
+  {
+    "id": "bytedance-seed/seedance-2.5-flash",
+    "uri": "model:bytedance-seed/video/light:2.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://ark.volcengine.com/region:cn-beijing/docs/model-release-announcement.md",
+    "current": true
+  },
+  {
+    "id": "minimax/MiniMax-H3-Max",
+    "uri": "model:minimax/video/high:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://platform.minimax.io/docs/guides/video-generation",
+    "current": true
+  },
+  {
+    "id": "mistral/codestral-embed-2505",
+    "uri": "model:mistral/embed/core-code:25.05",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.mistral.ai/models/codestral-embed-25-05",
+    "current": true
+  },
+  {
+    "id": "nace-ai/drex-max",
+    "uri": "model:nace-ai/decision/high-weights/27b:1",
+    "license": "Nace.AI Open RAIL-M",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/nace-ai/drex-max-v1",
+    "current": true
+  },
+  {
+    "id": "nace-ai/drex-max-finance",
+    "uri": "model:nace-ai/decision/high-finance:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://console.nace.ai/docs/drex/reference/models",
+    "current": true
+  },
+  {
+    "id": "nvidia/nemotron-3.5-embed-1b",
+    "uri": "model:nvidia/embed/core-weights/1b:3.5",
+    "license": "OpenMDW-1.1",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/nvidia/Nemotron-3.5-Embed-1B-BF16",
+    "current": true
+  },
+  {
+    "id": "nvidia/nemotron-3.5-embed-8b",
+    "uri": "model:nvidia/embed/core-weights/8b:3.5",
+    "license": "OpenMDW-1.1",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/nvidia/Nemotron-3.5-Embed-8B-BF16",
+    "current": true
+  },
+  {
+    "id": "nvidia/nemotron-3-embed-1b",
+    "uri": "model:nvidia/embed/core-weights/1b:3",
+    "license": "OpenMDW-1.1",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/nvidia/Nemotron-3-Embed-1B-BF16",
+    "current": false
+  },
+  {
+    "id": "nvidia/nemotron-3-embed-8b",
+    "uri": "model:nvidia/embed/core-weights/8b:3",
+    "license": "OpenMDW-1.1",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/nvidia/Nemotron-3-Embed-8B-BF16",
+    "current": false
+  },
+  {
+    "id": "nvidia/nemotron-3.5-rerank-1b",
+    "uri": "model:nvidia/rerank/core-weights/1b:3.5",
+    "license": "OpenMDW-1.1",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16",
+    "current": true
+  },
+  {
+    "id": "nvidia/nemotron-3.5-rerank-8b",
+    "uri": "model:nvidia/rerank/core-weights/8b:3.5",
+    "license": "OpenMDW-1.1",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-8B-BF16",
+    "current": true
+  },
 ];
 
 export const INCOMPATIBLE = [
@@ -5290,7 +5490,43 @@ export const INCOMPATIBLE = [
     "conflicts_with": "model:microsoft/text/ultra-open:4",
     "detail": "Reasoning-mode fine-tune of Phi-4 (14B) at identical Azure pricing ($0.125/$0.50), exposed as a separate model ID rather than a reasoning request parameter.",
     "evidence": "https://huggingface.co/microsoft/Phi-4-reasoning"
-  }
+  },
+  {
+    "id": "alibaba/tongyi-embedding-vision-plus",
+    "publisher": "alibaba",
+    "name": "Tongyi Embedding-Vision-Plus",
+    "reason": "slot-collision",
+    "conflicts_with": "model:alibaba/embed/core",
+    "detail": "Unversioned parallel multimodal embedding family collides on Alibaba's closed `embed` lineup held by Qwen3.7 Text Embedding.",
+    "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+  },
+  {
+    "id": "alibaba/tongyi-embedding-vision-flash",
+    "publisher": "alibaba",
+    "name": "Tongyi Embedding-Vision-Flash",
+    "reason": "slot-collision",
+    "conflicts_with": "model:alibaba/embed/core",
+    "detail": "Unversioned parallel multimodal embedding family collides on Alibaba's closed `embed` lineup held by Qwen3.7 Text Embedding.",
+    "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+  },
+  {
+    "id": "black-forest-labs/flux-kontext-pro",
+    "publisher": "black-forest-labs",
+    "name": "FLUX.1 Kontext [pro]",
+    "reason": "slot-collision",
+    "conflicts_with": "model:black-forest-labs/image/core",
+    "detail": "Parallel FLUX.1 Kontext in-context editing family collides on Black Forest Labs' closed `image` lineup held by FLUX.2 and FLUX 3.",
+    "evidence": "https://bfl.ai/announcements/flux-1-kontext"
+  },
+  {
+    "id": "black-forest-labs/flux-kontext-max",
+    "publisher": "black-forest-labs",
+    "name": "FLUX.1 Kontext [max]",
+    "reason": "slot-collision",
+    "conflicts_with": "model:black-forest-labs/image/core",
+    "detail": "Parallel FLUX.1 Kontext in-context editing family collides on Black Forest Labs' closed `image` lineup held by FLUX.2 and FLUX 3.",
+    "evidence": "https://bfl.ai/announcements/flux-1-kontext"
+  },
 ];
 
 export const SKIPPED = [

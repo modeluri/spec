@@ -2148,6 +2148,11 @@
       "output": 0.6,
       "cache_read": 0.015
      }
+    },
+    "codestral-embed": {
+     "id": "codestral-embed",
+     "name": "Codestral Embed",
+     "canonical_model_id": "mistral/codestral-embed-2505"
     }
    }
   },
@@ -8267,6 +8272,26 @@
       "cache_read": 0.194757
      },
      "canonical_model_id": "moonshotai/kimi-k3.1-pro-highspeed"
+    },
+    "qwen-image-2.1-pro": {
+     "id": "qwen-image-2.1-pro",
+     "name": "Qwen-Image-2.1-Pro",
+     "canonical_model_id": "alibaba/qwen-image-2.1-pro"
+    },
+    "qwen-image-2.1-turbo": {
+     "id": "qwen-image-2.1-turbo",
+     "name": "Qwen-Image-2.1-Turbo",
+     "canonical_model_id": "alibaba/qwen-image-2.1-turbo"
+    },
+    "qwen3.7-text-embedding": {
+     "id": "qwen3.7-text-embedding",
+     "name": "Qwen3.7 Text Embedding",
+     "canonical_model_id": "alibaba/qwen3.7-text-embedding"
+    },
+    "qwen3.7-text-embedding-flash": {
+     "id": "qwen3.7-text-embedding-flash",
+     "name": "Qwen3.7 Text Embedding Flash",
+     "canonical_model_id": "alibaba/qwen3.7-text-embedding-flash"
     },
     "qwen3.8-27b": {
      "id": "qwen3.8-27b",
@@ -66206,6 +66231,11 @@
      "name": "GPT Image 2.6 Sunburst",
      "canonical_model_id": "openai/gpt-image-2.6-sunburst"
     },
+    "bytedance/seedance-2.5-flash": {
+     "id": "bytedance/seedance-2.5-flash",
+     "name": "Seedance 2.5 Flash",
+     "canonical_model_id": "bytedance-seed/seedance-2.5-flash"
+    },
     "openai/gpt-live-1.1": {
      "id": "openai/gpt-live-1.1",
      "name": "GPT-Live 1.1",
@@ -111421,6 +111451,11 @@
      },
      "canonical_model_id": "minimax/MiniMax-M3.1-Flash"
     },
+    "MiniMax-H3-Max": {
+     "id": "MiniMax-H3-Max",
+     "name": "MiniMax H3 Max",
+     "canonical_model_id": "minimax/MiniMax-H3-Max"
+    },
     "MiniMax-H3": {
      "id": "MiniMax-H3",
      "name": "MiniMax H3",
@@ -145860,6 +145895,21 @@
      "name": "EmbeddingGemma 2",
      "canonical_model_id": "google/embeddinggemma-2"
     },
+    "@cf/black-forest-labs/flux-2-dev": {
+     "id": "@cf/black-forest-labs/flux-2-dev",
+     "name": "FLUX.2 [dev]",
+     "canonical_model_id": "black-forest-labs/flux-2-dev"
+    },
+    "@cf/black-forest-labs/flux-2-klein-9b": {
+     "id": "@cf/black-forest-labs/flux-2-klein-9b",
+     "name": "FLUX.2 [klein] 9B",
+     "canonical_model_id": "black-forest-labs/flux-2-klein-9b"
+    },
+    "@cf/black-forest-labs/flux-2-klein-4b": {
+     "id": "@cf/black-forest-labs/flux-2-klein-4b",
+     "name": "FLUX.2 [klein] 4B",
+     "canonical_model_id": "black-forest-labs/flux-2-klein-4b"
+    },
     "@cf/moondream/moondream3.1-9B-A2B": {
      "id": "@cf/moondream/moondream3.1-9B-A2B",
      "name": "Moondream 3.1",
@@ -175297,6 +175347,31 @@
       "output": 0
      },
      "canonical_model_id": "minimax/MiniMax-M3.1-Flash"
+    },
+    "black-forest-labs/flux-3-image-klein": {
+     "id": "black-forest-labs/flux-3-image-klein",
+     "name": "FLUX 3 Image Klein",
+     "canonical_model_id": "black-forest-labs/flux-3-image-klein"
+    },
+    "nvidia/nemotron-3.5-embed-1b": {
+     "id": "nvidia/nemotron-3.5-embed-1b",
+     "name": "Nemotron 3.5 Embed 1B",
+     "canonical_model_id": "nvidia/nemotron-3.5-embed-1b"
+    },
+    "nvidia/nemotron-3.5-embed-8b": {
+     "id": "nvidia/nemotron-3.5-embed-8b",
+     "name": "Nemotron 3.5 Embed 8B",
+     "canonical_model_id": "nvidia/nemotron-3.5-embed-8b"
+    },
+    "nvidia/nemotron-3.5-rerank-1b": {
+     "id": "nvidia/nemotron-3.5-rerank-1b",
+     "name": "Nemotron 3.5 Rerank 1B",
+     "canonical_model_id": "nvidia/nemotron-3.5-rerank-1b"
+    },
+    "nvidia/nemotron-3.5-rerank-8b": {
+     "id": "nvidia/nemotron-3.5-rerank-8b",
+     "name": "Nemotron 3.5 Rerank 8B",
+     "canonical_model_id": "nvidia/nemotron-3.5-rerank-8b"
     }
    }
   },
@@ -196356,6 +196431,36 @@
       "cache_read": 0.3
      },
      "canonical_model_id": "moonshotai/kimi-k3"
+    },
+    "qwen-image-2.1-pro": {
+     "id": "qwen-image-2.1-pro",
+     "name": "Qwen-Image-2.1-Pro",
+     "canonical_model_id": "alibaba/qwen-image-2.1-pro"
+    },
+    "qwen-image-2.1-turbo": {
+     "id": "qwen-image-2.1-turbo",
+     "name": "Qwen-Image-2.1-Turbo",
+     "canonical_model_id": "alibaba/qwen-image-2.1-turbo"
+    },
+    "qwen3-rerank": {
+     "id": "qwen3-rerank",
+     "name": "Qwen3 Rerank",
+     "canonical_model_id": "alibaba/qwen3-rerank"
+    },
+    "qwen3.7-text-embedding": {
+     "id": "qwen3.7-text-embedding",
+     "name": "Qwen3.7 Text Embedding",
+     "canonical_model_id": "alibaba/qwen3.7-text-embedding"
+    },
+    "tongyi-embedding-vision-plus": {
+     "id": "tongyi-embedding-vision-plus",
+     "name": "Tongyi Embedding-Vision-Plus",
+     "canonical_model_id": "alibaba/tongyi-embedding-vision-plus"
+    },
+    "tongyi-embedding-vision-flash": {
+     "id": "tongyi-embedding-vision-flash",
+     "name": "Tongyi Embedding-Vision-Flash",
+     "canonical_model_id": "alibaba/tongyi-embedding-vision-flash"
     },
     "qwen3.8-27b": {
      "id": "qwen3.8-27b",
@@ -225002,6 +225107,86 @@
      "id": "openai/text-embedding-ada-002",
      "name": "text-embedding-ada-002",
      "canonical_model_id": "openai/text-embedding-ada-002"
+    },
+    "qwen/qwen-image-2.1-pro": {
+     "id": "qwen/qwen-image-2.1-pro",
+     "name": "Qwen-Image-2.1-Pro",
+     "canonical_model_id": "alibaba/qwen-image-2.1-pro"
+    },
+    "qwen/qwen-image-2.1-turbo": {
+     "id": "qwen/qwen-image-2.1-turbo",
+     "name": "Qwen-Image-2.1-Turbo",
+     "canonical_model_id": "alibaba/qwen-image-2.1-turbo"
+    },
+    "black-forest-labs/flux-3-1-image": {
+     "id": "black-forest-labs/flux-3-1-image",
+     "name": "FLUX 3.1 Image",
+     "canonical_model_id": "black-forest-labs/flux-3.1-image"
+    },
+    "black-forest-labs/flux-3-image": {
+     "id": "black-forest-labs/flux-3-image",
+     "name": "FLUX 3 Image",
+     "canonical_model_id": "black-forest-labs/flux-3-image"
+    },
+    "black-forest-labs/flux-3-image-klein": {
+     "id": "black-forest-labs/flux-3-image-klein",
+     "name": "FLUX 3 Image Klein",
+     "canonical_model_id": "black-forest-labs/flux-3-image-klein"
+    },
+    "black-forest-labs/flux.2-pro": {
+     "id": "black-forest-labs/flux.2-pro",
+     "name": "FLUX.2 [pro]",
+     "canonical_model_id": "black-forest-labs/flux-2-pro"
+    },
+    "black-forest-labs/flux.2-flex": {
+     "id": "black-forest-labs/flux.2-flex",
+     "name": "FLUX.2 [flex]",
+     "canonical_model_id": "black-forest-labs/flux-2-flex"
+    },
+    "black-forest-labs/flux.2-max": {
+     "id": "black-forest-labs/flux.2-max",
+     "name": "FLUX.2 [max]",
+     "canonical_model_id": "black-forest-labs/flux-2-max"
+    },
+    "black-forest-labs/flux.2-klein-4b": {
+     "id": "black-forest-labs/flux.2-klein-4b",
+     "name": "FLUX.2 [klein] 4B",
+     "canonical_model_id": "black-forest-labs/flux-2-klein-4b"
+    },
+    "bytedance/seedance-2.5-flash": {
+     "id": "bytedance/seedance-2.5-flash",
+     "name": "Seedance 2.5 Flash",
+     "canonical_model_id": "bytedance-seed/seedance-2.5-flash"
+    },
+    "minimax/hailuo-3-max": {
+     "id": "minimax/hailuo-3-max",
+     "name": "H3 Max",
+     "canonical_model_id": "minimax/MiniMax-H3-Max"
+    },
+    "mistralai/codestral-embed-2505": {
+     "id": "mistralai/codestral-embed-2505",
+     "name": "Codestral Embed",
+     "canonical_model_id": "mistral/codestral-embed-2505"
+    },
+    "nvidia/nemotron-3.5-embed-1b:free": {
+     "id": "nvidia/nemotron-3.5-embed-1b:free",
+     "name": "Nemotron 3.5 Embed 1B (free)",
+     "canonical_model_id": "nvidia/nemotron-3.5-embed-1b"
+    },
+    "nvidia/nemotron-3.5-embed-8b:free": {
+     "id": "nvidia/nemotron-3.5-embed-8b:free",
+     "name": "Nemotron 3.5 Embed 8B (free)",
+     "canonical_model_id": "nvidia/nemotron-3.5-embed-8b"
+    },
+    "nvidia/nemotron-3-embed-1b:free": {
+     "id": "nvidia/nemotron-3-embed-1b:free",
+     "name": "Nemotron 3 Embed 1B (free)",
+     "canonical_model_id": "nvidia/nemotron-3-embed-1b"
+    },
+    "nvidia/nemotron-3.5-rerank-8b:free": {
+     "id": "nvidia/nemotron-3.5-rerank-8b:free",
+     "name": "Nemotron 3.5 Rerank 8B (free)",
+     "canonical_model_id": "nvidia/nemotron-3.5-rerank-8b"
     },
     "google/chirp-3": {
      "id": "google/chirp-3",
@@ -263654,10 +263839,40 @@
      "name": "GPT Image 2.6 Sunburst",
      "canonical_model_id": "openai/gpt-image-2.6-sunburst"
     },
+    "black-forest-labs/flux-3-image-klein": {
+     "id": "black-forest-labs/flux-3-image-klein",
+     "name": "FLUX 3 Image Klein",
+     "canonical_model_id": "black-forest-labs/flux-3-image-klein"
+    },
+    "black-forest-labs/flux-2-flex": {
+     "id": "black-forest-labs/flux-2-flex",
+     "name": "FLUX.2 [flex]",
+     "canonical_model_id": "black-forest-labs/flux-2-flex"
+    },
+    "black-forest-labs/flux-2-max": {
+     "id": "black-forest-labs/flux-2-max",
+     "name": "FLUX.2 [max]",
+     "canonical_model_id": "black-forest-labs/flux-2-max"
+    },
+    "minimax/h3-max": {
+     "id": "minimax/h3-max",
+     "name": "MiniMax H3 Max",
+     "canonical_model_id": "minimax/MiniMax-H3-Max"
+    },
     "google/gemini-omni-1.2-flash": {
      "id": "google/gemini-omni-1.2-flash",
      "name": "Gemini Omni 1.2 Flash",
      "canonical_model_id": "google/gemini-omni-1.2-flash"
+    },
+    "black-forest-labs/flux-1-kontext-pro": {
+     "id": "black-forest-labs/flux-1-kontext-pro",
+     "name": "FLUX.1 Kontext [pro]",
+     "canonical_model_id": "black-forest-labs/flux-kontext-pro"
+    },
+    "black-forest-labs/flux-1-kontext-max": {
+     "id": "black-forest-labs/flux-1-kontext-max",
+     "name": "FLUX.1 Kontext [max]",
+     "canonical_model_id": "black-forest-labs/flux-kontext-max"
     },
     "openai/gpt-image-1.5": {
      "id": "openai/gpt-image-1.5",
@@ -292420,6 +292635,11 @@
      "id": "text-embedding-3-small",
      "name": "text-embedding-3-small",
      "canonical_model_id": "openai/text-embedding-3-small"
+    },
+    "codestral-embed": {
+     "id": "codestral-embed",
+     "name": "Codestral Embed",
+     "canonical_model_id": "mistral/codestral-embed-2505"
     },
     "gemini-omni-1.2-flash": {
      "id": "gemini-omni-1.2-flash",
@@ -365324,6 +365544,11 @@
      },
      "canonical_model_id": "moonshotai/kimi-k3.1-pro"
     },
+    "doubao-seedance-2-5-flash-261115": {
+     "id": "doubao-seedance-2-5-flash-261115",
+     "name": "Seedance 2.5 Flash",
+     "canonical_model_id": "bytedance-seed/seedance-2.5-flash"
+    },
     "doubao-seedance-2-5-260628": {
      "id": "doubao-seedance-2-5-260628",
      "name": "Seedance 2.5",
@@ -371535,6 +371760,11 @@
       "cache_read": 0.015
      },
      "canonical_model_id": "minimax/MiniMax-M3.1-Flash"
+    },
+    "MiniMax-H3-Max": {
+     "id": "MiniMax-H3-Max",
+     "name": "MiniMax H3 Max",
+     "canonical_model_id": "minimax/MiniMax-H3-Max"
     },
     "MiniMax-H3": {
      "id": "MiniMax-H3",
@@ -443830,6 +444060,41 @@
      "name": "EmbeddingGemma 2",
      "canonical_model_id": "google/embeddinggemma-2"
     },
+    "nace-ai/drex-max": {
+     "id": "nace-ai/drex-max",
+     "name": "Drex Max",
+     "canonical_model_id": "nace-ai/drex-max"
+    },
+    "nace-ai/drex-max-finance": {
+     "id": "nace-ai/drex-max-finance",
+     "name": "Drex Max Finance",
+     "canonical_model_id": "nace-ai/drex-max-finance"
+    },
+    "nvidia/Nemotron-3.5-Embed-1B-BF16": {
+     "id": "nvidia/Nemotron-3.5-Embed-1B-BF16",
+     "name": "Nemotron 3.5 Embed 1B",
+     "canonical_model_id": "nvidia/nemotron-3.5-embed-1b"
+    },
+    "nvidia/Nemotron-3.5-Embed-8B-BF16": {
+     "id": "nvidia/Nemotron-3.5-Embed-8B-BF16",
+     "name": "Nemotron 3.5 Embed 8B",
+     "canonical_model_id": "nvidia/nemotron-3.5-embed-8b"
+    },
+    "nvidia/Nemotron-3-Embed-1B-BF16": {
+     "id": "nvidia/Nemotron-3-Embed-1B-BF16",
+     "name": "Nemotron 3 Embed 1B",
+     "canonical_model_id": "nvidia/nemotron-3-embed-1b"
+    },
+    "nvidia/Nemotron-3-Embed-1B-NVFP4": {
+     "id": "nvidia/Nemotron-3-Embed-1B-NVFP4",
+     "name": "Nemotron 3 Embed 1B",
+     "canonical_model_id": "nvidia/nemotron-3-embed-1b"
+    },
+    "nvidia/Nemotron-3-Embed-8B": {
+     "id": "nvidia/Nemotron-3-Embed-8B",
+     "name": "Nemotron 3 Embed 8B",
+     "canonical_model_id": "nvidia/nemotron-3-embed-8b"
+    },
     "BAAI/bge-m3-multi": {
      "id": "BAAI/bge-m3-multi",
      "name": "BGE M3",
@@ -475335,6 +475600,156 @@
     "output": 8192
    }
   },
+  "alibaba/qwen-image-2.1-pro": {
+   "id": "alibaba/qwen-image-2.1-pro",
+   "name": "Qwen-Image-2.1-Pro",
+   "release_date": "2026-10-02",
+   "open_weights": false
+  },
+  "alibaba/qwen-image-2.1-turbo": {
+   "id": "alibaba/qwen-image-2.1-turbo",
+   "name": "Qwen-Image-2.1-Turbo",
+   "release_date": "2026-10-09",
+   "open_weights": true
+  },
+  "alibaba/qwen3-rerank": {
+   "id": "alibaba/qwen3-rerank",
+   "name": "Qwen3 Rerank",
+   "release_date": "2026-01-27",
+   "open_weights": false
+  },
+  "alibaba/qwen3.7-text-embedding": {
+   "id": "alibaba/qwen3.7-text-embedding",
+   "name": "Qwen3.7 Text Embedding",
+   "release_date": "2026-07-15",
+   "open_weights": false
+  },
+  "alibaba/qwen3.7-text-embedding-flash": {
+   "id": "alibaba/qwen3.7-text-embedding-flash",
+   "name": "Qwen3.7 Text Embedding Flash",
+   "release_date": "2026-09-01",
+   "open_weights": false
+  },
+  "black-forest-labs/flux-3.1-image": {
+   "id": "black-forest-labs/flux-3.1-image",
+   "name": "FLUX 3.1 Image",
+   "release_date": "2026-12-03",
+   "open_weights": false
+  },
+  "black-forest-labs/flux-3-image": {
+   "id": "black-forest-labs/flux-3-image",
+   "name": "FLUX 3 Image",
+   "release_date": "2026-10-01",
+   "open_weights": false
+  },
+  "black-forest-labs/flux-3-image-klein": {
+   "id": "black-forest-labs/flux-3-image-klein",
+   "name": "FLUX 3 Image Klein",
+   "release_date": "2026-10-15",
+   "open_weights": true
+  },
+  "black-forest-labs/flux-2-pro": {
+   "id": "black-forest-labs/flux-2-pro",
+   "name": "FLUX.2 [pro]",
+   "release_date": "2025-11-25",
+   "open_weights": false
+  },
+  "black-forest-labs/flux-2-flex": {
+   "id": "black-forest-labs/flux-2-flex",
+   "name": "FLUX.2 [flex]",
+   "release_date": "2025-11-25",
+   "open_weights": false
+  },
+  "black-forest-labs/flux-2-max": {
+   "id": "black-forest-labs/flux-2-max",
+   "name": "FLUX.2 [max]",
+   "release_date": "2025-12-16",
+   "open_weights": false
+  },
+  "black-forest-labs/flux-2-dev": {
+   "id": "black-forest-labs/flux-2-dev",
+   "name": "FLUX.2 [dev]",
+   "release_date": "2025-11-25",
+   "open_weights": true
+  },
+  "black-forest-labs/flux-2-klein-9b": {
+   "id": "black-forest-labs/flux-2-klein-9b",
+   "name": "FLUX.2 [klein] 9B",
+   "release_date": "2026-01-15",
+   "open_weights": true
+  },
+  "black-forest-labs/flux-2-klein-4b": {
+   "id": "black-forest-labs/flux-2-klein-4b",
+   "name": "FLUX.2 [klein] 4B",
+   "release_date": "2026-01-15",
+   "open_weights": true
+  },
+  "bytedance-seed/seedance-2.5-flash": {
+   "id": "bytedance-seed/seedance-2.5-flash",
+   "name": "Seedance 2.5 Flash",
+   "release_date": "2026-11-12",
+   "open_weights": false
+  },
+  "minimax/MiniMax-H3-Max": {
+   "id": "minimax/MiniMax-H3-Max",
+   "name": "MiniMax H3 Max",
+   "release_date": "2026-08-26",
+   "open_weights": false
+  },
+  "mistral/codestral-embed-2505": {
+   "id": "mistral/codestral-embed-2505",
+   "name": "Codestral Embed",
+   "release_date": "2025-05-28",
+   "open_weights": false
+  },
+  "nace-ai/drex-max": {
+   "id": "nace-ai/drex-max",
+   "name": "Drex Max",
+   "release_date": "2026-10-14",
+   "open_weights": true
+  },
+  "nace-ai/drex-max-finance": {
+   "id": "nace-ai/drex-max-finance",
+   "name": "Drex Max Finance",
+   "release_date": "2026-11-01",
+   "open_weights": false
+  },
+  "nvidia/nemotron-3.5-embed-1b": {
+   "id": "nvidia/nemotron-3.5-embed-1b",
+   "name": "Nemotron 3.5 Embed 1B",
+   "release_date": "2026-10-20",
+   "open_weights": true
+  },
+  "nvidia/nemotron-3.5-embed-8b": {
+   "id": "nvidia/nemotron-3.5-embed-8b",
+   "name": "Nemotron 3.5 Embed 8B",
+   "release_date": "2026-10-19",
+   "open_weights": true
+  },
+  "nvidia/nemotron-3-embed-1b": {
+   "id": "nvidia/nemotron-3-embed-1b",
+   "name": "Nemotron 3 Embed 1B (free)",
+   "release_date": "2026-07-16",
+   "open_weights": true
+  },
+  "nvidia/nemotron-3-embed-8b": {
+   "id": "nvidia/nemotron-3-embed-8b",
+   "name": "Nemotron 3 Embed 8B",
+   "release_date": "2026-07-16",
+   "open_weights": true
+  },
+  "nvidia/nemotron-3.5-rerank-1b": {
+   "id": "nvidia/nemotron-3.5-rerank-1b",
+   "name": "Nemotron 3.5 Rerank 1B",
+   "release_date": "2026-11-30",
+   "open_weights": true
+  },
+  "nvidia/nemotron-3.5-rerank-8b": {
+   "id": "nvidia/nemotron-3.5-rerank-8b",
+   "name": "Nemotron 3.5 Rerank 8B",
+   "release_date": "2026-10-20",
+   "open_weights": true
+  },
   "google/gemini-3.8-live-extended-thinking": {
    "id": "google/gemini-3.8-live-extended-thinking",
    "name": "Gemini 3.8 Live Extended Thinking",
@@ -475405,6 +475820,30 @@
    "id": "openai/gpt-5-search-api",
    "name": "GPT-5 Search API",
    "release_date": "2025-10-14",
+   "open_weights": false
+  },
+  "alibaba/tongyi-embedding-vision-plus": {
+   "id": "alibaba/tongyi-embedding-vision-plus",
+   "name": "Tongyi Embedding-Vision-Plus",
+   "release_date": "2025-10-31",
+   "open_weights": false
+  },
+  "alibaba/tongyi-embedding-vision-flash": {
+   "id": "alibaba/tongyi-embedding-vision-flash",
+   "name": "Tongyi Embedding-Vision-Flash",
+   "release_date": "2025-10-31",
+   "open_weights": false
+  },
+  "black-forest-labs/flux-kontext-pro": {
+   "id": "black-forest-labs/flux-kontext-pro",
+   "name": "FLUX.1 Kontext [pro]",
+   "release_date": "2025-05-29",
+   "open_weights": false
+  },
+  "black-forest-labs/flux-kontext-max": {
+   "id": "black-forest-labs/flux-kontext-max",
+   "name": "FLUX.1 Kontext [max]",
+   "release_date": "2025-05-29",
    "open_weights": false
   },
   "google/gemini-embedding-2-preview": {

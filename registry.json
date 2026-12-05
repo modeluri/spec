@@ -118,6 +118,30 @@
       "current": true
     },
     {
+      "uri": "model:alibaba/image/light-weights:2.1",
+      "native": {
+        "alibaba": "qwen-image-2.1-turbo",
+        "openrouter": "qwen/qwen-image-2.1-turbo"
+      },
+      "released": "2026-10-09",
+      "license": "Qwen Research License Agreement",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo",
+      "current": true
+    },
+    {
+      "uri": "model:alibaba/image/high:2.1",
+      "native": {
+        "alibaba": "qwen-image-2.1-pro",
+        "openrouter": "qwen/qwen-image-2.1-pro"
+      },
+      "released": "2026-10-02",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "current": true
+    },
+    {
       "uri": "model:alibaba/image/core-weights:2.1",
       "native": {
         "huggingface": "Qwen/Qwen-Image-2.1"
@@ -126,6 +150,17 @@
       "license": "Qwen Research License Agreement",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/Qwen/Qwen-Image-2.1",
+      "current": true
+    },
+    {
+      "uri": "model:alibaba/embed/light:3.7",
+      "native": {
+        "alibaba": "qwen3.7-text-embedding-flash"
+      },
+      "released": "2026-09-01",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://www.alibabacloud.com/help/en/model-studio/embedding",
       "current": true
     },
     {
@@ -197,6 +232,17 @@
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/alibaba/qwen3.8-max.toml",
       "current": false
+    },
+    {
+      "uri": "model:alibaba/embed/core:3.7",
+      "native": {
+        "alibaba": "qwen3.7-text-embedding"
+      },
+      "released": "2026-07-15",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://www.alibabacloud.com/help/en/model-studio/embedding",
+      "current": true
     },
     {
       "uri": "model:alibaba/text/light:3.7",
@@ -489,6 +535,17 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/Qwen/Qwen3-Coder-Next",
+      "current": true
+    },
+    {
+      "uri": "model:alibaba/rerank/core:3",
+      "native": {
+        "alibaba": "qwen3-rerank"
+      },
+      "released": "2026-01-27",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://www.alibabacloud.com/help/en/model-studio/text-rerank-api",
       "current": true
     },
     {
@@ -1293,6 +1350,105 @@
       "current": true
     },
     {
+      "uri": "model:black-forest-labs/image/core:3.1",
+      "native": {
+        "openrouter": "black-forest-labs/flux-3-1-image"
+      },
+      "released": "2026-12-03",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.bfl.ml/flux_3_1/flux31_image_overview",
+      "current": true
+    },
+    {
+      "uri": "model:black-forest-labs/image/light-weights:3",
+      "native": {
+        "openrouter": "black-forest-labs/flux-3-image-klein"
+      },
+      "released": "2026-10-15",
+      "license": "FLUX Kommunity License",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/black-forest-labs/flux-3-image-klein",
+      "current": true
+    },
+    {
+      "uri": "model:black-forest-labs/image/core:3",
+      "native": {
+        "openrouter": "black-forest-labs/flux-3-image"
+      },
+      "released": "2026-10-01",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.bfl.ml/release-notes",
+      "current": false
+    },
+    {
+      "uri": "model:black-forest-labs/image/light-open:2",
+      "native": {
+        "openrouter": "black-forest-labs/flux.2-klein-4b"
+      },
+      "released": "2026-01-15",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B",
+      "current": true
+    },
+    {
+      "uri": "model:black-forest-labs/image/light-weights:2",
+      "native": {
+        "cloudflareworkersai": "@cf/black-forest-labs/flux-2-klein-9b"
+      },
+      "released": "2026-01-15",
+      "license": "FLUX Non-Commercial License",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/black-forest-labs/FLUX.2-klein-9B",
+      "current": false
+    },
+    {
+      "uri": "model:black-forest-labs/image/ultra:2",
+      "native": {
+        "openrouter": "black-forest-labs/flux.2-max"
+      },
+      "released": "2025-12-16",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.bfl.ml/release-notes",
+      "current": true
+    },
+    {
+      "uri": "model:black-forest-labs/image/core-weights:2",
+      "native": {
+        "cloudflareworkersai": "@cf/black-forest-labs/flux-2-dev"
+      },
+      "released": "2025-11-25",
+      "license": "FLUX Non-Commercial License",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/black-forest-labs/FLUX.2-dev",
+      "current": true
+    },
+    {
+      "uri": "model:black-forest-labs/image/core:2",
+      "native": {
+        "openrouter": "black-forest-labs/flux.2-pro"
+      },
+      "released": "2025-11-25",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://bfl.ai/blog/flux-2",
+      "current": false
+    },
+    {
+      "uri": "model:black-forest-labs/image/high:2",
+      "native": {
+        "openrouter": "black-forest-labs/flux.2-flex"
+      },
+      "released": "2025-11-25",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://bfl.ai/blog/flux-2",
+      "current": true
+    },
+    {
       "uri": "model:black-forest-labs/image/core-weights:1",
       "native": {
         "huggingface": "black-forest-labs/FLUX.1-dev"
@@ -1301,7 +1457,7 @@
       "license": "FLUX.1 [dev] Non-Commercial License",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:black-forest-labs/image/light-open:1",
@@ -1312,6 +1468,19 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+      "current": false
+    },
+    {
+      "uri": "model:bytedance-seed/video/light:2.5",
+      "native": {
+        "bytedance-seed": "doubao-seedance-2-5-flash-261115",
+        "openrouter": "bytedance/seedance-2.5-flash",
+        "vercel": "bytedance/seedance-2.5-flash"
+      },
+      "released": "2026-11-12",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://ark.volcengine.com/region:cn-beijing/docs/model-release-announcement.md",
       "current": true
     },
     {
@@ -3332,6 +3501,19 @@
       "current": true
     },
     {
+      "uri": "model:minimax/video/high:3",
+      "native": {
+        "minimax": "MiniMax-H3-Max",
+        "openrouter": "minimax/hailuo-3-max",
+        "vercel": "minimax/minimax-h3-max"
+      },
+      "released": "2026-08-26",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://platform.minimax.io/docs/guides/video-generation",
+      "current": true
+    },
+    {
       "uri": "model:minimax/video/core-weights:3",
       "native": {
         "minimax": "MiniMax-H3",
@@ -3603,6 +3785,19 @@
       "tier_source": "registry",
       "evidence": "https://huggingface.co/mistralai/Magistral-Small-2506",
       "current": false
+    },
+    {
+      "uri": "model:mistral/embed/core-code:25.05",
+      "native": {
+        "mistral": "codestral-embed",
+        "openrouter": "mistralai/codestral-embed-2505",
+        "vercel": "mistral/codestral-embed"
+      },
+      "released": "2025-05-28",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.mistral.ai/models/codestral-embed-25-05",
+      "current": true
     },
     {
       "uri": "model:mistral/text/high:3",
@@ -3935,6 +4130,30 @@
       "current": true
     },
     {
+      "uri": "model:nace-ai/decision/high-finance:1",
+      "native": {
+        "openrouter": "nace-ai/drex-max-finance",
+        "deepinfra": "nace-ai/drex-max-finance"
+      },
+      "released": "2026-11-01",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://console.nace.ai/docs/drex/reference/models",
+      "current": true
+    },
+    {
+      "uri": "model:nace-ai/decision/high-weights/27b:1",
+      "native": {
+        "openrouter": "nace-ai/drex-max",
+        "deepinfra": "nace-ai/drex-max"
+      },
+      "released": "2026-10-14",
+      "license": "Nace.AI Open RAIL-M",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/nace-ai/drex-max-v1",
+      "current": true
+    },
+    {
       "uri": "model:nace-ai/decision/core-weights/35b-a3b:2.0",
       "native": {
         "openrouter": "nace-ai/drex-v2.0",
@@ -4005,6 +4224,55 @@
       "current": true
     },
     {
+      "uri": "model:nvidia/rerank/core-weights/1b:3.5",
+      "native": {
+        "nvidia": "nvidia/nemotron-3.5-rerank-1b"
+      },
+      "released": "2026-11-30",
+      "license": "OpenMDW-1.1",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16",
+      "current": true
+    },
+    {
+      "uri": "model:nvidia/embed/core-weights/1b:3.5",
+      "native": {
+        "nvidia": "nvidia/nemotron-3.5-embed-1b",
+        "openrouter": "nvidia/nemotron-3.5-embed-1b:free",
+        "deepinfra": "nvidia/Nemotron-3.5-Embed-1B-BF16"
+      },
+      "released": "2026-10-20",
+      "license": "OpenMDW-1.1",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/nvidia/Nemotron-3.5-Embed-1B-BF16",
+      "current": true
+    },
+    {
+      "uri": "model:nvidia/rerank/core-weights/8b:3.5",
+      "native": {
+        "nvidia": "nvidia/nemotron-3.5-rerank-8b",
+        "openrouter": "nvidia/nemotron-3.5-rerank-8b:free"
+      },
+      "released": "2026-10-20",
+      "license": "OpenMDW-1.1",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-8B-BF16",
+      "current": true
+    },
+    {
+      "uri": "model:nvidia/embed/core-weights/8b:3.5",
+      "native": {
+        "nvidia": "nvidia/nemotron-3.5-embed-8b",
+        "openrouter": "nvidia/nemotron-3.5-embed-8b:free",
+        "deepinfra": "nvidia/Nemotron-3.5-Embed-8B-BF16"
+      },
+      "released": "2026-10-19",
+      "license": "OpenMDW-1.1",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/nvidia/Nemotron-3.5-Embed-8B-BF16",
+      "current": true
+    },
+    {
       "uri": "model:nvidia/text/core-weights:3.5",
       "native": {
         "nvidia": "nvidia/nemotron-3.5-super-vl-120b-a12b",
@@ -4048,6 +4316,29 @@
       "tier_source": "registry",
       "evidence": "https://huggingface.co/nvidia/Riva-Translate-4B-Instruct-v2",
       "current": true
+    },
+    {
+      "uri": "model:nvidia/embed/core-weights/1b:3",
+      "native": {
+        "openrouter": "nvidia/nemotron-3-embed-1b:free",
+        "deepinfra": "nvidia/Nemotron-3-Embed-1B-BF16"
+      },
+      "released": "2026-07-16",
+      "license": "OpenMDW-1.1",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/nvidia/Nemotron-3-Embed-1B-BF16",
+      "current": false
+    },
+    {
+      "uri": "model:nvidia/embed/core-weights/8b:3",
+      "native": {
+        "deepinfra": "nvidia/Nemotron-3-Embed-8B"
+      },
+      "released": "2026-07-16",
+      "license": "OpenMDW-1.1",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/nvidia/Nemotron-3-Embed-8B-BF16",
+      "current": false
     },
     {
       "uri": "model:nvidia/text/ultra-weights:3",
@@ -4104,7 +4395,7 @@
       "license": "NVIDIA Open Model License Agreement",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/nvidia/llama-nemotron-rerank-vl-1b-v2",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:nvidia/text/light-weights:3",
@@ -4142,7 +4433,7 @@
       "license": "NVIDIA Open Model License Agreement",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/nvidia/llama-nemotron-embed-1b-v2",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:nvidia/text/light-weights/9b:2",
