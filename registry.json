@@ -2652,6 +2652,113 @@
       "current": true
     },
     {
+      "uri": "model:elevenlabs/transcribe/core:3",
+      "native": {
+        "cloudflareaigateway": "elevenlabs/scribe-v3"
+      },
+      "released": "2026-11-09",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/scribe_v3.toml",
+      "current": true
+    },
+    {
+      "uri": "model:elevenlabs/tts/core:4",
+      "native": {
+        "elevenlabs": "eleven_v4",
+        "openrouter": "elevenlabs/eleven-v4"
+      },
+      "released": "2026-09-28",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/eleven_v4.toml",
+      "current": true
+    },
+    {
+      "uri": "model:elevenlabs/tts/light:4",
+      "native": {
+        "elevenlabs": "eleven_v4_turbo",
+        "openrouter": "elevenlabs/eleven-v4-turbo"
+      },
+      "released": "2026-09-28",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/eleven_v4_turbo.toml",
+      "current": true
+    },
+    {
+      "uri": "model:elevenlabs/transcribe/core-medical:2",
+      "native": {
+        "elevenlabs": "scribe_v2_medical",
+        "openrouter": "elevenlabs/scribe-v2-medical"
+      },
+      "released": "2026-09-11",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/scribe_v2_medical.toml",
+      "current": true
+    },
+    {
+      "uri": "model:elevenlabs/transcribe/core:2",
+      "native": {
+        "elevenlabs": "scribe_v2",
+        "openrouter": "elevenlabs/scribe-v2"
+      },
+      "released": "2026-01-12",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/scribe_v2.toml",
+      "current": false
+    },
+    {
+      "uri": "model:elevenlabs/tts/core:3",
+      "native": {
+        "elevenlabs": "eleven_v3",
+        "openrouter": "elevenlabs/eleven-v3"
+      },
+      "released": "2025-08-20",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/eleven_v3.toml",
+      "current": false
+    },
+    {
+      "uri": "model:elevenlabs/tts/light:2",
+      "native": {
+        "elevenlabs": "eleven_flash_v2",
+        "openrouter": "elevenlabs/eleven-flash-v2"
+      },
+      "released": "2024-12-19",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/eleven_flash_v2.toml",
+      "current": false
+    },
+    {
+      "uri": "model:elevenlabs/tts/light:2.5",
+      "native": {
+        "elevenlabs": "eleven_flash_v2_5",
+        "openrouter": "elevenlabs/eleven-flash-v2.5"
+      },
+      "released": "2024-12-19",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/eleven_flash_v2_5.toml",
+      "current": false
+    },
+    {
+      "uri": "model:elevenlabs/tts/core:2",
+      "native": {
+        "elevenlabs": "eleven_multilingual_v2",
+        "openrouter": "elevenlabs/eleven-multilingual-v2"
+      },
+      "released": "2023-08-22",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/eleven_multilingual_v2.toml",
+      "current": false
+    },
+    {
       "uri": "model:essentialai/text/core-open/8b:1",
       "native": {
         "huggingface": "EssentialAI/rnj-1-instruct"
@@ -3633,6 +3740,105 @@
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/inference-net/schematron-v2-turbo.toml",
       "current": true
+    },
+    {
+      "uri": "model:kuaishou/image/core:4.0",
+      "native": {
+        "cloudflareaigateway": "klingai/kling-v4-image"
+      },
+      "released": "2026-11-17",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-image-v4.0.toml",
+      "current": true
+    },
+    {
+      "uri": "model:kuaishou/video/light:4.0",
+      "native": {
+        "cloudflareaigateway": "klingai/kling-v4-flash"
+      },
+      "released": "2026-11-04",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-v4.0-flash.toml",
+      "current": true
+    },
+    {
+      "uri": "model:kuaishou/video/core:4.0",
+      "native": {
+        "cloudflareaigateway": "klingai/kling-v4"
+      },
+      "released": "2026-10-15",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-v4.0.toml",
+      "current": true
+    },
+    {
+      "uri": "model:kuaishou/video/light:3.0",
+      "native": {
+        "klingai": "kling-3.0-turbo"
+      },
+      "released": "2026-06-17",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-v3.0-turbo.toml",
+      "current": false
+    },
+    {
+      "uri": "model:kuaishou/image/core:3.0",
+      "native": {
+        "cloudflareaigateway": "klingai/kling-v3-image"
+      },
+      "released": "2026-02-05",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-image-v3.0.toml",
+      "current": false
+    },
+    {
+      "uri": "model:kuaishou/video/core:3.0",
+      "native": {
+        "cloudflareaigateway": "klingai/kling-v3"
+      },
+      "released": "2026-02-05",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-v3.0-pro.toml",
+      "current": false
+    },
+    {
+      "uri": "model:kuaishou/video/core:2.6",
+      "native": {
+        "cloudflareaigateway": "kwaivgi/kling-v2.6"
+      },
+      "released": "2025-12-03",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-v2.6.toml",
+      "current": false
+    },
+    {
+      "uri": "model:kuaishou/video/light:2.5",
+      "native": {
+        "klingai": "kling-v2-5-turbo"
+      },
+      "released": "2025-09-23",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-v2.5-turbo.toml",
+      "current": false
+    },
+    {
+      "uri": "model:kuaishou/image/core:2.1",
+      "native": {
+        "klingai": "kling-v2-1"
+      },
+      "released": "2025-07-30",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-image-v2.1.toml",
+      "current": false
     },
     {
       "uri": "model:lightonai/text/core-ocr-open/0.8b:3",
@@ -6757,6 +6963,83 @@
       "current": true
     },
     {
+      "uri": "model:recraft/image/light:4.1",
+      "native": {
+        "openrouter": "recraft/recraft-v4.1-flash"
+      },
+      "released": "2026-09-23",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4.1-flash.toml",
+      "current": true
+    },
+    {
+      "uri": "model:recraft/image/core:4.1",
+      "native": {
+        "openrouter": "recraft/recraft-v4.1"
+      },
+      "released": "2026-05-14",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4.1.toml",
+      "current": true
+    },
+    {
+      "uri": "model:recraft/image/high:4.1",
+      "native": {
+        "openrouter": "recraft/recraft-v4.1-pro"
+      },
+      "released": "2026-05-14",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4.1-pro.toml",
+      "current": true
+    },
+    {
+      "uri": "model:recraft/image/core:4",
+      "native": {
+        "openrouter": "recraft/recraft-v4"
+      },
+      "released": "2026-02-17",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4.toml",
+      "current": false
+    },
+    {
+      "uri": "model:recraft/image/high:4",
+      "native": {
+        "openrouter": "recraft/recraft-v4-pro"
+      },
+      "released": "2026-02-17",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4-pro.toml",
+      "current": false
+    },
+    {
+      "uri": "model:recraft/image/core:3",
+      "native": {
+        "openrouter": "recraft/recraft-v3"
+      },
+      "released": "2024-10-30",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v3.toml",
+      "current": false
+    },
+    {
+      "uri": "model:recraft/image/core:2",
+      "native": {
+        "openrouter": "recraft/recraft-v2"
+      },
+      "released": "2024-03-13",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v2.toml",
+      "current": false
+    },
+    {
       "uri": "model:recursive/text/core-open:1",
       "native": {
         "huggingface": "RecursiveSI/flint"
@@ -7457,6 +7740,101 @@
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/vivgrid/viv-fast.toml",
       "current": true
+    },
+    {
+      "uri": "model:voyageai/rerank/core:3",
+      "native": {
+        "openrouter": "mongodb/rerank-3",
+        "vercel": "voyage/rerank-3"
+      },
+      "released": "2026-09-30",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/rerank-3.toml",
+      "current": true
+    },
+    {
+      "uri": "model:voyageai/rerank/light:3",
+      "native": {
+        "openrouter": "mongodb/rerank-3-lite",
+        "vercel": "voyage/rerank-3-lite"
+      },
+      "released": "2026-09-30",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/rerank-3-lite.toml",
+      "current": true
+    },
+    {
+      "uri": "model:voyageai/embed/core-code:4",
+      "native": {
+        "openrouter": "mongodb/voyage-code-4"
+      },
+      "released": "2026-08-13",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/voyage-code-4.toml",
+      "current": true
+    },
+    {
+      "uri": "model:voyageai/embed/core:4",
+      "native": {
+        "openrouter": "mongodb/voyage-4",
+        "vercel": "voyage/voyage-4"
+      },
+      "released": "2026-01-15",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/voyage-4.toml",
+      "current": true
+    },
+    {
+      "uri": "model:voyageai/embed/high:4",
+      "native": {
+        "openrouter": "mongodb/voyage-4-large",
+        "vercel": "voyage/voyage-4-large"
+      },
+      "released": "2026-01-15",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/voyage-4-large.toml",
+      "current": true
+    },
+    {
+      "uri": "model:voyageai/embed/light:4",
+      "native": {
+        "openrouter": "mongodb/voyage-4-lite",
+        "vercel": "voyage/voyage-4-lite"
+      },
+      "released": "2026-01-15",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/voyage-4-lite.toml",
+      "current": true
+    },
+    {
+      "uri": "model:voyageai/rerank/core:2.5",
+      "native": {
+        "openrouter": "mongodb/rerank-2.5",
+        "vercel": "voyage/rerank-2.5"
+      },
+      "released": "2025-08-11",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/rerank-2.5.toml",
+      "current": false
+    },
+    {
+      "uri": "model:voyageai/rerank/light:2.5",
+      "native": {
+        "openrouter": "mongodb/rerank-2.5-lite",
+        "vercel": "voyage/rerank-2.5-lite"
+      },
+      "released": "2025-08-11",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/rerank-2.5-lite.toml",
+      "current": false
     },
     {
       "uri": "model:writer/text/light:1",

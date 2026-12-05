@@ -5279,6 +5279,270 @@ export const CLASSIFICATION = [
     "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/xai/grok-imagine-video.toml",
     "current": false
   },
+  {
+    "id": "recraft/recraft-v4.1",
+    "uri": "model:recraft/image/core:4.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4.1.toml",
+    "current": true
+  },
+  {
+    "id": "recraft/recraft-v4.1-flash",
+    "uri": "model:recraft/image/light:4.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4.1-flash.toml",
+    "current": true
+  },
+  {
+    "id": "recraft/recraft-v4.1-pro",
+    "uri": "model:recraft/image/high:4.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4.1-pro.toml",
+    "current": true
+  },
+  {
+    "id": "recraft/recraft-v4",
+    "uri": "model:recraft/image/core:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4.toml",
+    "current": false
+  },
+  {
+    "id": "recraft/recraft-v4-pro",
+    "uri": "model:recraft/image/high:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4-pro.toml",
+    "current": false
+  },
+  {
+    "id": "recraft/recraft-v3",
+    "uri": "model:recraft/image/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v3.toml",
+    "current": false
+  },
+  {
+    "id": "recraft/recraft-v2",
+    "uri": "model:recraft/image/core:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v2.toml",
+    "current": false
+  },
+  {
+    "id": "kuaishou/kling-image-v4.0",
+    "uri": "model:kuaishou/image/core:4.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-image-v4.0.toml",
+    "current": true
+  },
+  {
+    "id": "kuaishou/kling-image-v3.0",
+    "uri": "model:kuaishou/image/core:3.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-image-v3.0.toml",
+    "current": false
+  },
+  {
+    "id": "kuaishou/kling-image-v2.1",
+    "uri": "model:kuaishou/image/core:2.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-image-v2.1.toml",
+    "current": false
+  },
+  {
+    "id": "kuaishou/kling-v4.0",
+    "uri": "model:kuaishou/video/core:4.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-v4.0.toml",
+    "current": true
+  },
+  {
+    "id": "kuaishou/kling-v4.0-flash",
+    "uri": "model:kuaishou/video/light:4.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-v4.0-flash.toml",
+    "current": true
+  },
+  {
+    "id": "kuaishou/kling-v3.0-pro",
+    "uri": "model:kuaishou/video/core:3.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-v3.0-pro.toml",
+    "current": false
+  },
+  {
+    "id": "kuaishou/kling-v3.0-turbo",
+    "uri": "model:kuaishou/video/light:3.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-v3.0-turbo.toml",
+    "current": false
+  },
+  {
+    "id": "kuaishou/kling-v2.6",
+    "uri": "model:kuaishou/video/core:2.6",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-v2.6.toml",
+    "current": false
+  },
+  {
+    "id": "kuaishou/kling-v2.5-turbo",
+    "uri": "model:kuaishou/video/light:2.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-v2.5-turbo.toml",
+    "current": false
+  },
+  {
+    "id": "elevenlabs/eleven_v4",
+    "uri": "model:elevenlabs/tts/core:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/eleven_v4.toml",
+    "current": true
+  },
+  {
+    "id": "elevenlabs/eleven_v4_turbo",
+    "uri": "model:elevenlabs/tts/light:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/eleven_v4_turbo.toml",
+    "current": true
+  },
+  {
+    "id": "elevenlabs/eleven_v3",
+    "uri": "model:elevenlabs/tts/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/eleven_v3.toml",
+    "current": false
+  },
+  {
+    "id": "elevenlabs/eleven_multilingual_v2",
+    "uri": "model:elevenlabs/tts/core:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/eleven_multilingual_v2.toml",
+    "current": false
+  },
+  {
+    "id": "elevenlabs/eleven_flash_v2_5",
+    "uri": "model:elevenlabs/tts/light:2.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/eleven_flash_v2_5.toml",
+    "current": false
+  },
+  {
+    "id": "elevenlabs/eleven_flash_v2",
+    "uri": "model:elevenlabs/tts/light:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/eleven_flash_v2.toml",
+    "current": false
+  },
+  {
+    "id": "elevenlabs/scribe_v3",
+    "uri": "model:elevenlabs/transcribe/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/scribe_v3.toml",
+    "current": true
+  },
+  {
+    "id": "elevenlabs/scribe_v2",
+    "uri": "model:elevenlabs/transcribe/core:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/scribe_v2.toml",
+    "current": false
+  },
+  {
+    "id": "elevenlabs/scribe_v2_medical",
+    "uri": "model:elevenlabs/transcribe/core-medical:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/scribe_v2_medical.toml",
+    "current": true
+  },
+  {
+    "id": "voyageai/rerank-3",
+    "uri": "model:voyageai/rerank/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/rerank-3.toml",
+    "current": true
+  },
+  {
+    "id": "voyageai/rerank-3-lite",
+    "uri": "model:voyageai/rerank/light:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/rerank-3-lite.toml",
+    "current": true
+  },
+  {
+    "id": "voyageai/rerank-2.5",
+    "uri": "model:voyageai/rerank/core:2.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/rerank-2.5.toml",
+    "current": false
+  },
+  {
+    "id": "voyageai/rerank-2.5-lite",
+    "uri": "model:voyageai/rerank/light:2.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/rerank-2.5-lite.toml",
+    "current": false
+  },
+  {
+    "id": "voyageai/voyage-4",
+    "uri": "model:voyageai/embed/core:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/voyage-4.toml",
+    "current": true
+  },
+  {
+    "id": "voyageai/voyage-4-large",
+    "uri": "model:voyageai/embed/high:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/voyage-4-large.toml",
+    "current": true
+  },
+  {
+    "id": "voyageai/voyage-4-lite",
+    "uri": "model:voyageai/embed/light:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/voyage-4-lite.toml",
+    "current": true
+  },
+  {
+    "id": "voyageai/voyage-code-4",
+    "uri": "model:voyageai/embed/core-code:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/voyage-code-4.toml",
+    "current": true
+  },
 ];
 
 export const INCOMPATIBLE = [
@@ -6631,6 +6895,222 @@ export const INCOMPATIBLE = [
     "reason": "missing-evidence",
     "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
     "evidence": "https://huggingface.co/zai-org/GLM-OCR"
+  },
+  {
+    "id": "recraft/recraft-v4.1-vector",
+    "publisher": "recraft",
+    "name": "Recraft V4.1 Vector",
+    "reason": "slot-collision",
+    "conflicts_with": "model:recraft/image/core",
+    "detail": "SVG edition of the Recraft V4.1 line collides on the closed `image/core` slot of its raster sibling; the output format or style preset is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4.1-vector.toml"
+  },
+  {
+    "id": "recraft/recraft-v4.1-pro-vector",
+    "publisher": "recraft",
+    "name": "Recraft V4.1 Pro Vector",
+    "reason": "slot-collision",
+    "conflicts_with": "model:recraft/image/high",
+    "detail": "SVG edition of the Recraft V4.1 line collides on the closed `image/high` slot of its raster sibling; the output format or style preset is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4.1-pro-vector.toml"
+  },
+  {
+    "id": "recraft/recraft-v4.1-utility",
+    "publisher": "recraft",
+    "name": "Recraft V4.1 Utility",
+    "reason": "slot-collision",
+    "conflicts_with": "model:recraft/image/core",
+    "detail": "Flat-lighting mockup preset of the Recraft V4.1 line collides on the closed `image/core` slot of its raster sibling; the output format or style preset is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4.1-utility.toml"
+  },
+  {
+    "id": "recraft/recraft-v4.1-utility-pro",
+    "publisher": "recraft",
+    "name": "Recraft V4.1 Utility Pro",
+    "reason": "slot-collision",
+    "conflicts_with": "model:recraft/image/high",
+    "detail": "Flat-lighting mockup preset of the Recraft V4.1 line collides on the closed `image/high` slot of its raster sibling; the output format or style preset is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4.1-utility-pro.toml"
+  },
+  {
+    "id": "recraft/recraft-v4.1-utility-vector",
+    "publisher": "recraft",
+    "name": "Recraft V4.1 Utility Vector",
+    "reason": "slot-collision",
+    "conflicts_with": "model:recraft/image/core",
+    "detail": "SVG mockup preset of the Recraft V4.1 line collides on the closed `image/core` slot of its raster sibling; the output format or style preset is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4.1-utility-vector.toml"
+  },
+  {
+    "id": "recraft/recraft-v4.1-utility-pro-vector",
+    "publisher": "recraft",
+    "name": "Recraft V4.1 Utility Pro Vector",
+    "reason": "slot-collision",
+    "conflicts_with": "model:recraft/image/high",
+    "detail": "SVG mockup preset of the Recraft V4.1 line collides on the closed `image/high` slot of its raster sibling; the output format or style preset is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4.1-utility-pro-vector.toml"
+  },
+  {
+    "id": "recraft/recraft-v4-vector",
+    "publisher": "recraft",
+    "name": "Recraft V4 Vector",
+    "reason": "slot-collision",
+    "conflicts_with": "model:recraft/image/core",
+    "detail": "SVG edition of the Recraft V4 line collides on the closed `image/core` slot of its raster sibling; the output format or style preset is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4-vector.toml"
+  },
+  {
+    "id": "recraft/recraft-v4-pro-vector",
+    "publisher": "recraft",
+    "name": "Recraft V4 Pro Vector",
+    "reason": "slot-collision",
+    "conflicts_with": "model:recraft/image/high",
+    "detail": "SVG edition of the Recraft V4 line collides on the closed `image/high` slot of its raster sibling; the output format or style preset is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4-pro-vector.toml"
+  },
+  {
+    "id": "recraft/recraft-v4-styles",
+    "publisher": "recraft",
+    "name": "Recraft V4 Styles",
+    "reason": "slot-collision",
+    "conflicts_with": "model:recraft/image/core",
+    "detail": "Reference-style preset of the Recraft V4 line collides on the closed `image/core` slot of its raster sibling; the output format or style preset is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4-styles.toml"
+  },
+  {
+    "id": "recraft/recraft-v4-styles-pro",
+    "publisher": "recraft",
+    "name": "Recraft V4 Styles Pro",
+    "reason": "slot-collision",
+    "conflicts_with": "model:recraft/image/high",
+    "detail": "Reference-style preset of the Recraft V4 line collides on the closed `image/high` slot of its raster sibling; the output format or style preset is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4-styles-pro.toml"
+  },
+  {
+    "id": "recraft/recraft-v4-styles-vector",
+    "publisher": "recraft",
+    "name": "Recraft V4 Styles Vector",
+    "reason": "slot-collision",
+    "conflicts_with": "model:recraft/image/core",
+    "detail": "SVG reference-style preset of the Recraft V4 line collides on the closed `image/core` slot of its raster sibling; the output format or style preset is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4-styles-vector.toml"
+  },
+  {
+    "id": "recraft/recraft-v4-styles-pro-vector",
+    "publisher": "recraft",
+    "name": "Recraft V4 Styles Pro Vector",
+    "reason": "slot-collision",
+    "conflicts_with": "model:recraft/image/high",
+    "detail": "SVG reference-style preset of the Recraft V4 line collides on the closed `image/high` slot of its raster sibling; the output format or style preset is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4-styles-pro-vector.toml"
+  },
+  {
+    "id": "recraft/recraft-v3-vector",
+    "publisher": "recraft",
+    "name": "Recraft V3 Vector",
+    "reason": "slot-collision",
+    "conflicts_with": "model:recraft/image/core",
+    "detail": "SVG edition of the Recraft V3 line collides on the closed `image/core` slot of its raster sibling; the output format or style preset is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v3-vector.toml"
+  },
+  {
+    "id": "recraft/recraft-v2-vector",
+    "publisher": "recraft",
+    "name": "Recraft V2 Vector",
+    "reason": "slot-collision",
+    "conflicts_with": "model:recraft/image/core",
+    "detail": "SVG edition of the Recraft V2 line collides on the closed `image/core` slot of its raster sibling; the output format or style preset is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v2-vector.toml"
+  },
+  {
+    "id": "recraft/recraft-creative-upscale",
+    "publisher": "recraft",
+    "name": "Recraft Creative Upscale",
+    "reason": "slot-collision",
+    "conflicts_with": "model:recraft/image/core",
+    "detail": "Upscaling utility collides on Recraft's closed `image/core` slot; the task is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-creative-upscale.toml"
+  },
+  {
+    "id": "recraft/recraft-crisp-upscale",
+    "publisher": "recraft",
+    "name": "Recraft Crisp Upscale",
+    "reason": "slot-collision",
+    "conflicts_with": "model:recraft/image/core",
+    "detail": "Upscaling utility collides on Recraft's closed `image/core` slot; the task is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-crisp-upscale.toml"
+  },
+  {
+    "id": "kuaishou/kling-image-v3.0-omni",
+    "publisher": "kuaishou",
+    "name": "Kling IMAGE 3.0 Omni",
+    "reason": "slot-collision",
+    "conflicts_with": "model:kuaishou/image/core",
+    "detail": "Multimodal generate-and-edit edition of Kling IMAGE 3.0 collides on the same closed `image/core:3.0` slot; the input modality is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-image-v3.0-omni.toml"
+  },
+  {
+    "id": "kuaishou/kling-image-o1",
+    "publisher": "kuaishou",
+    "name": "Kling IMAGE O1",
+    "reason": "slot-collision",
+    "conflicts_with": "model:kuaishou/image/core",
+    "detail": "Parallel O-series unified image line runs beside the numbered Kling IMAGE releases that hold the closed `image/core` slot.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-image-o1.toml"
+  },
+  {
+    "id": "kuaishou/kling-v3.0-omni",
+    "publisher": "kuaishou",
+    "name": "Kling VIDEO 3.0 Omni",
+    "reason": "slot-collision",
+    "conflicts_with": "model:kuaishou/video/core",
+    "detail": "Reference-and-edit edition of Kling VIDEO 3.0 collides on the same closed `video/core:3.0` slot; the input modality is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-v3.0-omni.toml"
+  },
+  {
+    "id": "kuaishou/kling-video-o1",
+    "publisher": "kuaishou",
+    "name": "Kling VIDEO O1",
+    "reason": "slot-collision",
+    "conflicts_with": "model:kuaishou/video/core",
+    "detail": "Parallel O-series unified video line runs beside the numbered Kling VIDEO releases that hold the closed `video/core` slot.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/kuaishou/kling-video-o1.toml"
+  },
+  {
+    "id": "elevenlabs/eleven_v3_conversational",
+    "publisher": "elevenlabs",
+    "name": "Eleven v3 Conversational",
+    "reason": "slot-collision",
+    "conflicts_with": "model:elevenlabs/tts/core",
+    "detail": "Agent-tuned edition of Eleven v3 collides on the same closed `tts/core:3` slot; the use case is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/eleven_v3_conversational.toml"
+  },
+  {
+    "id": "elevenlabs/eleven_turbo_v2_5",
+    "publisher": "elevenlabs",
+    "name": "Eleven Turbo v2.5",
+    "reason": "slot-collision",
+    "conflicts_with": "model:elevenlabs/tts/light",
+    "detail": "Deprecated Turbo v2.5 collides with Eleven Flash v2.5 on the closed `tts/light:2.5` slot.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/eleven_turbo_v2_5.toml"
+  },
+  {
+    "id": "elevenlabs/eleven_turbo_v2",
+    "publisher": "elevenlabs",
+    "name": "Eleven Turbo v2",
+    "reason": "slot-collision",
+    "conflicts_with": "model:elevenlabs/tts/light",
+    "detail": "Deprecated Turbo v2 collides with Eleven Flash v2 on the closed `tts/light:2` slot.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/eleven_turbo_v2.toml"
+  },
+  {
+    "id": "voyageai/voyage-multimodal-3.5",
+    "publisher": "voyageai",
+    "name": "voyage-multimodal-3.5",
+    "reason": "slot-collision",
+    "conflicts_with": "model:voyageai/embed/core",
+    "detail": "Multimodal embedding line runs beside the voyage-4 text embeddings that hold the closed `embed/core` slot; the input modality is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/voyageai/voyage-multimodal-3.5.toml"
   },
 ];
 

@@ -226188,6 +226188,121 @@
      "name": "Grok Imagine Video",
      "canonical_model_id": "xai/grok-imagine-video"
     },
+    "recraft/recraft-v4.1": {
+     "id": "recraft/recraft-v4.1",
+     "name": "Recraft V4.1",
+     "canonical_model_id": "recraft/recraft-v4.1"
+    },
+    "recraft/recraft-v4.1-flash": {
+     "id": "recraft/recraft-v4.1-flash",
+     "name": "Recraft V4.1 Flash",
+     "canonical_model_id": "recraft/recraft-v4.1-flash"
+    },
+    "recraft/recraft-v4.1-pro": {
+     "id": "recraft/recraft-v4.1-pro",
+     "name": "Recraft V4.1 Pro",
+     "canonical_model_id": "recraft/recraft-v4.1-pro"
+    },
+    "recraft/recraft-v4": {
+     "id": "recraft/recraft-v4",
+     "name": "Recraft V4",
+     "canonical_model_id": "recraft/recraft-v4"
+    },
+    "recraft/recraft-v4-pro": {
+     "id": "recraft/recraft-v4-pro",
+     "name": "Recraft V4 Pro",
+     "canonical_model_id": "recraft/recraft-v4-pro"
+    },
+    "recraft/recraft-v3": {
+     "id": "recraft/recraft-v3",
+     "name": "Recraft V3",
+     "canonical_model_id": "recraft/recraft-v3"
+    },
+    "recraft/recraft-v2": {
+     "id": "recraft/recraft-v2",
+     "name": "Recraft V2",
+     "canonical_model_id": "recraft/recraft-v2"
+    },
+    "elevenlabs/eleven-v4": {
+     "id": "elevenlabs/eleven-v4",
+     "name": "Eleven v4",
+     "canonical_model_id": "elevenlabs/eleven_v4"
+    },
+    "elevenlabs/eleven-v4-turbo": {
+     "id": "elevenlabs/eleven-v4-turbo",
+     "name": "Eleven v4 Turbo",
+     "canonical_model_id": "elevenlabs/eleven_v4_turbo"
+    },
+    "elevenlabs/eleven-v3": {
+     "id": "elevenlabs/eleven-v3",
+     "name": "Eleven v3",
+     "canonical_model_id": "elevenlabs/eleven_v3"
+    },
+    "elevenlabs/eleven-multilingual-v2": {
+     "id": "elevenlabs/eleven-multilingual-v2",
+     "name": "Eleven Multilingual v2",
+     "canonical_model_id": "elevenlabs/eleven_multilingual_v2"
+    },
+    "elevenlabs/eleven-flash-v2.5": {
+     "id": "elevenlabs/eleven-flash-v2.5",
+     "name": "Eleven Flash v2.5",
+     "canonical_model_id": "elevenlabs/eleven_flash_v2_5"
+    },
+    "elevenlabs/eleven-flash-v2": {
+     "id": "elevenlabs/eleven-flash-v2",
+     "name": "Eleven Flash v2",
+     "canonical_model_id": "elevenlabs/eleven_flash_v2"
+    },
+    "elevenlabs/scribe-v2": {
+     "id": "elevenlabs/scribe-v2",
+     "name": "Scribe v2",
+     "canonical_model_id": "elevenlabs/scribe_v2"
+    },
+    "elevenlabs/scribe-v2-medical": {
+     "id": "elevenlabs/scribe-v2-medical",
+     "name": "Scribe v2 Medical",
+     "canonical_model_id": "elevenlabs/scribe_v2_medical"
+    },
+    "mongodb/rerank-3": {
+     "id": "mongodb/rerank-3",
+     "name": "rerank-3",
+     "canonical_model_id": "voyageai/rerank-3"
+    },
+    "mongodb/rerank-3-lite": {
+     "id": "mongodb/rerank-3-lite",
+     "name": "rerank-3-lite",
+     "canonical_model_id": "voyageai/rerank-3-lite"
+    },
+    "mongodb/rerank-2.5": {
+     "id": "mongodb/rerank-2.5",
+     "name": "rerank-2.5",
+     "canonical_model_id": "voyageai/rerank-2.5"
+    },
+    "mongodb/rerank-2.5-lite": {
+     "id": "mongodb/rerank-2.5-lite",
+     "name": "rerank-2.5-lite",
+     "canonical_model_id": "voyageai/rerank-2.5-lite"
+    },
+    "mongodb/voyage-4": {
+     "id": "mongodb/voyage-4",
+     "name": "voyage-4",
+     "canonical_model_id": "voyageai/voyage-4"
+    },
+    "mongodb/voyage-4-large": {
+     "id": "mongodb/voyage-4-large",
+     "name": "voyage-4-large",
+     "canonical_model_id": "voyageai/voyage-4-large"
+    },
+    "mongodb/voyage-4-lite": {
+     "id": "mongodb/voyage-4-lite",
+     "name": "voyage-4-lite",
+     "canonical_model_id": "voyageai/voyage-4-lite"
+    },
+    "mongodb/voyage-code-4": {
+     "id": "mongodb/voyage-code-4",
+     "name": "voyage-code-4",
+     "canonical_model_id": "voyageai/voyage-code-4"
+    },
     "google/chirp-3": {
      "id": "google/chirp-3",
      "name": "Chirp 3",
@@ -226232,6 +226347,76 @@
      "id": "black-forest-labs/flux-video-upscale",
      "name": "FLUX Video Upscale",
      "canonical_model_id": "black-forest-labs/flux-video-upscale"
+    },
+    "recraft/recraft-v4.1-vector": {
+     "id": "recraft/recraft-v4.1-vector",
+     "name": "Recraft V4.1 Vector",
+     "canonical_model_id": "recraft/recraft-v4.1-vector"
+    },
+    "recraft/recraft-v4.1-pro-vector": {
+     "id": "recraft/recraft-v4.1-pro-vector",
+     "name": "Recraft V4.1 Pro Vector",
+     "canonical_model_id": "recraft/recraft-v4.1-pro-vector"
+    },
+    "recraft/recraft-v4.1-utility": {
+     "id": "recraft/recraft-v4.1-utility",
+     "name": "Recraft V4.1 Utility",
+     "canonical_model_id": "recraft/recraft-v4.1-utility"
+    },
+    "recraft/recraft-v4.1-utility-pro": {
+     "id": "recraft/recraft-v4.1-utility-pro",
+     "name": "Recraft V4.1 Utility Pro",
+     "canonical_model_id": "recraft/recraft-v4.1-utility-pro"
+    },
+    "recraft/recraft-v4-vector": {
+     "id": "recraft/recraft-v4-vector",
+     "name": "Recraft V4 Vector",
+     "canonical_model_id": "recraft/recraft-v4-vector"
+    },
+    "recraft/recraft-v4-pro-vector": {
+     "id": "recraft/recraft-v4-pro-vector",
+     "name": "Recraft V4 Pro Vector",
+     "canonical_model_id": "recraft/recraft-v4-pro-vector"
+    },
+    "recraft/recraft-v4-styles": {
+     "id": "recraft/recraft-v4-styles",
+     "name": "Recraft V4 Styles",
+     "canonical_model_id": "recraft/recraft-v4-styles"
+    },
+    "recraft/recraft-v4-styles-pro": {
+     "id": "recraft/recraft-v4-styles-pro",
+     "name": "Recraft V4 Styles Pro",
+     "canonical_model_id": "recraft/recraft-v4-styles-pro"
+    },
+    "recraft/recraft-v4-styles-vector": {
+     "id": "recraft/recraft-v4-styles-vector",
+     "name": "Recraft V4 Styles Vector",
+     "canonical_model_id": "recraft/recraft-v4-styles-vector"
+    },
+    "recraft/recraft-v4-styles-pro-vector": {
+     "id": "recraft/recraft-v4-styles-pro-vector",
+     "name": "Recraft V4 Styles Pro Vector",
+     "canonical_model_id": "recraft/recraft-v4-styles-pro-vector"
+    },
+    "elevenlabs/eleven-v3-conversational": {
+     "id": "elevenlabs/eleven-v3-conversational",
+     "name": "Eleven v3 Conversational",
+     "canonical_model_id": "elevenlabs/eleven_v3_conversational"
+    },
+    "elevenlabs/eleven-turbo-v2.5": {
+     "id": "elevenlabs/eleven-turbo-v2.5",
+     "name": "Eleven Turbo v2.5",
+     "canonical_model_id": "elevenlabs/eleven_turbo_v2_5"
+    },
+    "elevenlabs/eleven-turbo-v2": {
+     "id": "elevenlabs/eleven-turbo-v2",
+     "name": "Eleven Turbo v2",
+     "canonical_model_id": "elevenlabs/eleven_turbo_v2"
+    },
+    "mongodb/voyage-multimodal-3.5": {
+     "id": "mongodb/voyage-multimodal-3.5",
+     "name": "voyage-multimodal-3.5",
+     "canonical_model_id": "voyageai/voyage-multimodal-3.5"
     },
     "google/gemini-embedding-2-preview": {
      "id": "google/gemini-embedding-2-preview",
@@ -265099,6 +265284,91 @@
      "name": "Grok Imagine Video",
      "canonical_model_id": "xai/grok-imagine-video"
     },
+    "recraft/recraftv4-1": {
+     "id": "recraft/recraftv4-1",
+     "name": "Recraft V4.1",
+     "canonical_model_id": "recraft/recraft-v4.1"
+    },
+    "recraft/recraftv4-1-flash": {
+     "id": "recraft/recraftv4-1-flash",
+     "name": "Recraft V4.1 Flash",
+     "canonical_model_id": "recraft/recraft-v4.1-flash"
+    },
+    "recraft/recraftv4-1-pro": {
+     "id": "recraft/recraftv4-1-pro",
+     "name": "Recraft V4.1 Pro",
+     "canonical_model_id": "recraft/recraft-v4.1-pro"
+    },
+    "recraft/recraftv4": {
+     "id": "recraft/recraftv4",
+     "name": "Recraft V4",
+     "canonical_model_id": "recraft/recraft-v4"
+    },
+    "recraft/recraftv4-pro": {
+     "id": "recraft/recraftv4-pro",
+     "name": "Recraft V4 Pro",
+     "canonical_model_id": "recraft/recraft-v4-pro"
+    },
+    "recraft/recraftv3": {
+     "id": "recraft/recraftv3",
+     "name": "Recraft V3",
+     "canonical_model_id": "recraft/recraft-v3"
+    },
+    "klingai/kling-v4-image": {
+     "id": "klingai/kling-v4-image",
+     "name": "Kling IMAGE 4.0",
+     "canonical_model_id": "kuaishou/kling-image-v4.0"
+    },
+    "klingai/kling-v3-image": {
+     "id": "klingai/kling-v3-image",
+     "name": "Kling v3 Image",
+     "canonical_model_id": "kuaishou/kling-image-v3.0"
+    },
+    "klingai/kling-v4": {
+     "id": "klingai/kling-v4",
+     "name": "Kling 4.0",
+     "canonical_model_id": "kuaishou/kling-v4.0"
+    },
+    "klingai/kling-v4-flash": {
+     "id": "klingai/kling-v4-flash",
+     "name": "Kling 4.0 Flash",
+     "canonical_model_id": "kuaishou/kling-v4.0-flash"
+    },
+    "klingai/kling-v3-motion-control": {
+     "id": "klingai/kling-v3-motion-control",
+     "name": "Kling v3 Motion Control",
+     "canonical_model_id": "kuaishou/kling-v3.0-pro"
+    },
+    "klingai/kling-v3": {
+     "id": "klingai/kling-v3",
+     "name": "Kling v3",
+     "canonical_model_id": "kuaishou/kling-v3.0-pro"
+    },
+    "klingai/kling-v2-6-motion-control": {
+     "id": "klingai/kling-v2-6-motion-control",
+     "name": "Kling v2.6 Motion Control",
+     "canonical_model_id": "kuaishou/kling-v2.6"
+    },
+    "kwaivgi/kling-v2.6": {
+     "id": "kwaivgi/kling-v2.6",
+     "name": "Kling VIDEO 2.6",
+     "canonical_model_id": "kuaishou/kling-v2.6"
+    },
+    "elevenlabs/eleven-v3": {
+     "id": "elevenlabs/eleven-v3",
+     "name": "Eleven v3",
+     "canonical_model_id": "elevenlabs/eleven_v3"
+    },
+    "elevenlabs/eleven-multilingual-v2": {
+     "id": "elevenlabs/eleven-multilingual-v2",
+     "name": "Eleven Multilingual v2",
+     "canonical_model_id": "elevenlabs/eleven_multilingual_v2"
+    },
+    "elevenlabs/scribe-v3": {
+     "id": "elevenlabs/scribe-v3",
+     "name": "Scribe v3",
+     "canonical_model_id": "elevenlabs/scribe_v3"
+    },
     "google/gemini-omni-1.2-flash": {
      "id": "google/gemini-omni-1.2-flash",
      "name": "Gemini Omni 1.2 Flash",
@@ -265148,6 +265418,76 @@
      "id": "pruna/z-image-turbo",
      "name": "Z-Image-Turbo",
      "canonical_model_id": "alibaba/z-image-turbo"
+    },
+    "recraft/recraftv4-1-vector": {
+     "id": "recraft/recraftv4-1-vector",
+     "name": "Recraft V4.1 Vector",
+     "canonical_model_id": "recraft/recraft-v4.1-vector"
+    },
+    "recraft/recraftv4-1-pro-vector": {
+     "id": "recraft/recraftv4-1-pro-vector",
+     "name": "Recraft V4.1 Pro Vector",
+     "canonical_model_id": "recraft/recraft-v4.1-pro-vector"
+    },
+    "recraft/recraftv4-1-utility": {
+     "id": "recraft/recraftv4-1-utility",
+     "name": "Recraft V4.1 Utility",
+     "canonical_model_id": "recraft/recraft-v4.1-utility"
+    },
+    "recraft/recraftv4-1-utility-pro": {
+     "id": "recraft/recraftv4-1-utility-pro",
+     "name": "Recraft V4.1 Utility Pro",
+     "canonical_model_id": "recraft/recraft-v4.1-utility-pro"
+    },
+    "recraft/recraftv4-1-utility-vector": {
+     "id": "recraft/recraftv4-1-utility-vector",
+     "name": "Recraft V4.1 Utility Vector",
+     "canonical_model_id": "recraft/recraft-v4.1-utility-vector"
+    },
+    "recraft/recraftv4-1-utility-pro-vector": {
+     "id": "recraft/recraftv4-1-utility-pro-vector",
+     "name": "Recraft V4.1 Utility Pro Vector",
+     "canonical_model_id": "recraft/recraft-v4.1-utility-pro-vector"
+    },
+    "recraft/recraftv4-vector": {
+     "id": "recraft/recraftv4-vector",
+     "name": "Recraft V4 Vector",
+     "canonical_model_id": "recraft/recraft-v4-vector"
+    },
+    "recraft/recraftv4-pro-vector": {
+     "id": "recraft/recraftv4-pro-vector",
+     "name": "Recraft V4 Pro Vector",
+     "canonical_model_id": "recraft/recraft-v4-pro-vector"
+    },
+    "recraft-ai/recraft-v3-svg": {
+     "id": "recraft-ai/recraft-v3-svg",
+     "name": "Recraft V3 SVG",
+     "canonical_model_id": "recraft/recraft-v3-vector"
+    },
+    "recraft-ai/recraft-20b-svg": {
+     "id": "recraft-ai/recraft-20b-svg",
+     "name": "Recraft 20B SVG",
+     "canonical_model_id": "recraft/recraft-v2-vector"
+    },
+    "recraft-ai/recraft-creative-upscale": {
+     "id": "recraft-ai/recraft-creative-upscale",
+     "name": "Recraft Creative Upscale",
+     "canonical_model_id": "recraft/recraft-creative-upscale"
+    },
+    "recraft-ai/recraft-crisp-upscale": {
+     "id": "recraft-ai/recraft-crisp-upscale",
+     "name": "Recraft Crisp Upscale",
+     "canonical_model_id": "recraft/recraft-crisp-upscale"
+    },
+    "klingai/kling-v3-omni": {
+     "id": "klingai/kling-v3-omni",
+     "name": "Kling v3 Omni",
+     "canonical_model_id": "kuaishou/kling-v3.0-omni"
+    },
+    "elevenlabs/eleven-turbo-v2-5": {
+     "id": "elevenlabs/eleven-turbo-v2-5",
+     "name": "Eleven Turbo v2.5",
+     "canonical_model_id": "elevenlabs/eleven_turbo_v2_5"
     },
     "openai/gpt-image-1.5": {
      "id": "openai/gpt-image-1.5",
@@ -293935,6 +294275,16 @@
      "id": "cohere-embed-v5-fast",
      "name": "Embed 5 Fast",
      "canonical_model_id": "cohere/embed-v5.0-fast"
+    },
+    "voyage-4": {
+     "id": "voyage-4",
+     "name": "voyage-4",
+     "canonical_model_id": "voyageai/voyage-4"
+    },
+    "voyage-code-4": {
+     "id": "voyage-code-4",
+     "name": "voyage-code-4",
+     "canonical_model_id": "voyageai/voyage-code-4"
     },
     "gemini-omni-1.2-flash": {
      "id": "gemini-omni-1.2-flash",
@@ -445771,6 +446121,133 @@
     }
    }
   },
+  "klingai": {
+   "id": "klingai",
+   "name": "Kling AI",
+   "models": {
+    "kling-v3": {
+     "id": "kling-v3",
+     "name": "Kling IMAGE 3.0",
+     "canonical_model_id": "kuaishou/kling-image-v3.0"
+    },
+    "kling-v2-1": {
+     "id": "kling-v2-1",
+     "name": "Kling IMAGE 2.1",
+     "canonical_model_id": "kuaishou/kling-image-v2.1"
+    },
+    "kling-4.0": {
+     "id": "kling-4.0",
+     "name": "Kling VIDEO 4.0",
+     "canonical_model_id": "kuaishou/kling-v4.0"
+    },
+    "kling-4.0-flash": {
+     "id": "kling-4.0-flash",
+     "name": "Kling VIDEO 4.0 Flash",
+     "canonical_model_id": "kuaishou/kling-v4.0-flash"
+    },
+    "kling-3.0": {
+     "id": "kling-3.0",
+     "name": "Kling VIDEO 3.0",
+     "canonical_model_id": "kuaishou/kling-v3.0-pro"
+    },
+    "kling-3.0-turbo": {
+     "id": "kling-3.0-turbo",
+     "name": "Kling VIDEO 3.0 Turbo",
+     "canonical_model_id": "kuaishou/kling-v3.0-turbo"
+    },
+    "kling-v2-6": {
+     "id": "kling-v2-6",
+     "name": "Kling VIDEO 2.6",
+     "canonical_model_id": "kuaishou/kling-v2.6"
+    },
+    "kling-v2-5-turbo": {
+     "id": "kling-v2-5-turbo",
+     "name": "Kling VIDEO 2.5 Turbo",
+     "canonical_model_id": "kuaishou/kling-v2.5-turbo"
+    },
+    "kling-v3-omni": {
+     "id": "kling-v3-omni",
+     "name": "Kling IMAGE 3.0 Omni",
+     "canonical_model_id": "kuaishou/kling-image-v3.0-omni"
+    },
+    "kling-image-o1": {
+     "id": "kling-image-o1",
+     "name": "Kling IMAGE O1",
+     "canonical_model_id": "kuaishou/kling-image-o1"
+    },
+    "kling-3.0-omni": {
+     "id": "kling-3.0-omni",
+     "name": "Kling VIDEO 3.0 Omni",
+     "canonical_model_id": "kuaishou/kling-v3.0-omni"
+    },
+    "kling-video-o1": {
+     "id": "kling-video-o1",
+     "name": "Kling VIDEO O1",
+     "canonical_model_id": "kuaishou/kling-video-o1"
+    }
+   }
+  },
+  "elevenlabs": {
+   "id": "elevenlabs",
+   "name": "ElevenLabs",
+   "models": {
+    "eleven_v4": {
+     "id": "eleven_v4",
+     "name": "Eleven v4",
+     "canonical_model_id": "elevenlabs/eleven_v4"
+    },
+    "eleven_v4_turbo": {
+     "id": "eleven_v4_turbo",
+     "name": "Eleven v4 Turbo",
+     "canonical_model_id": "elevenlabs/eleven_v4_turbo"
+    },
+    "eleven_v3": {
+     "id": "eleven_v3",
+     "name": "Eleven v3",
+     "canonical_model_id": "elevenlabs/eleven_v3"
+    },
+    "eleven_multilingual_v2": {
+     "id": "eleven_multilingual_v2",
+     "name": "Eleven Multilingual v2",
+     "canonical_model_id": "elevenlabs/eleven_multilingual_v2"
+    },
+    "eleven_flash_v2_5": {
+     "id": "eleven_flash_v2_5",
+     "name": "Eleven Flash v2.5",
+     "canonical_model_id": "elevenlabs/eleven_flash_v2_5"
+    },
+    "eleven_flash_v2": {
+     "id": "eleven_flash_v2",
+     "name": "Eleven Flash v2",
+     "canonical_model_id": "elevenlabs/eleven_flash_v2"
+    },
+    "scribe_v2": {
+     "id": "scribe_v2",
+     "name": "Scribe v2",
+     "canonical_model_id": "elevenlabs/scribe_v2"
+    },
+    "scribe_v2_medical": {
+     "id": "scribe_v2_medical",
+     "name": "Scribe v2 Medical",
+     "canonical_model_id": "elevenlabs/scribe_v2_medical"
+    },
+    "eleven_v3_conversational": {
+     "id": "eleven_v3_conversational",
+     "name": "Eleven v3 Conversational",
+     "canonical_model_id": "elevenlabs/eleven_v3_conversational"
+    },
+    "eleven_turbo_v2_5": {
+     "id": "eleven_turbo_v2_5",
+     "name": "Eleven Turbo v2.5",
+     "canonical_model_id": "elevenlabs/eleven_turbo_v2_5"
+    },
+    "eleven_turbo_v2": {
+     "id": "eleven_turbo_v2",
+     "name": "Eleven Turbo v2",
+     "canonical_model_id": "elevenlabs/eleven_turbo_v2"
+    }
+   }
+  },
   "typesafe": {
    "id": "typesafe",
    "name": "TypeSafe",
@@ -477946,6 +478423,204 @@
    "release_date": "2026-01-28",
    "open_weights": false
   },
+  "recraft/recraft-v4.1": {
+   "id": "recraft/recraft-v4.1",
+   "name": "Recraft V4.1",
+   "release_date": "2026-05-14",
+   "open_weights": false
+  },
+  "recraft/recraft-v4.1-flash": {
+   "id": "recraft/recraft-v4.1-flash",
+   "name": "Recraft V4.1 Flash",
+   "release_date": "2026-09-23",
+   "open_weights": false
+  },
+  "recraft/recraft-v4.1-pro": {
+   "id": "recraft/recraft-v4.1-pro",
+   "name": "Recraft V4.1 Pro",
+   "release_date": "2026-05-14",
+   "open_weights": false
+  },
+  "recraft/recraft-v4": {
+   "id": "recraft/recraft-v4",
+   "name": "Recraft V4",
+   "release_date": "2026-02-17",
+   "open_weights": false
+  },
+  "recraft/recraft-v4-pro": {
+   "id": "recraft/recraft-v4-pro",
+   "name": "Recraft V4 Pro",
+   "release_date": "2026-02-17",
+   "open_weights": false
+  },
+  "recraft/recraft-v3": {
+   "id": "recraft/recraft-v3",
+   "name": "Recraft V3",
+   "release_date": "2024-10-30",
+   "open_weights": false
+  },
+  "recraft/recraft-v2": {
+   "id": "recraft/recraft-v2",
+   "name": "Recraft V2",
+   "release_date": "2024-03-13",
+   "open_weights": false
+  },
+  "kuaishou/kling-image-v4.0": {
+   "id": "kuaishou/kling-image-v4.0",
+   "name": "Kling IMAGE 4.0",
+   "release_date": "2026-11-17",
+   "open_weights": false
+  },
+  "kuaishou/kling-image-v3.0": {
+   "id": "kuaishou/kling-image-v3.0",
+   "name": "Kling IMAGE 3.0",
+   "release_date": "2026-02-05",
+   "open_weights": false
+  },
+  "kuaishou/kling-image-v2.1": {
+   "id": "kuaishou/kling-image-v2.1",
+   "name": "Kling IMAGE 2.1",
+   "release_date": "2025-07-30",
+   "open_weights": false
+  },
+  "kuaishou/kling-v4.0": {
+   "id": "kuaishou/kling-v4.0",
+   "name": "Kling VIDEO 4.0",
+   "release_date": "2026-10-15",
+   "open_weights": false
+  },
+  "kuaishou/kling-v4.0-flash": {
+   "id": "kuaishou/kling-v4.0-flash",
+   "name": "Kling VIDEO 4.0 Flash",
+   "release_date": "2026-11-04",
+   "open_weights": false
+  },
+  "kuaishou/kling-v3.0-pro": {
+   "id": "kuaishou/kling-v3.0-pro",
+   "name": "Kling VIDEO 3.0",
+   "release_date": "2026-02-05",
+   "open_weights": false
+  },
+  "kuaishou/kling-v3.0-turbo": {
+   "id": "kuaishou/kling-v3.0-turbo",
+   "name": "Kling VIDEO 3.0 Turbo",
+   "release_date": "2026-06-17",
+   "open_weights": false
+  },
+  "kuaishou/kling-v2.6": {
+   "id": "kuaishou/kling-v2.6",
+   "name": "Kling VIDEO 2.6",
+   "release_date": "2025-12-03",
+   "open_weights": false
+  },
+  "kuaishou/kling-v2.5-turbo": {
+   "id": "kuaishou/kling-v2.5-turbo",
+   "name": "Kling VIDEO 2.5 Turbo",
+   "release_date": "2025-09-23",
+   "open_weights": false
+  },
+  "elevenlabs/eleven_v4": {
+   "id": "elevenlabs/eleven_v4",
+   "name": "Eleven v4",
+   "release_date": "2026-09-28",
+   "open_weights": false
+  },
+  "elevenlabs/eleven_v4_turbo": {
+   "id": "elevenlabs/eleven_v4_turbo",
+   "name": "Eleven v4 Turbo",
+   "release_date": "2026-09-28",
+   "open_weights": false
+  },
+  "elevenlabs/eleven_v3": {
+   "id": "elevenlabs/eleven_v3",
+   "name": "Eleven v3",
+   "release_date": "2025-08-20",
+   "open_weights": false
+  },
+  "elevenlabs/eleven_multilingual_v2": {
+   "id": "elevenlabs/eleven_multilingual_v2",
+   "name": "Eleven Multilingual v2",
+   "release_date": "2023-08-22",
+   "open_weights": false
+  },
+  "elevenlabs/eleven_flash_v2_5": {
+   "id": "elevenlabs/eleven_flash_v2_5",
+   "name": "Eleven Flash v2.5",
+   "release_date": "2024-12-19",
+   "open_weights": false
+  },
+  "elevenlabs/eleven_flash_v2": {
+   "id": "elevenlabs/eleven_flash_v2",
+   "name": "Eleven Flash v2",
+   "release_date": "2024-12-19",
+   "open_weights": false
+  },
+  "elevenlabs/scribe_v3": {
+   "id": "elevenlabs/scribe_v3",
+   "name": "Scribe v3",
+   "release_date": "2026-11-09",
+   "open_weights": false
+  },
+  "elevenlabs/scribe_v2": {
+   "id": "elevenlabs/scribe_v2",
+   "name": "Scribe v2",
+   "release_date": "2026-01-12",
+   "open_weights": false
+  },
+  "elevenlabs/scribe_v2_medical": {
+   "id": "elevenlabs/scribe_v2_medical",
+   "name": "Scribe v2 Medical",
+   "release_date": "2026-09-11",
+   "open_weights": false
+  },
+  "voyageai/rerank-3": {
+   "id": "voyageai/rerank-3",
+   "name": "Voyage Rerank 3",
+   "release_date": "2026-09-30",
+   "open_weights": false
+  },
+  "voyageai/rerank-3-lite": {
+   "id": "voyageai/rerank-3-lite",
+   "name": "Voyage Rerank 3 Lite",
+   "release_date": "2026-09-30",
+   "open_weights": false
+  },
+  "voyageai/rerank-2.5": {
+   "id": "voyageai/rerank-2.5",
+   "name": "Voyage Rerank 2.5",
+   "release_date": "2025-08-11",
+   "open_weights": false
+  },
+  "voyageai/rerank-2.5-lite": {
+   "id": "voyageai/rerank-2.5-lite",
+   "name": "Voyage Rerank 2.5 Lite",
+   "release_date": "2025-08-11",
+   "open_weights": false
+  },
+  "voyageai/voyage-4": {
+   "id": "voyageai/voyage-4",
+   "name": "voyage-4",
+   "release_date": "2026-01-15",
+   "open_weights": false
+  },
+  "voyageai/voyage-4-large": {
+   "id": "voyageai/voyage-4-large",
+   "name": "voyage-4-large",
+   "release_date": "2026-01-15",
+   "open_weights": false
+  },
+  "voyageai/voyage-4-lite": {
+   "id": "voyageai/voyage-4-lite",
+   "name": "voyage-4-lite",
+   "release_date": "2026-01-15",
+   "open_weights": false
+  },
+  "voyageai/voyage-code-4": {
+   "id": "voyageai/voyage-code-4",
+   "name": "voyage-code-4",
+   "release_date": "2026-08-13",
+   "open_weights": false
+  },
   "google/gemini-3.8-live-extended-thinking": {
    "id": "google/gemini-3.8-live-extended-thinking",
    "name": "Gemini 3.8 Live Extended Thinking",
@@ -478191,6 +478866,150 @@
    "name": "GLM-OCR",
    "release_date": "2026-02-03",
    "open_weights": true
+  },
+  "recraft/recraft-v4.1-vector": {
+   "id": "recraft/recraft-v4.1-vector",
+   "name": "Recraft V4.1 Vector",
+   "release_date": "2026-05-14",
+   "open_weights": false
+  },
+  "recraft/recraft-v4.1-pro-vector": {
+   "id": "recraft/recraft-v4.1-pro-vector",
+   "name": "Recraft V4.1 Pro Vector",
+   "release_date": "2026-05-14",
+   "open_weights": false
+  },
+  "recraft/recraft-v4.1-utility": {
+   "id": "recraft/recraft-v4.1-utility",
+   "name": "Recraft V4.1 Utility",
+   "release_date": "2026-05-14",
+   "open_weights": false
+  },
+  "recraft/recraft-v4.1-utility-pro": {
+   "id": "recraft/recraft-v4.1-utility-pro",
+   "name": "Recraft V4.1 Utility Pro",
+   "release_date": "2026-05-14",
+   "open_weights": false
+  },
+  "recraft/recraft-v4.1-utility-vector": {
+   "id": "recraft/recraft-v4.1-utility-vector",
+   "name": "Recraft V4.1 Utility Vector",
+   "release_date": "2026-05-14",
+   "open_weights": false
+  },
+  "recraft/recraft-v4.1-utility-pro-vector": {
+   "id": "recraft/recraft-v4.1-utility-pro-vector",
+   "name": "Recraft V4.1 Utility Pro Vector",
+   "release_date": "2026-05-14",
+   "open_weights": false
+  },
+  "recraft/recraft-v4-vector": {
+   "id": "recraft/recraft-v4-vector",
+   "name": "Recraft V4 Vector",
+   "release_date": "2026-02-17",
+   "open_weights": false
+  },
+  "recraft/recraft-v4-pro-vector": {
+   "id": "recraft/recraft-v4-pro-vector",
+   "name": "Recraft V4 Pro Vector",
+   "release_date": "2026-02-17",
+   "open_weights": false
+  },
+  "recraft/recraft-v4-styles": {
+   "id": "recraft/recraft-v4-styles",
+   "name": "Recraft V4 Styles",
+   "release_date": "2026-08-26",
+   "open_weights": false
+  },
+  "recraft/recraft-v4-styles-pro": {
+   "id": "recraft/recraft-v4-styles-pro",
+   "name": "Recraft V4 Styles Pro",
+   "release_date": "2026-08-26",
+   "open_weights": false
+  },
+  "recraft/recraft-v4-styles-vector": {
+   "id": "recraft/recraft-v4-styles-vector",
+   "name": "Recraft V4 Styles Vector",
+   "release_date": "2026-08-26",
+   "open_weights": false
+  },
+  "recraft/recraft-v4-styles-pro-vector": {
+   "id": "recraft/recraft-v4-styles-pro-vector",
+   "name": "Recraft V4 Styles Pro Vector",
+   "release_date": "2026-08-26",
+   "open_weights": false
+  },
+  "recraft/recraft-v3-vector": {
+   "id": "recraft/recraft-v3-vector",
+   "name": "Recraft V3 SVG",
+   "release_date": "2024-10-30",
+   "open_weights": false
+  },
+  "recraft/recraft-v2-vector": {
+   "id": "recraft/recraft-v2-vector",
+   "name": "Recraft 20B SVG",
+   "release_date": "2024-03-13",
+   "open_weights": false
+  },
+  "recraft/recraft-creative-upscale": {
+   "id": "recraft/recraft-creative-upscale",
+   "name": "Recraft Creative Upscale",
+   "release_date": "2024-05-20",
+   "open_weights": false
+  },
+  "recraft/recraft-crisp-upscale": {
+   "id": "recraft/recraft-crisp-upscale",
+   "name": "Recraft Crisp Upscale",
+   "release_date": "2024-05-20",
+   "open_weights": false
+  },
+  "kuaishou/kling-image-v3.0-omni": {
+   "id": "kuaishou/kling-image-v3.0-omni",
+   "name": "Kling IMAGE 3.0 Omni",
+   "release_date": "2026-02-05",
+   "open_weights": false
+  },
+  "kuaishou/kling-image-o1": {
+   "id": "kuaishou/kling-image-o1",
+   "name": "Kling IMAGE O1",
+   "release_date": "2025-12-15",
+   "open_weights": false
+  },
+  "kuaishou/kling-v3.0-omni": {
+   "id": "kuaishou/kling-v3.0-omni",
+   "name": "Kling VIDEO 3.0 Omni",
+   "release_date": "2026-02-05",
+   "open_weights": false
+  },
+  "kuaishou/kling-video-o1": {
+   "id": "kuaishou/kling-video-o1",
+   "name": "Kling VIDEO O1",
+   "release_date": "2025-12-01",
+   "open_weights": false
+  },
+  "elevenlabs/eleven_v3_conversational": {
+   "id": "elevenlabs/eleven_v3_conversational",
+   "name": "Eleven v3 Conversational",
+   "release_date": "2026-02-09",
+   "open_weights": false
+  },
+  "elevenlabs/eleven_turbo_v2_5": {
+   "id": "elevenlabs/eleven_turbo_v2_5",
+   "name": "Eleven Turbo v2.5",
+   "release_date": "2024-07-19",
+   "open_weights": false
+  },
+  "elevenlabs/eleven_turbo_v2": {
+   "id": "elevenlabs/eleven_turbo_v2",
+   "name": "Eleven Turbo v2",
+   "release_date": "2023-11-09",
+   "open_weights": false
+  },
+  "voyageai/voyage-multimodal-3.5": {
+   "id": "voyageai/voyage-multimodal-3.5",
+   "name": "voyage-multimodal-3.5",
+   "release_date": "2026-01-15",
+   "open_weights": false
   },
   "google/gemini-embedding-2-preview": {
    "id": "google/gemini-embedding-2-preview",
