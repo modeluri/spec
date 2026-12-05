@@ -258,6 +258,15 @@
       "evidence": "https://huggingface.co/CohereLabs/aya-vision-8b"
     },
     {
+      "id": "cohere/cohere-transcribe-arabic-07-2026",
+      "publisher": "cohere",
+      "name": "Cohere Transcribe Arabic",
+      "reason": "slot-collision",
+      "conflicts_with": "model:cohere/transcribe/core-open",
+      "detail": "Arabic-dialect fine-tune of Cohere Transcribe collides on the general model's open `transcribe/core` slot; language is not a URI axis.",
+      "evidence": "https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026"
+    },
+    {
       "id": "cohere/command-a-reasoning-08-2025",
       "publisher": "cohere",
       "name": "Command A Reasoning",
@@ -289,6 +298,33 @@
       "conflicts_with": "model:cohere/text/nano-weights/7b:2412",
       "detail": "Regional Arabic-specialized Command R7B edition colliding on the same model:cohere/text/nano-weights/7b slot as command-r7b-12-2024.",
       "evidence": "https://huggingface.co/CohereLabs/c4ai-command-r7b-arabic-02-2025"
+    },
+    {
+      "id": "cohere/embed-english-light-v3.0",
+      "publisher": "cohere",
+      "name": "Embed English Light 3",
+      "reason": "slot-collision",
+      "conflicts_with": "model:cohere/embed/light",
+      "detail": "English-only sibling of the multilingual v3.0 release collides on the same Cohere `embed/light` slot; the language split is not a URI axis.",
+      "evidence": "https://docs.cohere.com/docs/cohere-embed"
+    },
+    {
+      "id": "cohere/embed-english-v3.0",
+      "publisher": "cohere",
+      "name": "Embed English 3",
+      "reason": "slot-collision",
+      "conflicts_with": "model:cohere/embed/core",
+      "detail": "English-only sibling of the multilingual v3.0 release collides on the same Cohere `embed/core` slot; the language split is not a URI axis.",
+      "evidence": "https://docs.cohere.com/docs/cohere-embed"
+    },
+    {
+      "id": "cohere/rerank-english-v3.0",
+      "publisher": "cohere",
+      "name": "Rerank English 3",
+      "reason": "slot-collision",
+      "conflicts_with": "model:cohere/rerank/core",
+      "detail": "English-only sibling of the multilingual v3.0 release collides on the same Cohere `rerank/core` slot; the language split is not a URI axis.",
+      "evidence": "https://docs.cohere.com/docs/rerank"
     },
     {
       "id": "cohere/tiny-aya-earth",

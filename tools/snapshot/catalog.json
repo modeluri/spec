@@ -2153,6 +2153,31 @@
      "id": "codestral-embed",
      "name": "Codestral Embed",
      "canonical_model_id": "mistral/codestral-embed-2505"
+    },
+    "voxtral-small-transcribe-3-0": {
+     "id": "voxtral-small-transcribe-3-0",
+     "name": "Voxtral Small Transcribe 3",
+     "canonical_model_id": "mistral/voxtral-small-transcribe-3-0"
+    },
+    "voxtral-mini-transcribe-3-0": {
+     "id": "voxtral-mini-transcribe-3-0",
+     "name": "Voxtral Mini Transcribe 3",
+     "canonical_model_id": "mistral/voxtral-mini-transcribe-3-0"
+    },
+    "voxtral-mini-transcribe-realtime-3-0": {
+     "id": "voxtral-mini-transcribe-realtime-3-0",
+     "name": "Voxtral Mini Transcribe Realtime 3",
+     "canonical_model_id": "mistral/voxtral-mini-transcribe-realtime-3-0"
+    },
+    "voxtral-mini-transcribe-realtime-2602": {
+     "id": "voxtral-mini-transcribe-realtime-2602",
+     "name": "Voxtral Mini Transcribe Realtime",
+     "canonical_model_id": "mistral/voxtral-mini-transcribe-realtime-2602"
+    },
+    "voxtral-mini-tts-3-0": {
+     "id": "voxtral-mini-tts-3-0",
+     "name": "Voxtral TTS 3",
+     "canonical_model_id": "mistral/voxtral-mini-tts-3-0"
     }
    }
   },
@@ -139757,6 +139782,86 @@
       "output": 0.15
      },
      "canonical_model_id": "cohere/command-r7b-arabic-02-2025"
+    },
+    "embed-v5.0-pro": {
+     "id": "embed-v5.0-pro",
+     "name": "Embed 5 Pro",
+     "canonical_model_id": "cohere/embed-v5.0-pro"
+    },
+    "embed-v5.0-fast": {
+     "id": "embed-v5.0-fast",
+     "name": "Embed 5 Fast",
+     "canonical_model_id": "cohere/embed-v5.0-fast"
+    },
+    "embed-v4.0": {
+     "id": "embed-v4.0",
+     "name": "Embed 4",
+     "canonical_model_id": "cohere/embed-v4.0"
+    },
+    "embed-multilingual-v3.0": {
+     "id": "embed-multilingual-v3.0",
+     "name": "Embed Multilingual 3",
+     "canonical_model_id": "cohere/embed-multilingual-v3.0"
+    },
+    "embed-multilingual-light-v3.0": {
+     "id": "embed-multilingual-light-v3.0",
+     "name": "Embed Multilingual Light 3",
+     "canonical_model_id": "cohere/embed-multilingual-light-v3.0"
+    },
+    "rerank-v5.0-pro": {
+     "id": "rerank-v5.0-pro",
+     "name": "Rerank 5 Pro",
+     "canonical_model_id": "cohere/rerank-v5.0-pro"
+    },
+    "rerank-v5.0-fast": {
+     "id": "rerank-v5.0-fast",
+     "name": "Rerank 5 Fast",
+     "canonical_model_id": "cohere/rerank-v5.0-fast"
+    },
+    "rerank-v4.0-pro": {
+     "id": "rerank-v4.0-pro",
+     "name": "Rerank 4 Pro",
+     "canonical_model_id": "cohere/rerank-v4.0-pro"
+    },
+    "rerank-v4.0-fast": {
+     "id": "rerank-v4.0-fast",
+     "name": "Rerank 4 Fast",
+     "canonical_model_id": "cohere/rerank-v4.0-fast"
+    },
+    "rerank-v3.5": {
+     "id": "rerank-v3.5",
+     "name": "Rerank 3.5",
+     "canonical_model_id": "cohere/rerank-v3.5"
+    },
+    "rerank-multilingual-v3.0": {
+     "id": "rerank-multilingual-v3.0",
+     "name": "Rerank Multilingual 3",
+     "canonical_model_id": "cohere/rerank-multilingual-v3.0"
+    },
+    "cohere-transcribe-03-2026": {
+     "id": "cohere-transcribe-03-2026",
+     "name": "Cohere Transcribe",
+     "canonical_model_id": "cohere/cohere-transcribe-03-2026"
+    },
+    "embed-english-v3.0": {
+     "id": "embed-english-v3.0",
+     "name": "Embed English 3",
+     "canonical_model_id": "cohere/embed-english-v3.0"
+    },
+    "embed-english-light-v3.0": {
+     "id": "embed-english-light-v3.0",
+     "name": "Embed English Light 3",
+     "canonical_model_id": "cohere/embed-english-light-v3.0"
+    },
+    "rerank-english-v3.0": {
+     "id": "rerank-english-v3.0",
+     "name": "Rerank English 3",
+     "canonical_model_id": "cohere/rerank-english-v3.0"
+    },
+    "cohere-transcribe-arabic-07-2026": {
+     "id": "cohere-transcribe-arabic-07-2026",
+     "name": "Cohere Transcribe Arabic",
+     "canonical_model_id": "cohere/cohere-transcribe-arabic-07-2026"
     }
    }
   },
@@ -225188,10 +225293,140 @@
      "name": "Nemotron 3.5 Rerank 8B (free)",
      "canonical_model_id": "nvidia/nemotron-3.5-rerank-8b"
     },
+    "cohere/embed-5-pro": {
+     "id": "cohere/embed-5-pro",
+     "name": "Embed 5 Pro",
+     "canonical_model_id": "cohere/embed-v5.0-pro"
+    },
+    "cohere/embed-5-fast": {
+     "id": "cohere/embed-5-fast",
+     "name": "Embed 5 Fast",
+     "canonical_model_id": "cohere/embed-v5.0-fast"
+    },
+    "cohere/embed-v4": {
+     "id": "cohere/embed-v4",
+     "name": "Embed v4",
+     "canonical_model_id": "cohere/embed-v4.0"
+    },
+    "cohere/embed-multilingual-v3.0": {
+     "id": "cohere/embed-multilingual-v3.0",
+     "name": "Embed Multilingual 3",
+     "canonical_model_id": "cohere/embed-multilingual-v3.0"
+    },
+    "cohere/rerank-5-pro": {
+     "id": "cohere/rerank-5-pro",
+     "name": "Rerank 5 Pro",
+     "canonical_model_id": "cohere/rerank-v5.0-pro"
+    },
+    "cohere/rerank-5-fast": {
+     "id": "cohere/rerank-5-fast",
+     "name": "Rerank 5 Fast",
+     "canonical_model_id": "cohere/rerank-v5.0-fast"
+    },
+    "cohere/rerank-4-pro": {
+     "id": "cohere/rerank-4-pro",
+     "name": "Rerank 4 Pro",
+     "canonical_model_id": "cohere/rerank-v4.0-pro"
+    },
+    "cohere/rerank-4-fast": {
+     "id": "cohere/rerank-4-fast",
+     "name": "Rerank 4 Fast",
+     "canonical_model_id": "cohere/rerank-v4.0-fast"
+    },
+    "cohere/rerank-v3.5": {
+     "id": "cohere/rerank-v3.5",
+     "name": "Rerank 3.5",
+     "canonical_model_id": "cohere/rerank-v3.5"
+    },
+    "microsoft/mai-image-2.7": {
+     "id": "microsoft/mai-image-2.7",
+     "name": "MAI-Image-2.7",
+     "canonical_model_id": "microsoft/mai-image-2.7"
+    },
+    "microsoft/mai-image-2.7-flash": {
+     "id": "microsoft/mai-image-2.7-flash",
+     "name": "MAI-Image-2.7-Flash",
+     "canonical_model_id": "microsoft/mai-image-2.7-flash"
+    },
+    "microsoft/mai-image-2.6": {
+     "id": "microsoft/mai-image-2.6",
+     "name": "MAI-Image-2.6",
+     "canonical_model_id": "microsoft/mai-image-2.6"
+    },
+    "microsoft/mai-image-2.6-flash": {
+     "id": "microsoft/mai-image-2.6-flash",
+     "name": "MAI-Image-2.6-Flash",
+     "canonical_model_id": "microsoft/mai-image-2.6-flash"
+    },
+    "microsoft/mai-voice-2.1": {
+     "id": "microsoft/mai-voice-2.1",
+     "name": "MAI-Voice-2.1",
+     "canonical_model_id": "microsoft/mai-voice-2.1"
+    },
+    "microsoft/mai-voice-2.1-flash": {
+     "id": "microsoft/mai-voice-2.1-flash",
+     "name": "MAI-Voice-2.1-Flash",
+     "canonical_model_id": "microsoft/mai-voice-2.1-flash"
+    },
+    "microsoft/mai-voice-2": {
+     "id": "microsoft/mai-voice-2",
+     "name": "MAI-Voice-2",
+     "canonical_model_id": "microsoft/mai-voice-2"
+    },
+    "microsoft/mai-voice-2-flash": {
+     "id": "microsoft/mai-voice-2-flash",
+     "name": "MAI-Voice-2-Flash",
+     "canonical_model_id": "microsoft/mai-voice-2-flash"
+    },
+    "microsoft/mai-transcribe-2.5": {
+     "id": "microsoft/mai-transcribe-2.5",
+     "name": "MAI-Transcribe-2.5",
+     "canonical_model_id": "microsoft/mai-transcribe-2.5"
+    },
+    "microsoft/mai-transcribe-2": {
+     "id": "microsoft/mai-transcribe-2",
+     "name": "MAI-Transcribe-2",
+     "canonical_model_id": "microsoft/mai-transcribe-2"
+    },
+    "microsoft/mai-transcribe-1.5": {
+     "id": "microsoft/mai-transcribe-1.5",
+     "name": "MAI-Transcribe-1.5",
+     "canonical_model_id": "microsoft/mai-transcribe-1.5"
+    },
+    "mistralai/voxtral-small-transcribe-3-0": {
+     "id": "mistralai/voxtral-small-transcribe-3-0",
+     "name": "Voxtral Small Transcribe 3",
+     "canonical_model_id": "mistral/voxtral-small-transcribe-3-0"
+    },
+    "mistralai/voxtral-mini-transcribe-3-0": {
+     "id": "mistralai/voxtral-mini-transcribe-3-0",
+     "name": "Voxtral Mini Transcribe 3",
+     "canonical_model_id": "mistral/voxtral-mini-transcribe-3-0"
+    },
+    "mistralai/voxtral-mini-transcribe": {
+     "id": "mistralai/voxtral-mini-transcribe",
+     "name": "Voxtral Mini Transcribe",
+     "canonical_model_id": "mistral/voxtral-mini-2602"
+    },
+    "mistralai/voxtral-mini-tts-3-0": {
+     "id": "mistralai/voxtral-mini-tts-3-0",
+     "name": "Voxtral TTS 3",
+     "canonical_model_id": "mistral/voxtral-mini-tts-3-0"
+    },
+    "mistralai/voxtral-mini-tts-2603": {
+     "id": "mistralai/voxtral-mini-tts-2603",
+     "name": "Voxtral Mini TTS",
+     "canonical_model_id": "mistral/voxtral-mini-tts-2603"
+    },
     "google/chirp-3": {
      "id": "google/chirp-3",
      "name": "Chirp 3",
      "canonical_model_id": "google/chirp-3"
+    },
+    "cohere/embed-english-v3.0": {
+     "id": "cohere/embed-english-v3.0",
+     "name": "Embed English 3",
+     "canonical_model_id": "cohere/embed-english-v3.0"
     },
     "google/gemini-embedding-2-preview": {
      "id": "google/gemini-embedding-2-preview",
@@ -235601,6 +235836,31 @@
       "cache_write": 12.5
      },
      "canonical_model_id": "anthropic/claude-fable-5"
+    },
+    "cohere.embed-v4:0": {
+     "id": "cohere.embed-v4:0",
+     "name": "Embed 4",
+     "canonical_model_id": "cohere/embed-v4.0"
+    },
+    "eu.cohere.embed-v4:0": {
+     "id": "eu.cohere.embed-v4:0",
+     "name": "Embed 4",
+     "canonical_model_id": "cohere/embed-v4.0"
+    },
+    "us.cohere.embed-v4:0": {
+     "id": "us.cohere.embed-v4:0",
+     "name": "Embed 4",
+     "canonical_model_id": "cohere/embed-v4.0"
+    },
+    "cohere.embed-multilingual-v3": {
+     "id": "cohere.embed-multilingual-v3",
+     "name": "Embed Multilingual 3",
+     "canonical_model_id": "cohere/embed-multilingual-v3.0"
+    },
+    "cohere.embed-english-v3": {
+     "id": "cohere.embed-english-v3",
+     "name": "Embed English 3",
+     "canonical_model_id": "cohere/embed-english-v3.0"
     }
    }
   },
@@ -292641,6 +292901,16 @@
      "name": "Codestral Embed",
      "canonical_model_id": "mistral/codestral-embed-2505"
     },
+    "cohere-embed-v5-pro": {
+     "id": "cohere-embed-v5-pro",
+     "name": "Embed 5 Pro",
+     "canonical_model_id": "cohere/embed-v5.0-pro"
+    },
+    "cohere-embed-v5-fast": {
+     "id": "cohere-embed-v5-fast",
+     "name": "Embed 5 Fast",
+     "canonical_model_id": "cohere/embed-v5.0-fast"
+    },
     "gemini-omni-1.2-flash": {
      "id": "gemini-omni-1.2-flash",
      "name": "Gemini Omni 1.2 Flash",
@@ -349672,6 +349942,31 @@
       }
      },
      "canonical_model_id": "openai/gpt-5.5"
+    },
+    "cohere-embed-v5-pro": {
+     "id": "cohere-embed-v5-pro",
+     "name": "Embed 5 Pro",
+     "canonical_model_id": "cohere/embed-v5.0-pro"
+    },
+    "cohere-embed-v5-fast": {
+     "id": "cohere-embed-v5-fast",
+     "name": "Embed 5 Fast",
+     "canonical_model_id": "cohere/embed-v5.0-fast"
+    },
+    "microsoft-decision-1.1": {
+     "id": "microsoft-decision-1.1",
+     "name": "Microsoft-Decision-1.1",
+     "canonical_model_id": "microsoft/microsoft-decision-1.1"
+    },
+    "mai-image-2.6": {
+     "id": "mai-image-2.6",
+     "name": "MAI-Image-2.6",
+     "canonical_model_id": "microsoft/mai-image-2.6"
+    },
+    "mai-image-2.6-flash": {
+     "id": "mai-image-2.6-flash",
+     "name": "MAI-Image-2.6-Flash",
+     "canonical_model_id": "microsoft/mai-image-2.6-flash"
     }
    }
   },
@@ -475750,6 +476045,198 @@
    "release_date": "2026-10-20",
    "open_weights": true
   },
+  "cohere/embed-v5.0-pro": {
+   "id": "cohere/embed-v5.0-pro",
+   "name": "Embed 5 Pro",
+   "release_date": "2026-09-30",
+   "open_weights": false
+  },
+  "cohere/embed-v5.0-fast": {
+   "id": "cohere/embed-v5.0-fast",
+   "name": "Embed 5 Fast",
+   "release_date": "2026-09-30",
+   "open_weights": false
+  },
+  "cohere/embed-v4.0": {
+   "id": "cohere/embed-v4.0",
+   "name": "Embed 4",
+   "release_date": "2025-04-15",
+   "open_weights": false
+  },
+  "cohere/embed-multilingual-v3.0": {
+   "id": "cohere/embed-multilingual-v3.0",
+   "name": "Embed Multilingual 3",
+   "release_date": "2023-11-02",
+   "open_weights": false
+  },
+  "cohere/embed-multilingual-light-v3.0": {
+   "id": "cohere/embed-multilingual-light-v3.0",
+   "name": "Embed Multilingual Light 3",
+   "release_date": "2023-11-02",
+   "open_weights": false
+  },
+  "cohere/rerank-v5.0-pro": {
+   "id": "cohere/rerank-v5.0-pro",
+   "name": "Rerank 5 Pro",
+   "release_date": "2026-10-21",
+   "open_weights": false
+  },
+  "cohere/rerank-v5.0-fast": {
+   "id": "cohere/rerank-v5.0-fast",
+   "name": "Rerank 5 Fast",
+   "release_date": "2026-10-21",
+   "open_weights": false
+  },
+  "cohere/rerank-v4.0-pro": {
+   "id": "cohere/rerank-v4.0-pro",
+   "name": "Rerank 4 Pro",
+   "release_date": "2025-12-11",
+   "open_weights": false
+  },
+  "cohere/rerank-v4.0-fast": {
+   "id": "cohere/rerank-v4.0-fast",
+   "name": "Rerank 4 Fast",
+   "release_date": "2025-12-11",
+   "open_weights": false
+  },
+  "cohere/rerank-v3.5": {
+   "id": "cohere/rerank-v3.5",
+   "name": "Rerank 3.5",
+   "release_date": "2024-12-02",
+   "open_weights": false
+  },
+  "cohere/rerank-multilingual-v3.0": {
+   "id": "cohere/rerank-multilingual-v3.0",
+   "name": "Rerank Multilingual 3",
+   "release_date": "2024-04-11",
+   "open_weights": false
+  },
+  "cohere/cohere-transcribe-03-2026": {
+   "id": "cohere/cohere-transcribe-03-2026",
+   "name": "Cohere Transcribe",
+   "release_date": "2026-03-26",
+   "open_weights": true
+  },
+  "microsoft/microsoft-decision-1.1": {
+   "id": "microsoft/microsoft-decision-1.1",
+   "name": "Decision-1.1",
+   "release_date": "2026-11-17",
+   "open_weights": false
+  },
+  "microsoft/microsoft-decision-1": {
+   "id": "microsoft/microsoft-decision-1",
+   "name": "Decision-1",
+   "release_date": "2026-10-09",
+   "open_weights": false
+  },
+  "microsoft/mai-image-2.7": {
+   "id": "microsoft/mai-image-2.7",
+   "name": "MAI-Image-2.7",
+   "release_date": "2026-11-17",
+   "open_weights": false
+  },
+  "microsoft/mai-image-2.7-flash": {
+   "id": "microsoft/mai-image-2.7-flash",
+   "name": "MAI-Image-2.7-Flash",
+   "release_date": "2026-11-17",
+   "open_weights": false
+  },
+  "microsoft/mai-image-2.6": {
+   "id": "microsoft/mai-image-2.6",
+   "name": "MAI-Image-2.6",
+   "release_date": "2026-08-14",
+   "open_weights": false
+  },
+  "microsoft/mai-image-2.6-flash": {
+   "id": "microsoft/mai-image-2.6-flash",
+   "name": "MAI-Image-2.6-Flash",
+   "release_date": "2026-09-04",
+   "open_weights": false
+  },
+  "microsoft/mai-voice-2.1": {
+   "id": "microsoft/mai-voice-2.1",
+   "name": "MAI-Voice-2.1",
+   "release_date": "2026-10-01",
+   "open_weights": false
+  },
+  "microsoft/mai-voice-2.1-flash": {
+   "id": "microsoft/mai-voice-2.1-flash",
+   "name": "MAI-Voice-2.1-Flash",
+   "release_date": "2026-10-01",
+   "open_weights": false
+  },
+  "microsoft/mai-voice-2": {
+   "id": "microsoft/mai-voice-2",
+   "name": "MAI-Voice-2",
+   "release_date": "2026-06-02",
+   "open_weights": false
+  },
+  "microsoft/mai-voice-2-flash": {
+   "id": "microsoft/mai-voice-2-flash",
+   "name": "MAI-Voice-2-Flash",
+   "release_date": "2026-07-23",
+   "open_weights": false
+  },
+  "microsoft/mai-transcribe-2.5": {
+   "id": "microsoft/mai-transcribe-2.5",
+   "name": "MAI-Transcribe-2.5",
+   "release_date": "2026-12-03",
+   "open_weights": false
+  },
+  "microsoft/mai-transcribe-2": {
+   "id": "microsoft/mai-transcribe-2",
+   "name": "MAI-Transcribe-2",
+   "release_date": "2026-09-03",
+   "open_weights": false
+  },
+  "microsoft/mai-transcribe-1.5": {
+   "id": "microsoft/mai-transcribe-1.5",
+   "name": "MAI-Transcribe-1.5",
+   "release_date": "2026-06-02",
+   "open_weights": false
+  },
+  "mistral/voxtral-small-transcribe-3-0": {
+   "id": "mistral/voxtral-small-transcribe-3-0",
+   "name": "Voxtral Small Transcribe 3",
+   "release_date": "2026-10-20",
+   "open_weights": false
+  },
+  "mistral/voxtral-mini-transcribe-3-0": {
+   "id": "mistral/voxtral-mini-transcribe-3-0",
+   "name": "Voxtral Mini Transcribe 3",
+   "release_date": "2026-10-20",
+   "open_weights": false
+  },
+  "mistral/voxtral-mini-2602": {
+   "id": "mistral/voxtral-mini-2602",
+   "name": "Voxtral Mini Transcribe",
+   "release_date": "2026-02-04",
+   "open_weights": false
+  },
+  "mistral/voxtral-mini-transcribe-realtime-3-0": {
+   "id": "mistral/voxtral-mini-transcribe-realtime-3-0",
+   "name": "Voxtral Mini Transcribe Realtime 3",
+   "release_date": "2026-10-20",
+   "open_weights": false
+  },
+  "mistral/voxtral-mini-transcribe-realtime-2602": {
+   "id": "mistral/voxtral-mini-transcribe-realtime-2602",
+   "name": "Voxtral Mini Transcribe Realtime",
+   "release_date": "2026-02-04",
+   "open_weights": true
+  },
+  "mistral/voxtral-mini-tts-3-0": {
+   "id": "mistral/voxtral-mini-tts-3-0",
+   "name": "Voxtral TTS 3",
+   "release_date": "2026-10-20",
+   "open_weights": false
+  },
+  "mistral/voxtral-mini-tts-2603": {
+   "id": "mistral/voxtral-mini-tts-2603",
+   "name": "Voxtral Mini TTS",
+   "release_date": "2026-03-23",
+   "open_weights": true
+  },
   "google/gemini-3.8-live-extended-thinking": {
    "id": "google/gemini-3.8-live-extended-thinking",
    "name": "Gemini 3.8 Live Extended Thinking",
@@ -475845,6 +476332,30 @@
    "name": "FLUX.1 Kontext [max]",
    "release_date": "2025-05-29",
    "open_weights": false
+  },
+  "cohere/embed-english-v3.0": {
+   "id": "cohere/embed-english-v3.0",
+   "name": "Embed English 3",
+   "release_date": "2023-11-02",
+   "open_weights": false
+  },
+  "cohere/embed-english-light-v3.0": {
+   "id": "cohere/embed-english-light-v3.0",
+   "name": "Embed English Light 3",
+   "release_date": "2023-11-02",
+   "open_weights": false
+  },
+  "cohere/rerank-english-v3.0": {
+   "id": "cohere/rerank-english-v3.0",
+   "name": "Rerank English 3",
+   "release_date": "2024-04-11",
+   "open_weights": false
+  },
+  "cohere/cohere-transcribe-arabic-07-2026": {
+   "id": "cohere/cohere-transcribe-arabic-07-2026",
+   "name": "Cohere Transcribe Arabic",
+   "release_date": "2026-07-07",
+   "open_weights": true
   },
   "google/gemini-embedding-2-preview": {
    "id": "google/gemini-embedding-2-preview",

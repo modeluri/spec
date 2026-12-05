@@ -4391,6 +4391,262 @@ export const CLASSIFICATION = [
     "evidence": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-8B-BF16",
     "current": true
   },
+  {
+    "id": "cohere/embed-v5.0-pro",
+    "uri": "model:cohere/embed/core:5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.cohere.com/docs/cohere-embed",
+    "current": true
+  },
+  {
+    "id": "cohere/embed-v5.0-fast",
+    "uri": "model:cohere/embed/light:5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.cohere.com/docs/cohere-embed",
+    "current": true
+  },
+  {
+    "id": "cohere/embed-v4.0",
+    "uri": "model:cohere/embed/core:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.cohere.com/docs/cohere-embed",
+    "current": false
+  },
+  {
+    "id": "cohere/embed-multilingual-v3.0",
+    "uri": "model:cohere/embed/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.cohere.com/docs/cohere-embed",
+    "current": false
+  },
+  {
+    "id": "cohere/embed-multilingual-light-v3.0",
+    "uri": "model:cohere/embed/light:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.cohere.com/docs/cohere-embed",
+    "current": false
+  },
+  {
+    "id": "cohere/rerank-v5.0-pro",
+    "uri": "model:cohere/rerank/core:5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.cohere.com/docs/rerank",
+    "current": true
+  },
+  {
+    "id": "cohere/rerank-v5.0-fast",
+    "uri": "model:cohere/rerank/light:5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.cohere.com/docs/rerank",
+    "current": true
+  },
+  {
+    "id": "cohere/rerank-v4.0-pro",
+    "uri": "model:cohere/rerank/core:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.cohere.com/docs/rerank",
+    "current": false
+  },
+  {
+    "id": "cohere/rerank-v4.0-fast",
+    "uri": "model:cohere/rerank/light:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.cohere.com/docs/rerank",
+    "current": false
+  },
+  {
+    "id": "cohere/rerank-v3.5",
+    "uri": "model:cohere/rerank/core:3.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.cohere.com/docs/rerank",
+    "current": false
+  },
+  {
+    "id": "cohere/rerank-multilingual-v3.0",
+    "uri": "model:cohere/rerank/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.cohere.com/docs/rerank",
+    "current": false
+  },
+  {
+    "id": "cohere/cohere-transcribe-03-2026",
+    "uri": "model:cohere/transcribe/core-open:2603",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026",
+    "current": true
+  },
+  {
+    "id": "microsoft/microsoft-decision-1.1",
+    "uri": "model:microsoft/decision/core:1.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://commandline.microsoft.com/microsoft-decision-model-ga/",
+    "current": true
+  },
+  {
+    "id": "microsoft/microsoft-decision-1",
+    "uri": "model:microsoft/decision/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://commandline.microsoft.com/microsoft-decision-model-ga/",
+    "current": false
+  },
+  {
+    "id": "microsoft/mai-image-2.7",
+    "uri": "model:microsoft/image/core:2.7",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image",
+    "current": true
+  },
+  {
+    "id": "microsoft/mai-image-2.7-flash",
+    "uri": "model:microsoft/image/light:2.7",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image",
+    "current": true
+  },
+  {
+    "id": "microsoft/mai-image-2.6",
+    "uri": "model:microsoft/image/core:2.6",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image",
+    "current": false
+  },
+  {
+    "id": "microsoft/mai-image-2.6-flash",
+    "uri": "model:microsoft/image/light:2.6",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image",
+    "current": false
+  },
+  {
+    "id": "microsoft/mai-voice-2.1",
+    "uri": "model:microsoft/tts/core:2.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://microsoft.ai/news/our-first-streaming-transcription-model/",
+    "current": true
+  },
+  {
+    "id": "microsoft/mai-voice-2.1-flash",
+    "uri": "model:microsoft/tts/light:2.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://microsoft.ai/news/our-first-streaming-transcription-model/",
+    "current": true
+  },
+  {
+    "id": "microsoft/mai-voice-2",
+    "uri": "model:microsoft/tts/core:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://microsoft.ai/news/mai-voice-2/",
+    "current": false
+  },
+  {
+    "id": "microsoft/mai-voice-2-flash",
+    "uri": "model:microsoft/tts/light:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://microsoft.ai/news/introducing-mai-image-2-5-pro-and-mai-voice-2-flash/",
+    "current": false
+  },
+  {
+    "id": "microsoft/mai-transcribe-2.5",
+    "uri": "model:microsoft/transcribe/core:2.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "current": true
+  },
+  {
+    "id": "microsoft/mai-transcribe-2",
+    "uri": "model:microsoft/transcribe/core:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "current": false
+  },
+  {
+    "id": "microsoft/mai-transcribe-1.5",
+    "uri": "model:microsoft/transcribe/core:1.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://microsoft.ai/news/mai-transcribe-1-5more-accurate-context-aware-and-built-for-production/",
+    "current": false
+  },
+  {
+    "id": "mistral/voxtral-small-transcribe-3-0",
+    "uri": "model:mistral/transcribe/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.mistral.ai/resources/release-notes/2026-10-20-voxtral-3-audio-family-release",
+    "current": true
+  },
+  {
+    "id": "mistral/voxtral-mini-transcribe-3-0",
+    "uri": "model:mistral/transcribe/light:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.mistral.ai/resources/release-notes/2026-10-20-voxtral-3-audio-family-release",
+    "current": true
+  },
+  {
+    "id": "mistral/voxtral-mini-2602",
+    "uri": "model:mistral/transcribe/light:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.mistral.ai/models/voxtral-mini-transcribe-26-02",
+    "current": false
+  },
+  {
+    "id": "mistral/voxtral-mini-transcribe-realtime-3-0",
+    "uri": "model:mistral/transcribe/light-rt:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.mistral.ai/resources/release-notes/2026-10-20-voxtral-3-audio-family-release",
+    "current": true
+  },
+  {
+    "id": "mistral/voxtral-mini-transcribe-realtime-2602",
+    "uri": "model:mistral/transcribe/light-rt-open:2",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602",
+    "current": true
+  },
+  {
+    "id": "mistral/voxtral-mini-tts-3-0",
+    "uri": "model:mistral/tts/light:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.mistral.ai/resources/release-notes/2026-10-20-voxtral-3-audio-family-release",
+    "current": true
+  },
+  {
+    "id": "mistral/voxtral-mini-tts-2603",
+    "uri": "model:mistral/tts/light-weights:26.03",
+    "license": "CC-BY-NC-4.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603",
+    "current": true
+  },
 ];
 
 export const INCOMPATIBLE = [
@@ -5526,6 +5782,42 @@ export const INCOMPATIBLE = [
     "conflicts_with": "model:black-forest-labs/image/core",
     "detail": "Parallel FLUX.1 Kontext in-context editing family collides on Black Forest Labs' closed `image` lineup held by FLUX.2 and FLUX 3.",
     "evidence": "https://bfl.ai/announcements/flux-1-kontext"
+  },
+  {
+    "id": "cohere/embed-english-v3.0",
+    "publisher": "cohere",
+    "name": "Embed English 3",
+    "reason": "slot-collision",
+    "conflicts_with": "model:cohere/embed/core",
+    "detail": "English-only sibling of the multilingual v3.0 release collides on the same Cohere `embed/core` slot; the language split is not a URI axis.",
+    "evidence": "https://docs.cohere.com/docs/cohere-embed"
+  },
+  {
+    "id": "cohere/embed-english-light-v3.0",
+    "publisher": "cohere",
+    "name": "Embed English Light 3",
+    "reason": "slot-collision",
+    "conflicts_with": "model:cohere/embed/light",
+    "detail": "English-only sibling of the multilingual v3.0 release collides on the same Cohere `embed/light` slot; the language split is not a URI axis.",
+    "evidence": "https://docs.cohere.com/docs/cohere-embed"
+  },
+  {
+    "id": "cohere/rerank-english-v3.0",
+    "publisher": "cohere",
+    "name": "Rerank English 3",
+    "reason": "slot-collision",
+    "conflicts_with": "model:cohere/rerank/core",
+    "detail": "English-only sibling of the multilingual v3.0 release collides on the same Cohere `rerank/core` slot; the language split is not a URI axis.",
+    "evidence": "https://docs.cohere.com/docs/rerank"
+  },
+  {
+    "id": "cohere/cohere-transcribe-arabic-07-2026",
+    "publisher": "cohere",
+    "name": "Cohere Transcribe Arabic",
+    "reason": "slot-collision",
+    "conflicts_with": "model:cohere/transcribe/core-open",
+    "detail": "Arabic-dialect fine-tune of Cohere Transcribe collides on the general model's open `transcribe/core` slot; language is not a URI axis.",
+    "evidence": "https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026"
   },
 ];
 

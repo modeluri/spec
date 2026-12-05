@@ -1694,6 +1694,60 @@
       "current": true
     },
     {
+      "uri": "model:cohere/rerank/core:5",
+      "native": {
+        "cohere": "rerank-v5.0-pro",
+        "openrouter": "cohere/rerank-5-pro",
+        "vercel": "cohere/rerank-v5-pro"
+      },
+      "released": "2026-10-21",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.cohere.com/docs/rerank",
+      "current": true
+    },
+    {
+      "uri": "model:cohere/rerank/light:5",
+      "native": {
+        "cohere": "rerank-v5.0-fast",
+        "openrouter": "cohere/rerank-5-fast",
+        "vercel": "cohere/rerank-v5-fast"
+      },
+      "released": "2026-10-21",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.cohere.com/docs/rerank",
+      "current": true
+    },
+    {
+      "uri": "model:cohere/embed/core:5",
+      "native": {
+        "cohere": "embed-v5.0-pro",
+        "azure": "cohere-embed-v5-pro",
+        "openrouter": "cohere/embed-5-pro",
+        "vercel": "cohere/embed-v5.0-pro"
+      },
+      "released": "2026-09-30",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.cohere.com/docs/cohere-embed",
+      "current": true
+    },
+    {
+      "uri": "model:cohere/embed/light:5",
+      "native": {
+        "cohere": "embed-v5.0-fast",
+        "azure": "cohere-embed-v5-fast",
+        "openrouter": "cohere/embed-5-fast",
+        "vercel": "cohere/embed-v5.0-fast"
+      },
+      "released": "2026-09-30",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.cohere.com/docs/cohere-embed",
+      "current": true
+    },
+    {
       "uri": "model:cohere/text/light-translate-weights:1.0",
       "native": {
         "cohere": "north-small-translate-1.0",
@@ -1731,6 +1785,17 @@
       "current": true
     },
     {
+      "uri": "model:cohere/transcribe/core-open:2603",
+      "native": {
+        "cohere": "cohere-transcribe-03-2026"
+      },
+      "released": "2026-03-26",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026",
+      "current": true
+    },
+    {
       "uri": "model:cohere/text/light-weights:1",
       "native": {
         "cohere": "tiny-aya-global",
@@ -1741,6 +1806,46 @@
       "tier_source": "registry",
       "evidence": "https://huggingface.co/CohereLabs/tiny-aya-global",
       "current": true
+    },
+    {
+      "uri": "model:cohere/rerank/core:4",
+      "native": {
+        "cohere": "rerank-v4.0-pro",
+        "openrouter": "cohere/rerank-4-pro",
+        "vercel": "cohere/rerank-v4-pro"
+      },
+      "released": "2025-12-11",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.cohere.com/docs/rerank",
+      "current": false
+    },
+    {
+      "uri": "model:cohere/rerank/light:4",
+      "native": {
+        "cohere": "rerank-v4.0-fast",
+        "openrouter": "cohere/rerank-4-fast",
+        "vercel": "cohere/rerank-v4-fast"
+      },
+      "released": "2025-12-11",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.cohere.com/docs/rerank",
+      "current": false
+    },
+    {
+      "uri": "model:cohere/embed/core:4",
+      "native": {
+        "cohere": "embed-v4.0",
+        "bedrock": "cohere.embed-v4:0",
+        "openrouter": "cohere/embed-v4",
+        "vercel": "cohere/embed-v4.0"
+      },
+      "released": "2025-04-15",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.cohere.com/docs/cohere-embed",
+      "current": false
     },
     {
       "uri": "model:cohere/text/ultra-weights:2503",
@@ -1766,6 +1871,19 @@
       "tier_source": "registry",
       "evidence": "https://huggingface.co/CohereLabs/c4ai-command-r7b-12-2024",
       "current": true
+    },
+    {
+      "uri": "model:cohere/rerank/core:3.5",
+      "native": {
+        "cohere": "rerank-v3.5",
+        "openrouter": "cohere/rerank-v3.5",
+        "vercel": "cohere/rerank-v3.5"
+      },
+      "released": "2024-12-02",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.cohere.com/docs/rerank",
+      "current": false
     },
     {
       "uri": "model:cohere/text/high-weights/32b:1",
@@ -1814,6 +1932,41 @@
       "license": "CC-BY-NC-4.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/CohereLabs/c4ai-command-r-plus-08-2024",
+      "current": false
+    },
+    {
+      "uri": "model:cohere/rerank/core:3",
+      "native": {
+        "cohere": "rerank-multilingual-v3.0"
+      },
+      "released": "2024-04-11",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.cohere.com/docs/rerank",
+      "current": false
+    },
+    {
+      "uri": "model:cohere/embed/core:3",
+      "native": {
+        "cohere": "embed-multilingual-v3.0",
+        "bedrock": "cohere.embed-multilingual-v3",
+        "openrouter": "cohere/embed-multilingual-v3.0"
+      },
+      "released": "2023-11-02",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.cohere.com/docs/cohere-embed",
+      "current": false
+    },
+    {
+      "uri": "model:cohere/embed/light:3",
+      "native": {
+        "cohere": "embed-multilingual-light-v3.0"
+      },
+      "released": "2023-11-02",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.cohere.com/docs/cohere-embed",
       "current": false
     },
     {
@@ -3401,6 +3554,52 @@
       "current": true
     },
     {
+      "uri": "model:microsoft/transcribe/core:2.5",
+      "native": {
+        "openrouter": "microsoft/mai-transcribe-2.5"
+      },
+      "released": "2026-12-03",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "current": true
+    },
+    {
+      "uri": "model:microsoft/decision/core:1.1",
+      "native": {
+        "azure": "microsoft-decision-1.1",
+        "openrouter": "microsoft/microsoft-decision-1.1",
+        "vercel": "microsoft/decision-1.1"
+      },
+      "released": "2026-11-17",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://commandline.microsoft.com/microsoft-decision-model-ga/",
+      "current": true
+    },
+    {
+      "uri": "model:microsoft/image/core:2.7",
+      "native": {
+        "openrouter": "microsoft/mai-image-2.7"
+      },
+      "released": "2026-11-17",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image",
+      "current": true
+    },
+    {
+      "uri": "model:microsoft/image/light:2.7",
+      "native": {
+        "openrouter": "microsoft/mai-image-2.7-flash"
+      },
+      "released": "2026-11-17",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image",
+      "current": true
+    },
+    {
       "uri": "model:microsoft/text/core-code:2",
       "native": {
         "githubcopilot": "mai-code-2"
@@ -3423,6 +3622,75 @@
       "current": true
     },
     {
+      "uri": "model:microsoft/decision/core:1",
+      "native": {
+        "openrouter": "microsoft/microsoft-decision-1",
+        "vercel": "microsoft/microsoft-decision-1"
+      },
+      "released": "2026-10-09",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://commandline.microsoft.com/microsoft-decision-model-ga/",
+      "current": false
+    },
+    {
+      "uri": "model:microsoft/tts/core:2.1",
+      "native": {
+        "openrouter": "microsoft/mai-voice-2.1"
+      },
+      "released": "2026-10-01",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://microsoft.ai/news/our-first-streaming-transcription-model/",
+      "current": true
+    },
+    {
+      "uri": "model:microsoft/tts/light:2.1",
+      "native": {
+        "openrouter": "microsoft/mai-voice-2.1-flash"
+      },
+      "released": "2026-10-01",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://microsoft.ai/news/our-first-streaming-transcription-model/",
+      "current": true
+    },
+    {
+      "uri": "model:microsoft/image/light:2.6",
+      "native": {
+        "azure": "mai-image-2.6-flash",
+        "openrouter": "microsoft/mai-image-2.6-flash"
+      },
+      "released": "2026-09-04",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image",
+      "current": false
+    },
+    {
+      "uri": "model:microsoft/transcribe/core:2",
+      "native": {
+        "openrouter": "microsoft/mai-transcribe-2"
+      },
+      "released": "2026-09-03",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "current": false
+    },
+    {
+      "uri": "model:microsoft/image/core:2.6",
+      "native": {
+        "azure": "mai-image-2.6",
+        "openrouter": "microsoft/mai-image-2.6"
+      },
+      "released": "2026-08-14",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/how-to/use-foundry-models-mai-image",
+      "current": false
+    },
+    {
       "uri": "model:microsoft/text/light-code:1.1",
       "native": {
         "githubcopilot": "mai-code-1.1-flash"
@@ -3431,6 +3699,39 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://microsoft.ai/news/mai-code-1-1-flash-br-better-faster-at-a-quarter-of-the-cost/",
+      "current": false
+    },
+    {
+      "uri": "model:microsoft/tts/light:2",
+      "native": {
+        "openrouter": "microsoft/mai-voice-2-flash"
+      },
+      "released": "2026-07-23",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://microsoft.ai/news/introducing-mai-image-2-5-pro-and-mai-voice-2-flash/",
+      "current": false
+    },
+    {
+      "uri": "model:microsoft/transcribe/core:1.5",
+      "native": {
+        "openrouter": "microsoft/mai-transcribe-1.5"
+      },
+      "released": "2026-06-02",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://microsoft.ai/news/mai-transcribe-1-5more-accurate-context-aware-and-built-for-production/",
+      "current": false
+    },
+    {
+      "uri": "model:microsoft/tts/core:2",
+      "native": {
+        "openrouter": "microsoft/mai-voice-2"
+      },
+      "released": "2026-06-02",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://microsoft.ai/news/mai-voice-2/",
       "current": false
     },
     {
@@ -3610,6 +3911,56 @@
       "current": true
     },
     {
+      "uri": "model:mistral/transcribe/core:3",
+      "native": {
+        "mistral": "voxtral-small-transcribe-3-0",
+        "openrouter": "mistralai/voxtral-small-transcribe-3-0",
+        "vercel": "mistral/voxtral-small-transcribe-3"
+      },
+      "released": "2026-10-20",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.mistral.ai/resources/release-notes/2026-10-20-voxtral-3-audio-family-release",
+      "current": true
+    },
+    {
+      "uri": "model:mistral/transcribe/light-rt:3",
+      "native": {
+        "mistral": "voxtral-mini-transcribe-realtime-3-0"
+      },
+      "released": "2026-10-20",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.mistral.ai/resources/release-notes/2026-10-20-voxtral-3-audio-family-release",
+      "current": true
+    },
+    {
+      "uri": "model:mistral/transcribe/light:3",
+      "native": {
+        "mistral": "voxtral-mini-transcribe-3-0",
+        "openrouter": "mistralai/voxtral-mini-transcribe-3-0",
+        "vercel": "mistral/voxtral-mini-transcribe-3"
+      },
+      "released": "2026-10-20",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.mistral.ai/resources/release-notes/2026-10-20-voxtral-3-audio-family-release",
+      "current": true
+    },
+    {
+      "uri": "model:mistral/tts/light:3",
+      "native": {
+        "mistral": "voxtral-mini-tts-3-0",
+        "openrouter": "mistralai/voxtral-mini-tts-3-0",
+        "vercel": "mistral/voxtral-mini-tts-3"
+      },
+      "released": "2026-10-20",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.mistral.ai/resources/release-notes/2026-10-20-voxtral-3-audio-family-release",
+      "current": true
+    },
+    {
       "uri": "model:mistral/text/ultra:4",
       "native": {
         "mistral": "mistral-large-4",
@@ -3638,6 +3989,17 @@
       "current": true
     },
     {
+      "uri": "model:mistral/tts/light-weights:26.03",
+      "native": {
+        "openrouter": "mistralai/voxtral-mini-tts-2603"
+      },
+      "released": "2026-03-23",
+      "license": "CC-BY-NC-4.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603",
+      "current": true
+    },
+    {
       "uri": "model:mistral/text/core-open:4",
       "native": {
         "mistral": "mistral-small-2603",
@@ -3649,6 +4011,28 @@
       "tier_source": "registry",
       "evidence": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603",
       "current": true
+    },
+    {
+      "uri": "model:mistral/transcribe/light-rt-open:2",
+      "native": {
+        "mistral": "voxtral-mini-transcribe-realtime-2602"
+      },
+      "released": "2026-02-04",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602",
+      "current": true
+    },
+    {
+      "uri": "model:mistral/transcribe/light:2",
+      "native": {
+        "openrouter": "mistralai/voxtral-mini-transcribe"
+      },
+      "released": "2026-02-04",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.mistral.ai/models/voxtral-mini-transcribe-26-02",
+      "current": false
     },
     {
       "uri": "model:mistral/text/light-code-open:2",
