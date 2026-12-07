@@ -1826,6 +1826,14 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "liquid/lfm3-1.7b",
+    "uri": "model:liquid/text/nano-weights/1.7b:3",
+    "license": "LFM Open License v1.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/LiquidAI/LFM3-1.7B",
+    "current": true
+  },
+  {
     "id": "meituan/longcat-2.5",
     "uri": "model:meituan/text/core:2.5",
     "license": "proprietary",
