@@ -3643,6 +3643,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/upstage/solar-mini4.toml",
+    "current": false
+  },
+  {
+    "id": "upstage/solar-mini-4-5",
+    "uri": "model:upstage/text/light:4.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/c6395158bcdbe620e27731ac362e46bfbd1cb4d7/models/upstage/solar-mini-4-5.toml",
     "current": true
   },
   {
