@@ -1193,6 +1193,14 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "gnani/evon-v3.5",
+    "uri": "model:gnani/text/core:3.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/23acc8174731ec0e55ba4265c92b58819efa0aff/models/gnani/evon-v3.5.toml",
+    "current": true
+  },
+  {
     "id": "google/lyria-3-pro-preview",
     "uri": "model:google/audio/core:3",
     "license": "proprietary",

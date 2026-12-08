@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -1691,6 +1691,7 @@
       "uri": "model:baseten/decision/core-open/26b-a4b:1",
       "native": {
         "baseten": "decision-models/baseten-groundhog-latest",
+        "openrouter": "baseten/groundhog-1",
         "vercel": "baseten/groundhog-1"
       },
       "released": "2026-11-20",
@@ -1703,6 +1704,7 @@
       "uri": "model:baseten/decision/core-open/31b:1",
       "native": {
         "baseten": "decision-models/baseten-bison-latest",
+        "openrouter": "baseten/bison-1",
         "vercel": "baseten/bison-1"
       },
       "released": "2026-11-20",
@@ -1715,6 +1717,7 @@
       "uri": "model:baseten/decision/core-open/2b:1",
       "native": {
         "baseten": "decision-models/baseten-joey-2b-latest",
+        "openrouter": "baseten/joey-1",
         "vercel": "baseten/joey-1"
       },
       "released": "2026-10-27",
@@ -1726,7 +1729,9 @@
     {
       "uri": "model:baseten/decision/core-open/27b:1",
       "native": {
-        "baseten": "decision-models/baseten-mammoth-27b-latest"
+        "baseten": "decision-models/baseten-mammoth-27b-latest",
+        "openrouter": "baseten/mammoth-1",
+        "vercel": "baseten/mammoth-1"
       },
       "released": "2026-10-19",
       "license": "MIT AND Apache-2.0",
@@ -1737,7 +1742,9 @@
     {
       "uri": "model:baseten/decision/core-open/9b:1",
       "native": {
-        "baseten": "decision-models/baseten-elephant-9b-latest"
+        "baseten": "decision-models/baseten-elephant-9b-latest",
+        "openrouter": "baseten/elephant-1",
+        "vercel": "baseten/elephant-1"
       },
       "released": "2026-10-19",
       "license": "MIT AND Apache-2.0",
@@ -2938,6 +2945,17 @@
       "current": false
     },
     {
+      "uri": "model:gnani/text/core:3.5",
+      "native": {
+        "gnani": "evon-v3.5"
+      },
+      "released": "2026-11",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/23acc8174731ec0e55ba4265c92b58819efa0aff/models/gnani/evon-v3.5.toml",
+      "current": true
+    },
+    {
       "uri": "model:google/omni/core-rt:4",
       "native": {
         "google": "gemini-4-live"
@@ -3834,7 +3852,9 @@
     {
       "uri": "model:inclusionai/text/core:3.2",
       "native": {
-        "inclusionai": "Ling-3.2-flash"
+        "inclusionai": "Ling-3.2-flash",
+        "openrouter": "inclusionai/ling-3.2-flash",
+        "deepinfra": "inclusionAI/Ling-3.2-flash"
       },
       "released": "2026-11-05",
       "license": "proprietary",
@@ -4486,6 +4506,7 @@
       "uri": "model:meta/text/core-weights:4",
       "native": {
         "bedrock": "meta.llama4-maverick-17b-instruct-v1:0",
+        "vertex": "meta/llama-4-maverick-17b-128e-instruct-maas",
         "openrouter": "meta-llama/llama-4-maverick",
         "vercel": "meta/llama-4-maverick",
         "huggingface": "meta-llama/Llama-4-Maverick-17B-128E-Instruct"
@@ -4719,7 +4740,8 @@
     {
       "uri": "model:microsoft/tts/core:2.1",
       "native": {
-        "openrouter": "microsoft/mai-voice-2.1"
+        "openrouter": "microsoft/mai-voice-2.1",
+        "vercel": "microsoft/mai-voice-2.1"
       },
       "released": "2026-10-01",
       "license": "proprietary",
@@ -4730,7 +4752,8 @@
     {
       "uri": "model:microsoft/tts/light:2.1",
       "native": {
-        "openrouter": "microsoft/mai-voice-2.1-flash"
+        "openrouter": "microsoft/mai-voice-2.1-flash",
+        "vercel": "microsoft/mai-voice-2.1-flash"
       },
       "released": "2026-10-01",
       "license": "proprietary",
@@ -4742,7 +4765,8 @@
       "uri": "model:microsoft/image/light:2.6",
       "native": {
         "azure": "mai-image-2.6-flash",
-        "openrouter": "microsoft/mai-image-2.6-flash"
+        "openrouter": "microsoft/mai-image-2.6-flash",
+        "vercel": "microsoft/mai-image-2.6-flash"
       },
       "released": "2026-09-04",
       "license": "proprietary",
@@ -4753,7 +4777,8 @@
     {
       "uri": "model:microsoft/transcribe/core:2",
       "native": {
-        "openrouter": "microsoft/mai-transcribe-2"
+        "openrouter": "microsoft/mai-transcribe-2",
+        "vercel": "microsoft/mai-transcribe-2"
       },
       "released": "2026-09-03",
       "license": "proprietary",
@@ -4765,7 +4790,8 @@
       "uri": "model:microsoft/image/core:2.6",
       "native": {
         "azure": "mai-image-2.6",
-        "openrouter": "microsoft/mai-image-2.6"
+        "openrouter": "microsoft/mai-image-2.6",
+        "vercel": "microsoft/mai-image-2.6"
       },
       "released": "2026-08-14",
       "license": "proprietary",
@@ -4787,7 +4813,8 @@
     {
       "uri": "model:microsoft/tts/light:2",
       "native": {
-        "openrouter": "microsoft/mai-voice-2-flash"
+        "openrouter": "microsoft/mai-voice-2-flash",
+        "vercel": "microsoft/mai-voice-2-flash"
       },
       "released": "2026-07-23",
       "license": "proprietary",
@@ -4809,7 +4836,8 @@
     {
       "uri": "model:microsoft/tts/core:2",
       "native": {
-        "openrouter": "microsoft/mai-voice-2"
+        "openrouter": "microsoft/mai-voice-2",
+        "vercel": "microsoft/mai-voice-2"
       },
       "released": "2026-06-02",
       "license": "proprietary",
@@ -4845,6 +4873,7 @@
       "uri": "model:microsoft/text/ultra-open:4",
       "native": {
         "azure": "phi-4",
+        "openrouter": "microsoft/phi-4",
         "huggingface": "microsoft/phi-4",
         "deepinfra": "microsoft/phi-4"
       },
@@ -7539,6 +7568,7 @@
     {
       "uri": "model:ricursiveai/text/core-code-open/65b:1preview",
       "native": {
+        "openrouter": "ricursiveai/ripple-65b-preview",
         "together": "ricursive-ai/Ripple-65B-Preview",
         "huggingface": "ricursiveAI/Ripple-65B-Preview"
       },
@@ -8745,6 +8775,7 @@
       "uri": "model:zhipuai/text/ultra:5.4",
       "native": {
         "zhipuai": "glm-5.4",
+        "bedrock": "global.zai.glm-5.4",
         "openrouter": "z-ai/glm-5.4",
         "vercel": "zai/glm-5.4",
         "ollama": "glm-5.4"
