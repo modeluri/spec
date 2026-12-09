@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -1119,7 +1119,8 @@
     },
     {
       "uri": "model:amazon/text/ultra:1",
-      "native": {
+      "native": {},
+      "former_native": {
         "openrouter": "amazon/nova-premier-v1"
       },
       "released": "2025-04-30",
@@ -4346,6 +4347,19 @@
       "current": true
     },
     {
+      "uri": "model:meta/text/light:1.1",
+      "native": {
+        "meta": "muse-ember-1.1",
+        "openrouter": "meta/muse-ember-1.1:free",
+        "vercel": "meta/muse-ember-1.1"
+      },
+      "released": "2026-12-08",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/3472c6cf78acd35e94b7af2654441cff51ba82ee/models/meta/muse-ember-1.1.toml",
+      "current": true
+    },
+    {
       "uri": "model:meta/text/light:1.0",
       "native": {
         "meta": "muse-ember-1.0",
@@ -4356,7 +4370,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://research.meta.ai/blog/muse-ember",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:meta/text/core-weights/816b-a42b:1.0",
