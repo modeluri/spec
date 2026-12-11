@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -3838,6 +3838,18 @@
       "current": false
     },
     {
+      "uri": "model:inclusionai/text/light-open:3.2",
+      "native": {
+        "openrouter": "inclusionai/ling-3.2-air",
+        "huggingface": "inclusionAI/Ling-3.2-air"
+      },
+      "released": "2026-11-24",
+      "license": "MIT",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+      "current": true
+    },
+    {
       "uri": "model:inclusionai/text/core-medical-open:3.1",
       "native": {
         "openrouter": "inclusionai/lingsante-3.1-air-vl",
@@ -3948,6 +3960,28 @@
       "license": "MIT",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/inclusionAI/Ling-3.0-flash",
+      "current": false
+    },
+    {
+      "uri": "model:inclusionai/text/ultra-open:2.6",
+      "native": {
+        "huggingface": "inclusionAI/Ring-2.6-1T"
+      },
+      "released": "2026-05-14",
+      "license": "MIT",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/inclusionAI/Ring-2.6-1T",
+      "current": true
+    },
+    {
+      "uri": "model:inclusionai/text/core-open:2.6",
+      "native": {
+        "huggingface": "inclusionAI/Ling-2.6-flash"
+      },
+      "released": "2026-04-28",
+      "license": "MIT",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/inclusionAI/Ling-2.6-flash",
       "current": false
     },
     {
@@ -4304,7 +4338,7 @@
     {
       "uri": "model:meituan/text/core:2.5preview",
       "native": {
-        "nanogpt": "meituan/longcat-2.5-preview"
+        "opencode": "longcat-2.5-preview-free"
       },
       "released": "2026-09-25",
       "license": "proprietary",
@@ -6842,7 +6876,6 @@
         "vercel": "openai/gpt-oss-120b",
         "huggingface": "openai/gpt-oss-120b",
         "deepinfra": "openai/gpt-oss-120b",
-        "together": "openai/gpt-oss-120b",
         "groq": "openai/gpt-oss-120b",
         "ollama": "gpt-oss:120b"
       },
@@ -7484,6 +7517,17 @@
       "current": false
     },
     {
+      "uri": "model:recursive/text/core-open:1.1",
+      "native": {
+        "huggingface": "RecursiveSI/flint-v1.1"
+      },
+      "released": "2026-12-02",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/RecursiveSI/flint-v1.1",
+      "current": true
+    },
+    {
       "uri": "model:recursive/text/core-open:1",
       "native": {
         "huggingface": "RecursiveSI/flint"
@@ -7492,7 +7536,7 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/RecursiveSI/flint",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:reflection/text/core-open/501b-a23b:1.0",
@@ -8013,7 +8057,6 @@
       "uri": "model:tencent/text/core-open:4preview",
       "native": {
         "tencent": "hy4-preview",
-        "openrouter": "tencent/hy4-preview",
         "vercel": "tencent/hy4-preview",
         "huggingface": "tencent/Hy4-preview"
       },
@@ -8041,6 +8084,7 @@
       "uri": "model:tencent/text/core-translate-open/1.8b:2",
       "native": {
         "openrouter": "tencent/hy-mt2-1.8b",
+        "vercel": "tencent/hy-mt2-lite",
         "huggingface": "tencent/Hy-MT2-1.8B"
       },
       "released": "2026-05-21",
@@ -8053,6 +8097,7 @@
       "uri": "model:tencent/text/core-translate-open/30b-a3b:2",
       "native": {
         "openrouter": "tencent/hy-mt2-30b-a3b",
+        "vercel": "tencent/hy-mt2-pro",
         "huggingface": "tencent/Hy-MT2-30B-A3B"
       },
       "released": "2026-05-21",
@@ -8065,6 +8110,7 @@
       "uri": "model:tencent/text/core-translate-open/7b:2",
       "native": {
         "openrouter": "tencent/hy-mt2-7b",
+        "vercel": "tencent/hy-mt2-plus",
         "huggingface": "tencent/Hy-MT2-7B"
       },
       "released": "2026-05-21",
@@ -8120,7 +8166,7 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/thinkingmachines/Inkling-Small",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:thinkingmachines/text/ultra-open/975b-a41b:1",
@@ -8128,8 +8174,7 @@
         "thinkingmachines": "thinkingmachines/Inkling",
         "openrouter": "thinkingmachines/inkling",
         "vercel": "thinkingmachines/inkling",
-        "huggingface": "thinkingmachines/Inkling",
-        "together": "thinkingmachines/Inkling"
+        "huggingface": "thinkingmachines/Inkling"
       },
       "released": "2026-07-15",
       "license": "Apache-2.0",
@@ -8876,7 +8921,7 @@
         "together": "zai-org/GLM-5.2",
         "ollama": "glm-5.2"
       },
-      "released": "2026-06-13",
+      "released": "2026-06-16",
       "license": "MIT",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/zai-org/GLM-5.2",
@@ -8903,7 +8948,7 @@
         "openrouter": "z-ai/glm-5-turbo",
         "vercel": "zai/glm-5-turbo"
       },
-      "released": "2026-03-16",
+      "released": "2026-03-15",
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/zhipuai/glm-5-turbo.toml",

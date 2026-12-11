@@ -1778,6 +1778,30 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "inclusionai/ling-2.6-flash",
+    "uri": "model:inclusionai/text/core-open:2.6",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/inclusionAI/Ling-2.6-flash",
+    "current": false
+  },
+  {
+    "id": "inclusionai/ling-3.2-air",
+    "uri": "model:inclusionai/text/light-open:3.2",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+    "current": true
+  },
+  {
+    "id": "inclusionai/ring-2.6-1t",
+    "uri": "model:inclusionai/text/ultra-open:2.6",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/inclusionAI/Ring-2.6-1T",
+    "current": true
+  },
+  {
     "id": "inference-net/schematron-v2-small",
     "uri": "model:inference-net/text/core:2",
     "license": "proprietary",
@@ -3331,6 +3355,14 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/RecursiveSI/flint",
+    "current": false
+  },
+  {
+    "id": "recursive/flint-v1.1",
+    "uri": "model:recursive/text/core-open:1.1",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/RecursiveSI/flint-v1.1",
     "current": true
   },
   {
@@ -3587,7 +3619,7 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/thinkingmachines/Inkling-Small",
-    "current": true
+    "current": false
   },
   {
     "id": "thinkingmachines/inkling-2-small",
