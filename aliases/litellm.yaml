@@ -324,6 +324,14 @@ model_list:
     litellm_params:
       model: "gemini/gemini-2.5-pro"
       api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:openai/text/ultra"
+    litellm_params:
+      model: "openai/gpt-6.3-astra"
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: "model:openai/text/ultra:6.3"
+    litellm_params:
+      model: "openai/gpt-6.3-astra"
+      api_key: os.environ/OPENAI_API_KEY
   - model_name: "model:openai/text/core"
     litellm_params:
       model: "openai/gpt-6.2-sol"
@@ -331,10 +339,6 @@ model_list:
   - model_name: "model:openai/text/core:6.2"
     litellm_params:
       model: "openai/gpt-6.2-sol"
-      api_key: os.environ/OPENAI_API_KEY
-  - model_name: "model:openai/text/ultra"
-    litellm_params:
-      model: "openai/gpt-6.2-astra"
       api_key: os.environ/OPENAI_API_KEY
   - model_name: "model:openai/text/ultra:6.2"
     litellm_params:

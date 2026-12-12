@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -93,7 +93,8 @@
         "alibaba": "qwen4-35b-a3b",
         "openrouter": "qwen/qwen4-35b-a3b",
         "vercel": "alibaba/qwen4-35b-a3b",
-        "huggingface": "Qwen/Qwen4-35B-A3B"
+        "huggingface": "Qwen/Qwen4-35B-A3B",
+        "deepinfra": "Qwen/Qwen4-35B-A3B"
       },
       "released": "2026-12-04",
       "license": "Apache-2.0",
@@ -4517,6 +4518,7 @@
       "uri": "model:meta/text/core-guard-weights/12b:4",
       "native": {
         "openrouter": "meta-llama/llama-guard-4-12b",
+        "vercel": "meta/llama-guard-4-12b",
         "huggingface": "meta-llama/Llama-Guard-4-12B",
         "deepinfra": "meta-llama/Llama-Guard-4-12B"
       },
@@ -6274,6 +6276,19 @@
       "current": true
     },
     {
+      "uri": "model:openai/text/ultra:6.3",
+      "native": {
+        "openai": "gpt-6.3-astra",
+        "openrouter": "openai/gpt-6.3-astra",
+        "vercel": "openai/gpt-6.3-astra"
+      },
+      "released": "2026-12-11",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/684c6c62f511b68b4af3f65ce3f0d37503f84a64/providers/openai/models/gpt-6.3-astra.toml",
+      "current": true
+    },
+    {
       "uri": "model:openai/text/core:6.2",
       "native": {
         "openai": "gpt-6.2-sol",
@@ -6301,7 +6316,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/2dbda9a2febeb5f62e116729ea0288ca75230129/providers/openai/models/gpt-6.2-astra.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:openai/image/core:2.6",
@@ -6793,7 +6808,8 @@
     },
     {
       "uri": "model:openai/image/core:5",
-      "native": {
+      "native": {},
+      "former_native": {
         "openrouter": "openai/gpt-5-image"
       },
       "released": "2025-10-14",
@@ -6806,9 +6822,7 @@
       "uri": "model:openai/text/ultra:5",
       "native": {
         "openai": "gpt-5-pro",
-        "azure": "gpt-5-pro",
-        "openrouter": "openai/gpt-5-pro",
-        "vercel": "openai/gpt-5-pro"
+        "azure": "gpt-5-pro"
       },
       "released": "2025-10-06",
       "license": "proprietary",
@@ -6927,9 +6941,7 @@
     {
       "uri": "model:openai/text/ultra:o3",
       "native": {
-        "openai": "o3-pro",
-        "openrouter": "openai/o3-pro",
-        "vercel": "openai/o3-pro"
+        "openai": "o3-pro"
       },
       "released": "2025-06-10",
       "license": "proprietary",
@@ -6951,9 +6963,7 @@
     {
       "uri": "model:openai/text/core:o3",
       "native": {
-        "openai": "o3",
-        "openrouter": "openai/o3",
-        "vercel": "openai/o3"
+        "openai": "o3"
       },
       "released": "2025-04-16",
       "license": "proprietary",
@@ -8070,7 +8080,6 @@
       "uri": "model:tencent/text/core-open:3",
       "native": {
         "tencent": "hy3",
-        "openrouter": "tencent/hy3",
         "vercel": "tencent/hy3",
         "huggingface": "tencent/Hy3"
       },
@@ -8118,6 +8127,18 @@
       "tier_source": "registry",
       "evidence": "https://huggingface.co/tencent/Hy-MT2-7B",
       "current": false
+    },
+    {
+      "uri": "model:thinkingmachines/text/light-base-open/26.4b-a3.4b:2",
+      "native": {
+        "thinkingmachines": "thinkingmachines/Inkling-2-Mini-Base",
+        "huggingface": "thinkingmachines/Inkling-2-Mini-Base"
+      },
+      "released": "2026-12-11",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "current": true
     },
     {
       "uri": "model:thinkingmachines/text/light-open/26.4b-a3.4b:2",

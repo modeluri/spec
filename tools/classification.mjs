@@ -2674,7 +2674,8 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/openai/gpt-5-image.toml",
-    "current": false
+    "current": false,
+    "former_native": { "openrouter": "openai/gpt-5-image" }
   },
   {
     "id": "openai/gpt-5-image-mini",
@@ -3131,6 +3132,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/2dbda9a2febeb5f62e116729ea0288ca75230129/providers/openai/models/gpt-6.2-astra.toml",
+    "current": false
+  },
+  {
+    "id": "openai/gpt-6.3-astra",
+    "uri": "model:openai/text/ultra:6.3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/684c6c62f511b68b4af3f65ce3f0d37503f84a64/providers/openai/models/gpt-6.3-astra.toml",
     "current": true
   },
   {
@@ -3635,6 +3644,14 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+    "current": true
+  },
+  {
+    "id": "thinkingmachines/inkling-2-mini-base",
+    "uri": "model:thinkingmachines/text/light-base-open/26.4b-a3.4b:2",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
     "current": true
   },
   {
