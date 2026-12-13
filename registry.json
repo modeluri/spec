@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -3763,8 +3763,7 @@
       "uri": "model:ibm/text/light-open:4.2",
       "native": {
         "openrouter": "ibm-granite/granite-4.2-8b",
-        "huggingface": "ibm-granite/granite-4.2-8b",
-        "deepinfra": "ibm-granite/granite-4.2-8b"
+        "huggingface": "ibm-granite/granite-4.2-8b"
       },
       "released": "2026-08-25",
       "license": "Apache-2.0",
@@ -3868,7 +3867,8 @@
       "native": {
         "inclusionai": "Ling-3.2-flash",
         "openrouter": "inclusionai/ling-3.2-flash",
-        "deepinfra": "inclusionAI/Ling-3.2-flash"
+        "deepinfra": "inclusionAI/Ling-3.2-flash",
+        "huggingface": "inclusionAI/Ling-3.2-flash"
       },
       "released": "2026-11-05",
       "license": "proprietary",
@@ -5553,7 +5553,7 @@
     {
       "uri": "model:mistral/text/high:3",
       "native": {
-        "nanogpt": "mistralai/mistral-medium-3"
+        "edenai": "mistral-medium-3"
       },
       "released": "2025-05-07",
       "license": "proprietary",
@@ -5575,7 +5575,8 @@
     },
     {
       "uri": "model:mistral/text/core:1",
-      "native": {
+      "native": {},
+      "former_native": {
         "nanogpt": "mistralai/mistral-saba"
       },
       "released": "2025-02-17",
@@ -5680,7 +5681,7 @@
     {
       "uri": "model:mistral/text/ultra:1",
       "native": {
-        "nanogpt": "mistralai/mistral-large"
+        "aimlapi": "mistralai/mistral-large"
       },
       "released": "2024-02-26",
       "license": "proprietary",
@@ -6279,6 +6280,7 @@
       "uri": "model:openai/text/ultra:6.3",
       "native": {
         "openai": "gpt-6.3-astra",
+        "bedrock": "openai.gpt-6.3-astra",
         "openrouter": "openai/gpt-6.3-astra",
         "vercel": "openai/gpt-6.3-astra"
       },
@@ -6821,7 +6823,6 @@
     {
       "uri": "model:openai/text/ultra:5",
       "native": {
-        "openai": "gpt-5-pro",
         "azure": "gpt-5-pro"
       },
       "released": "2025-10-06",
@@ -6844,7 +6845,6 @@
     {
       "uri": "model:openai/text/core:5",
       "native": {
-        "openai": "gpt-5",
         "openrouter": "openai/gpt-5",
         "vercel": "openai/gpt-5"
       },
@@ -6857,7 +6857,6 @@
     {
       "uri": "model:openai/text/light:5",
       "native": {
-        "openai": "gpt-5-mini",
         "openrouter": "openai/gpt-5-mini",
         "vercel": "openai/gpt-5-mini"
       },
@@ -6870,7 +6869,6 @@
     {
       "uri": "model:openai/text/nano:5",
       "native": {
-        "openai": "gpt-5-nano",
         "openrouter": "openai/gpt-5-nano",
         "vercel": "openai/gpt-5-nano"
       },
@@ -6941,7 +6939,7 @@
     {
       "uri": "model:openai/text/ultra:o3",
       "native": {
-        "openai": "o3-pro"
+        "poe": "openai/o3-pro"
       },
       "released": "2025-06-10",
       "license": "proprietary",
@@ -6963,7 +6961,7 @@
     {
       "uri": "model:openai/text/core:o3",
       "native": {
-        "openai": "o3"
+        "poe": "openai/o3"
       },
       "released": "2025-04-16",
       "license": "proprietary",
@@ -8066,7 +8064,6 @@
     {
       "uri": "model:tencent/text/core-open:4preview",
       "native": {
-        "tencent": "hy4-preview",
         "vercel": "tencent/hy4-preview",
         "huggingface": "tencent/Hy4-preview"
       },

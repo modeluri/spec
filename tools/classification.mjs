@@ -2257,7 +2257,8 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/mistral/mistral-saba.toml",
-    "current": false
+    "current": false,
+    "former_native": { "nanogpt": "mistralai/mistral-saba" }
   },
   {
     "id": "mistral/magistral-small-2506",
@@ -7048,6 +7049,33 @@ export const INCOMPATIBLE = [
     "conflicts_with": "model:openai/text/core:6.2",
     "detail": "GPT-6.2 Sol with a clinical harness and a medical search index, at the same price as GPT-6.2 Sol: a harness exposed as a separate model ID, not separate weights.",
     "evidence": "https://github.com/anomalyco/models.dev/blob/5267124fbd7665693c3375422215717210078d34/models/openai/gpt-6.2-sol-healthcare.toml"
+  },
+  {
+    "id": "openai/gpt-6.3-astra-healthcare",
+    "publisher": "openai",
+    "name": "GPT-6.3 Astra Healthcare",
+    "reason": "parameter-split",
+    "conflicts_with": "model:openai/text/ultra:6.3",
+    "detail": "GPT-6.3 Astra with a clinical harness and a medical search index, at the same price as GPT-6.3 Astra: a harness exposed as a separate model ID, not separate weights.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/6844fe3e2066f5402010e808dd5398a5d82bddc4/models/openai/gpt-6.3-astra-healthcare.toml"
+  },
+  {
+    "id": "openai/gpt-6.1-terra-healthcare",
+    "publisher": "openai",
+    "name": "GPT-6.1 Terra Healthcare",
+    "reason": "parameter-split",
+    "conflicts_with": "model:openai/text/light:6.1",
+    "detail": "GPT-6.1 Terra with a clinical harness and a medical search index, at the same price as GPT-6.1 Terra: a harness exposed as a separate model ID, not separate weights.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/6844fe3e2066f5402010e808dd5398a5d82bddc4/models/openai/gpt-6.1-terra-healthcare.toml"
+  },
+  {
+    "id": "openai/gpt-6-luna-healthcare",
+    "publisher": "openai",
+    "name": "GPT-6 Luna Healthcare",
+    "reason": "parameter-split",
+    "conflicts_with": "model:openai/text/nano:6",
+    "detail": "GPT-6 Luna with a clinical harness and a medical search index, at the same price as GPT-6 Luna: a harness exposed as a separate model ID, not separate weights.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/6844fe3e2066f5402010e808dd5398a5d82bddc4/models/openai/gpt-6-luna-healthcare.toml"
   },
   {
     "id": "alibaba/qwen2.5-72b-instruct",

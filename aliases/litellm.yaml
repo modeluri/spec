@@ -500,30 +500,6 @@ model_list:
     litellm_params:
       model: "openai/gpt-5.1"
       api_key: os.environ/OPENAI_API_KEY
-  - model_name: "model:openai/text/ultra:5"
-    litellm_params:
-      model: "openai/gpt-5-pro"
-      api_key: os.environ/OPENAI_API_KEY
-  - model_name: "model:openai/text/core:5"
-    litellm_params:
-      model: "openai/gpt-5"
-      api_key: os.environ/OPENAI_API_KEY
-  - model_name: "model:openai/text/light:5"
-    litellm_params:
-      model: "openai/gpt-5-mini"
-      api_key: os.environ/OPENAI_API_KEY
-  - model_name: "model:openai/text/nano:5"
-    litellm_params:
-      model: "openai/gpt-5-nano"
-      api_key: os.environ/OPENAI_API_KEY
-  - model_name: "model:openai/text/ultra:o3"
-    litellm_params:
-      model: "openai/o3-pro"
-      api_key: os.environ/OPENAI_API_KEY
-  - model_name: "model:openai/text/core:o3"
-    litellm_params:
-      model: "openai/o3"
-      api_key: os.environ/OPENAI_API_KEY
   - model_name: "model:openai/text/core:4.1"
     litellm_params:
       model: "openai/gpt-4.1"

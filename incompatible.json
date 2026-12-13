@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "license": "CC0-1.0",
   "note": "Real models from https://models.dev that cannot be assigned a canonical model URI under SPEC.md v0.3.0 without bending the grammar or guessing unverifiable facts. A resolver never resolves entries from this file. See SPEC.md, section 5.1.",
   "entries": [
@@ -1199,6 +1199,15 @@
       "evidence": "https://github.com/anomalyco/models.dev/blob/5267124fbd7665693c3375422215717210078d34/models/openai/gpt-6-astra-healthcare.toml"
     },
     {
+      "id": "openai/gpt-6-luna-healthcare",
+      "publisher": "openai",
+      "name": "GPT-6 Luna Healthcare",
+      "reason": "parameter-split",
+      "conflicts_with": "model:openai/text/nano:6",
+      "detail": "GPT-6 Luna with a clinical harness and a medical search index, at the same price as GPT-6 Luna: a harness exposed as a separate model ID, not separate weights.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/6844fe3e2066f5402010e808dd5398a5d82bddc4/models/openai/gpt-6-luna-healthcare.toml"
+    },
+    {
       "id": "openai/gpt-6.1-sol-healthcare",
       "publisher": "openai",
       "name": "GPT-6.1 Sol Healthcare",
@@ -1206,6 +1215,15 @@
       "conflicts_with": "model:openai/text/core:6.1",
       "detail": "GPT-6.1 Sol with a clinical harness and a medical search index, at the same price as GPT-6.1 Sol: a harness exposed as a separate model ID, not separate weights.",
       "evidence": "https://github.com/anomalyco/models.dev/blob/5267124fbd7665693c3375422215717210078d34/models/openai/gpt-6.1-sol-healthcare.toml"
+    },
+    {
+      "id": "openai/gpt-6.1-terra-healthcare",
+      "publisher": "openai",
+      "name": "GPT-6.1 Terra Healthcare",
+      "reason": "parameter-split",
+      "conflicts_with": "model:openai/text/light:6.1",
+      "detail": "GPT-6.1 Terra with a clinical harness and a medical search index, at the same price as GPT-6.1 Terra: a harness exposed as a separate model ID, not separate weights.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/6844fe3e2066f5402010e808dd5398a5d82bddc4/models/openai/gpt-6.1-terra-healthcare.toml"
     },
     {
       "id": "openai/gpt-6.2-astra-healthcare",
@@ -1224,6 +1242,15 @@
       "conflicts_with": "model:openai/text/core:6.2",
       "detail": "GPT-6.2 Sol with a clinical harness and a medical search index, at the same price as GPT-6.2 Sol: a harness exposed as a separate model ID, not separate weights.",
       "evidence": "https://github.com/anomalyco/models.dev/blob/5267124fbd7665693c3375422215717210078d34/models/openai/gpt-6.2-sol-healthcare.toml"
+    },
+    {
+      "id": "openai/gpt-6.3-astra-healthcare",
+      "publisher": "openai",
+      "name": "GPT-6.3 Astra Healthcare",
+      "reason": "parameter-split",
+      "conflicts_with": "model:openai/text/ultra:6.3",
+      "detail": "GPT-6.3 Astra with a clinical harness and a medical search index, at the same price as GPT-6.3 Astra: a harness exposed as a separate model ID, not separate weights.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/6844fe3e2066f5402010e808dd5398a5d82bddc4/models/openai/gpt-6.3-astra-healthcare.toml"
     },
     {
       "id": "openai/gpt-image-2.5-flare",
