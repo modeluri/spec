@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -2231,6 +2231,18 @@
       "current": true
     },
     {
+      "uri": "model:cloudflare/decision/core-open:2",
+      "native": {
+        "cloudflare": "@cf/cloudflare/clef-2",
+        "huggingface": "Cloudflare/clef-2"
+      },
+      "released": "2026-12-11",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "current": true
+    },
+    {
       "uri": "model:cloudflare/decision/core-open:1",
       "native": {
         "deepinfra": "Cloudflare/clef",
@@ -2241,7 +2253,7 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/Cloudflare/clef",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:cloudflare/decision/light-open/9b:1",

@@ -959,6 +959,14 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/Cloudflare/clef",
+    "current": false
+  },
+  {
+    "id": "cloudflare/clef-2",
+    "uri": "model:cloudflare/decision/core-open:2",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
     "current": true
   },
   {

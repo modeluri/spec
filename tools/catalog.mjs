@@ -23,6 +23,7 @@ export const FIRST_PARTY_PROVIDERS = {
   xiaomi: ["xiaomi", "xiaomi-token-plan-ams", "xiaomi-token-plan-sgp", "xiaomi-token-plan-cn"],
   fireworks: ["fireworks-ai"],
   subquadratic: ["subq"],
+  cloudflare: ["cloudflare-workers-ai"],
 };
 
 const BEDROCK_PREFIX_RE = /^(us|eu|au|jp|in|ca|apac|global|us-gov)\./;
