@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "license": "CC0-1.0",
   "note": "Real models from https://models.dev that cannot be assigned a canonical model URI under SPEC.md v0.3.0 without bending the grammar or guessing unverifiable facts. A resolver never resolves entries from this file. See SPEC.md, section 5.1.",
   "entries": [
@@ -885,6 +885,15 @@
       "reason": "missing-evidence",
       "detail": "Marked `open_weights: true` without a verifiable licence (`normalized_license: null`), and also splits a high-speed serving latency mode as a separate model ID.",
       "evidence": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7"
+    },
+    {
+      "id": "minimax/MiniMax-M4-Highspeed",
+      "publisher": "minimax",
+      "name": "MiniMax-M4-Highspeed",
+      "reason": "parameter-split",
+      "conflicts_with": "model:minimax/text/ultra:4",
+      "detail": "High-speed serving latency tier of MiniMax-M4 (~2-3x output speed, same performance) exposed as a separate model ID rather than a deployment/request parameter.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/46ef18039979e402ed156e767cd9e7c8bcd415b3/models/minimax/MiniMax-M4-Highspeed.toml"
     },
     {
       "id": "mistral/codestral-latest",

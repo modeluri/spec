@@ -1,7 +1,7 @@
 {
   "source": "https://models.dev/catalog.json?type=all",
-  "fetched_at": "2026-12-14",
-  "models_dev_commit": "fa6cad86803955665e0002f1c4487811cf3967a1",
+  "fetched_at": "2026-12-15",
+  "models_dev_commit": "46ef18039979e402ed156e767cd9e7c8bcd415b3",
   "carried_over_v2_only": [
     "google/gemini-4-live",
     "google/gemini-3.8-live",
@@ -135,6 +135,7 @@
     "perplexity/pplx-embed-v1-4b",
     "perplexity/pplx-embed-v1-0.6b",
     "subquadratic/subq-snap-1.2",
+    "subquadratic/subq-snap-1.3",
     "tencent/hy-image-v3.5-preview",
     "xai/grok-voice-3.0",
     "xiaomi/mimo-v2.5-asr",

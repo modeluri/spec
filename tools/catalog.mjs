@@ -162,7 +162,7 @@ export function indexProvidersByCanonical(catalog) {
  * Returns the ids copied.
  * shortcut: reuses the previous snapshot's v1 data when it has it, so later upstream edits to these models are missed; upgrade by reading v2 directly.
  */
-export function carryOverV2Only(fresh, previous, ids, v2) {
+export function carryOverV2Only(fresh, previous, ids, v2, withdrawnIds = null) {
   const inV2 = new Map();
   for (const [pid, prov] of Object.entries(v2 || {})) {
     for (const [mid, m] of Object.entries(prov?.models || {})) {
@@ -175,7 +175,14 @@ export function carryOverV2Only(fresh, previous, ids, v2) {
   for (const id of ids) {
     if (fresh.models[id]) continue;
     const hosts = inV2.get(id);
-    if (!hosts) throw new Error(`[carry-over] ${id} left catalog.json and is not in the v2 API either: classify it as withdrawn`);
+    if (!hosts) {
+      if (withdrawnIds?.has(id) && previous.models[id]) {
+        fresh.models[id] = previous.models[id];
+        carried.push(id);
+        continue;
+      }
+      throw new Error(`[carry-over] ${id} left catalog.json and is not in the v2 API either: classify it as withdrawn`);
+    }
     if (!previous.models[id]) {
       const lab = (hosts.find((h) => h.pid === id.split("/")[0]) ?? hosts[0]).m;
       fresh.models[id] = { id, name: lab.name, release_date: lab.release_date, open_weights: lab.open_weights };
@@ -247,8 +254,10 @@ function pickFirstPartyMatch(catalog, pmap, canonicalId, publisher, slug) {
       if (direct && !direct.canonical_model_id) {
         return { providerId: pid, id: slug, model: direct };
       }
-      const pinned = hits.filter((h) => !ROLLING_LATEST_RE.test(h.id));
-      const pool = pinned.length ? pinned : hits;
+      const active = hits.filter((h) => h.model?.status !== "deprecated");
+      const activePool = active.length ? active : hits;
+      const pinned = activePool.filter((h) => !ROLLING_LATEST_RE.test(h.id));
+      const pool = pinned.length ? pinned : activePool;
       const sorted = [...pool].sort((a, b) => a.id.length - b.id.length || a.id.localeCompare(b.id));
       return { providerId: pid, ...sorted[0] };
     }

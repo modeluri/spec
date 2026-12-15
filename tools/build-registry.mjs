@@ -60,7 +60,8 @@ if (fetchMode) {
   if (gone.length || hostless.length) {
     const v2 = await (await fetch("https://models.dev/experimental/v2.0/api.json")).json();
     if (gone.length) {
-      carriedOver = carryOverV2Only(rawCatalog, previous, gone, v2);
+      const withdrawnIds = new Set(CLASSIFICATION.filter((item) => item.former_native !== undefined).map((item) => item.id));
+      carriedOver = carryOverV2Only(rawCatalog, previous, gone, v2, withdrawnIds);
       console.warn(`carried over from the previous snapshot (v2-only upstream): ${carriedOver.join(", ")}`);
     }
     if (hostless.length) {
@@ -167,7 +168,7 @@ const entries = CLASSIFICATION.map((item) => {
     }
   }
   if (native[g.publisher]) registeredPublisherNative.add(`${g.publisher}/${native[g.publisher]}`);
-  if (item.current && Object.values(catalog.providers?.[g.publisher]?.models ?? {}).some((m) => m.canonical_model_id === item.id && m.status === "deprecated")) {
+  if (item.current && native[g.publisher] && catalog.providers?.[g.publisher]?.models?.[native[g.publisher]]?.status === "deprecated") {
     deprecatedCurrent.push(item.id);
   }
 

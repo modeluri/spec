@@ -254,7 +254,7 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/Qwen/Qwen3.5-122B-A10B",
-    "current": true
+    "current": false
   },
   {
     "id": "alibaba/qwen3-next-80b-a3b-instruct",
@@ -294,7 +294,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/alibaba/qwen3-coder-flash.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "alibaba/qwen3-30b-a3b",
@@ -414,7 +414,7 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B",
-    "current": true
+    "current": false
   },
   {
     "id": "alibaba/qwen3.8-2.4t-a95b",
@@ -1159,6 +1159,14 @@ export const CLASSIFICATION = [
     "license": "MIT",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+    "current": false
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash-1214",
+    "uri": "model:deepseek/text/light-open:4.1.1214",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "current": true
   },
   {
@@ -5112,6 +5120,15 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://docs.subq.ai/using-the-api/models/#subq-snap-12",
+    "current": false,
+    "former_native": { "vercel": "subquadratic/subq-snap-1.2" }
+  },
+  {
+    "id": "subquadratic/subq-snap-1.3",
+    "uri": "model:subquadratic/decision/core:1.3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://subq.ai/subq-snap-1-3",
     "current": true
   },
   {
@@ -6511,6 +6528,15 @@ export const INCOMPATIBLE = [
     "reason": "missing-evidence",
     "detail": "Marked `open_weights: true` without a verifiable licence (`normalized_license: null`), and also splits a high-speed serving latency mode as a separate model ID.",
     "evidence": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7"
+  },
+  {
+    "id": "minimax/MiniMax-M4-Highspeed",
+    "publisher": "minimax",
+    "name": "MiniMax-M4-Highspeed",
+    "reason": "parameter-split",
+    "conflicts_with": "model:minimax/text/ultra:4",
+    "detail": "High-speed serving latency tier of MiniMax-M4 (~2-3x output speed, same performance) exposed as a separate model ID rather than a deployment/request parameter.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/46ef18039979e402ed156e767cd9e7c8bcd415b3/models/minimax/MiniMax-M4-Highspeed.toml"
   },
   {
     "id": "mistral/codestral-latest",

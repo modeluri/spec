@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -109,7 +109,6 @@
         "openrouter": "qwen/qwen4-max",
         "vercel": "alibaba/qwen4-max",
         "deepinfra": "Qwen/Qwen4-Max",
-        "together": "Qwen/Qwen4-Max",
         "fireworks": "accounts/fireworks/models/qwen4-max"
       },
       "released": "2026-11-16",
@@ -216,8 +215,7 @@
         "alibaba": "qwen3.8-flash",
         "openrouter": "qwen/qwen3.8-flash",
         "vercel": "alibaba/qwen3.8-flash",
-        "deepinfra": "Qwen/Qwen3.8-Flash",
-        "together": "Qwen/Qwen3.8-Flash"
+        "deepinfra": "Qwen/Qwen3.8-Flash"
       },
       "released": "2026-08-26",
       "license": "proprietary",
@@ -370,8 +368,7 @@
       "native": {
         "alibaba": "qwen3.7-plus",
         "openrouter": "qwen/qwen3.7-plus",
-        "vercel": "alibaba/qwen3.7-plus",
-        "together": "Qwen/Qwen3.7-Plus"
+        "vercel": "alibaba/qwen3.7-plus"
       },
       "released": "2026-06-02",
       "license": "proprietary",
@@ -396,8 +393,7 @@
         "alibaba": "qwen3.7-max",
         "openrouter": "qwen/qwen3.7-max",
         "vercel": "alibaba/qwen3.7-max",
-        "deepinfra": "Qwen/Qwen3.7-Max",
-        "together": "Qwen/Qwen3.7-Max"
+        "deepinfra": "Qwen/Qwen3.7-Max"
       },
       "released": "2026-05-21",
       "license": "proprietary",
@@ -474,8 +470,7 @@
       "native": {
         "alibaba": "qwen3.6-plus",
         "openrouter": "qwen/qwen3.6-plus",
-        "vercel": "alibaba/qwen3.6-plus",
-        "together": "Qwen/Qwen3.6-Plus"
+        "vercel": "alibaba/qwen3.6-plus"
       },
       "released": "2026-04-02",
       "license": "proprietary",
@@ -599,7 +594,7 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/Qwen/Qwen3.5-122B-A10B",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:alibaba/text/light-open/9b:3.5",
@@ -651,7 +646,7 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:alibaba/text/core-code-open:3.next",
@@ -783,7 +778,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/alibaba/qwen3-coder-flash.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:alibaba/text/light-open/30b-a3b:3.2507",
@@ -2621,6 +2616,22 @@
       "current": false
     },
     {
+      "uri": "model:deepseek/text/light-open:4.1.1214",
+      "native": {
+        "deepseek": "deepseek-flash",
+        "openrouter": "deepseek/deepseek-v4.1-flash-1214",
+        "vercel": "deepseek/deepseek-v4.1-flash-1214",
+        "huggingface": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "fireworks": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+        "ollama": "deepseek-v4.1-flash:1214"
+      },
+      "released": "2026-12-14",
+      "license": "MIT",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "current": true
+    },
+    {
       "uri": "model:deepseek/text/light-open:4.1",
       "native": {
         "vertex": "deepseek-ai/deepseek-v4.1-flash-maas",
@@ -2637,7 +2648,7 @@
       "license": "MIT",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:deepseek/text/light-open:4",
@@ -7927,6 +7938,18 @@
       "current": true
     },
     {
+      "uri": "model:subquadratic/decision/core:1.3",
+      "native": {
+        "subquadratic": "subq-snap-1.3",
+        "vercel": "subquadratic/subq-snap-1.3"
+      },
+      "released": "2026-12-07",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://subq.ai/subq-snap-1-3",
+      "current": true
+    },
+    {
       "uri": "model:subquadratic/text/core:1.4",
       "native": {
         "subquadratic": "subq-savant-1.4",
@@ -7940,14 +7963,15 @@
     },
     {
       "uri": "model:subquadratic/decision/core:1.2",
-      "native": {
+      "native": {},
+      "former_native": {
         "vercel": "subquadratic/subq-snap-1.2"
       },
       "released": "2026-11-11",
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://docs.subq.ai/using-the-api/models/#subq-snap-12",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:swiss-ai/text/core-open/8b:1.5",

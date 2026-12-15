@@ -433,6 +433,10 @@ test("--fetch carries over classified models that went v2-only, and refuses ones
   assert.equal(fresh.models["x/tts"], lab);
   assert.deepEqual(Object.keys(fresh.providers["x-plan"].models), ["tts"]);
   assert.throws(() => carryOverV2Only({ models: {}, providers: {} }, previous, ["x/gone"], v2), /not in the v2 API/);
+  const freshWithdrawn = { models: {}, providers: {} };
+  assert.deepEqual(carryOverV2Only(freshWithdrawn, previous, ["x/gone"], v2, new Set(["x/gone"])), ["x/gone"]);
+  assert.equal(freshWithdrawn.models["x/gone"], lab);
+  assert.deepEqual(freshWithdrawn.providers, {});
   const v2Late = { x: { name: "X", models: { rt: { name: "RT", canonical_id: "x/rt", release_date: "2026-07-06", open_weights: false } } } };
   const fresh2 = { models: {}, providers: {} };
   assert.deepEqual(carryOverV2Only(fresh2, previous, ["x/rt"], v2Late), ["x/rt"]);
@@ -517,6 +521,24 @@ test("first-party lookup prefers pinned IDs over shorter -latest rolling aliases
   assert.deepEqual(
     resolveNativeHosts(catalog, indexProvidersByCanonical(catalog), "acme/foo-v1", "acme"),
     { acme: "foo-latest" },
+  );
+});
+
+test("first-party lookup prefers active IDs over shorter deprecated aliases", () => {
+  const catalog = {
+    models: {},
+    providers: {
+      acme: {
+        models: {
+          "foo-old": { canonical_model_id: "acme/foo-v2", status: "deprecated" },
+          "foo-current": { canonical_model_id: "acme/foo-v2" },
+        },
+      },
+    },
+  };
+  assert.deepEqual(
+    resolveNativeHosts(catalog, indexProvidersByCanonical(catalog), "acme/foo-v2", "acme"),
+    { acme: "foo-current" },
   );
 });
 
