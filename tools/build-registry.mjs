@@ -43,6 +43,7 @@ if (!rawCatalog?.models || !rawCatalog?.providers) {
 
 const supplement = ci < 0 ? await loadSupplement() : null;
 const incompatibleIds = new Set(INCOMPATIBLE.map((x) => x.id));
+const registeredIds = new Set(CLASSIFICATION.map((x) => x.id));
 
 let carriedOver = [];
 if (fetchMode) {
@@ -55,7 +56,7 @@ if (fetchMode) {
     if (!rawCatalog.models[item.id] || item.former_native !== undefined) return false;
     const pub = item.id.split("/")[0];
     // also models v1 lists without their publisher's own host (v2 may have it)
-    return !Object.hasOwn(resolveNativeHosts(rawCatalog, v1ByCanonical, item.id, pub, incompatibleIds), pub);
+    return !Object.hasOwn(resolveNativeHosts(rawCatalog, v1ByCanonical, item.id, pub, incompatibleIds, registeredIds), pub);
   }).map((item) => item.id);
   if (gone.length || hostless.length) {
     const v2 = await (await fetch("https://models.dev/experimental/v2.0/api.json")).json();
@@ -141,7 +142,7 @@ const entries = CLASSIFICATION.map((item) => {
   const lic = checkLicenseConsistency(g.weights, item.license);
   if (!lic.ok) throw new Error(`[registry] ${item.id} (${item.uri}): ${lic.error}`);
 
-  const native = resolveNativeHosts(catalog, byCanonical, item.id, g.publisher, incompatibleIds);
+  const native = resolveNativeHosts(catalog, byCanonical, item.id, g.publisher, incompatibleIds, registeredIds);
   const hostKeys = Object.keys(native);
   // A withdrawn release keeps its entry so its pinned URI still answers (SPEC.md section 4, rule 2); only a current model must be callable.
   if (hostKeys.length === 0 && item.current) {

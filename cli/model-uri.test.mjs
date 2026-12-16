@@ -542,6 +542,26 @@ test("first-party lookup prefers active IDs over shorter deprecated aliases", ()
   );
 });
 
+test("first-party lookup prefers the pinned ID and drops an alias moved to another registered model", () => {
+  const catalog = {
+    models: {},
+    providers: {
+      acme: {
+        models: {
+          "foo-max": { canonical_model_id: "acme/foo-max-v2" },
+          "foo-max-v2.0": { canonical_model_id: "acme/foo-max-v2" },
+        },
+      },
+    },
+  };
+  const byCanonical = indexProvidersByCanonical(catalog);
+  assert.deepEqual(resolveNativeHosts(catalog, byCanonical, "acme/foo-max-v2", "acme"), { acme: "foo-max-v2.0" });
+  const registered = new Set(["acme/foo-max", "acme/foo-max-v2"]);
+  assert.deepEqual(resolveNativeHosts(catalog, byCanonical, "acme/foo-max", "acme", null, registered), {});
+  // a moved alias whose new owner is only a skipped snapshot duplicate stays with the old model
+  assert.deepEqual(resolveNativeHosts(catalog, byCanonical, "acme/foo-max", "acme", null, new Set(["acme/foo-max"])), { acme: "foo-max" });
+});
+
 test("mergeSupplement adds local models without mutating upstream and rejects upstream duplicates", () => {
   const upstream = { models: { "a/m1": { id: "a/m1" } }, providers: {} };
   const merged = mergeSupplement(upstream, { models: { "b/m2": { id: "b/m2" } }, providers: {} });

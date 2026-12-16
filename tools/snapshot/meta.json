@@ -1,7 +1,7 @@
 {
   "source": "https://models.dev/catalog.json?type=all",
-  "fetched_at": "2026-12-15",
-  "models_dev_commit": "46ef18039979e402ed156e767cd9e7c8bcd415b3",
+  "fetched_at": "2026-12-16",
+  "models_dev_commit": "740aa69ddc7111f5f3db95abc68c1424bb7b384b",
   "carried_over_v2_only": [
     "google/gemini-4-live",
     "google/gemini-3.8-live",
@@ -248,7 +248,6 @@
     "hexgrad/kokoro-82m",
     "google/gemini-3.8-live-extended-thinking",
     "google/gemini-robotics-er-2-streaming-preview",
-    "google/lyria-realtime-exp",
     "google/veo-3.1-fast-generate-001",
     "google/gemini-omni-1.2-flash",
     "google/text-embedding-005",

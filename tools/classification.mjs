@@ -879,6 +879,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/bytedance-seed/seed-2.1-turbo.toml",
+    "current": false
+  },
+  {
+    "id": "bytedance-seed/seed-2.2-turbo",
+    "uri": "model:bytedance-seed/text/core:2.2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/740aa69ddc7111f5f3db95abc68c1424bb7b384b/models/bytedance-seed/seed-2.2-turbo.toml",
     "current": true
   },
   {
@@ -3461,6 +3469,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/sakana/fugu-max.toml",
+    "current": false
+  },
+  {
+    "id": "sakana/fugu-max-v2",
+    "uri": "model:sakana/text/high:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://sakana.ai/sakana-code-release/",
     "current": true
   },
   {
@@ -6368,14 +6384,6 @@ export const INCOMPATIBLE = [
     "evidence": "https://aistudio.google.com/docs/robotics-overview"
   },
   {
-    "id": "google/lyria-realtime-exp",
-    "publisher": "google",
-    "name": "Lyria Realtime Experimental",
-    "reason": "missing-evidence",
-    "detail": "Experimental endpoint with no version, no price and no pinned ID, so tier and version cannot be assigned.",
-    "evidence": "https://aistudio.google.com/docs/models/lyria-realtime-exp"
-  },
-  {
     "id": "google/veo-3.1-fast-generate-001",
     "publisher": "google",
     "name": "Veo 3.1 Fast Generate",
@@ -8087,6 +8095,11 @@ export const SKIPPED = [
     "id": "meta/muse-wonder-full",
     "skip_reason": "restricted-not-on-sale",
     "detail": "Announced in the Muse Wonder model card but not publicly on sale (zero providers and no pricing in models.dev)."
+  },
+  {
+    "id": "microsoft/mai-thinking-1",
+    "skip_reason": "restricted-not-on-sale",
+    "detail": "Closed model with zero providers in both the models.dev v1 catalogue and the v2 API (not publicly served)."
   },
   {
     "id": "microsoft/mai-code-1-flash",

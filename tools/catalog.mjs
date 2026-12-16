@@ -243,7 +243,7 @@ export function extractHfRepo(weights) {
   return null;
 }
 
-function pickFirstPartyMatch(catalog, pmap, canonicalId, publisher, slug) {
+function pickFirstPartyMatch(catalog, pmap, canonicalId, publisher, slug, registeredIds = null) {
   const candidates = FIRST_PARTY_PROVIDERS[publisher] ?? [publisher];
   for (const pid of candidates) {
     const hits = pmap?.get(pid);
@@ -258,11 +258,15 @@ function pickFirstPartyMatch(catalog, pmap, canonicalId, publisher, slug) {
       const activePool = active.length ? active : hits;
       const pinned = activePool.filter((h) => !ROLLING_LATEST_RE.test(h.id));
       const pool = pinned.length ? pinned : activePool;
-      const sorted = [...pool].sort((a, b) => a.id.length - b.id.length || a.id.localeCompare(b.id));
+      // an ID that extends the slug (fugu-max-v2 -> fugu-max-v2.0) is the pinned form; a shorter one may be the publisher's moving alias
+      const extending = pool.filter((h) => h.id.startsWith(slug));
+      const sorted = [...(extending.length ? extending : pool)].sort((a, b) => a.id.length - b.id.length || a.id.localeCompare(b.id));
       return { providerId: pid, ...sorted[0] };
     }
     const direct = catalog.providers[pid]?.models?.[slug];
-    if (direct) return { providerId: pid, id: slug, model: direct };
+    // an ID upstream moved to another registered model (fugu-max -> fugu-max-v2) is no longer this model's
+    const moved = direct?.canonical_model_id && direct.canonical_model_id !== canonicalId && registeredIds?.has(direct.canonical_model_id);
+    if (direct && !moved) return { providerId: pid, id: slug, model: direct };
   }
   return null;
 }
@@ -291,12 +295,12 @@ function sanitizeHostKey(pid) {
 /**
  * Resolve all native identifiers for a canonical model ID across first-party API and EXTENDED_HOSTS.
  */
-export function resolveNativeHosts(catalog, byCanonical, canonicalId, publisher, excludedFirstParty = null) {
+export function resolveNativeHosts(catalog, byCanonical, canonicalId, publisher, excludedFirstParty = null, registeredIds = null) {
   const slug = canonicalId.slice(publisher.length + 1);
   let pmap = byCanonical.get(canonicalId);
   const native = {};
 
-  const fp = pickFirstPartyMatch(catalog, pmap, canonicalId, publisher, slug);
+  const fp = pickFirstPartyMatch(catalog, pmap, canonicalId, publisher, slug, registeredIds);
   if (fp && !excludedFirstParty?.has(`${publisher}/${fp.id}`)) native[publisher] = fp.id;
 
   for (const { host, providers, pick } of EXTENDED_HOSTS) {

@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "license": "CC0-1.0",
   "note": "Real models from https://models.dev that cannot be assigned a canonical model URI under SPEC.md v0.3.0 without bending the grammar or guessing unverifiable facts. A resolver never resolves entries from this file. See SPEC.md, section 5.1.",
   "entries": [
@@ -663,14 +663,6 @@
       "reason": "opaque-size",
       "detail": "Published with proprietary effective-parameter label (`E4B`) without verifiable total/active physical parameter counts.",
       "evidence": "https://huggingface.co/google/gemma-4-E4B-it"
-    },
-    {
-      "id": "google/lyria-realtime-exp",
-      "publisher": "google",
-      "name": "Lyria Realtime Experimental",
-      "reason": "missing-evidence",
-      "detail": "Experimental endpoint with no version, no price and no pinned ID, so tier and version cannot be assigned.",
-      "evidence": "https://aistudio.google.com/docs/models/lyria-realtime-exp"
     },
     {
       "id": "google/text-embedding-005",
