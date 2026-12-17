@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -201,7 +201,6 @@
     {
       "uri": "model:alibaba/text/light-weights/125b-a6b:3.8",
       "native": {
-        "openrouter": "qwen/qwen3.8-flash-next",
         "huggingface": "Qwen/Qwen3.8-Flash-Next"
       },
       "released": "2026-08-27",
@@ -4360,6 +4359,18 @@
       "current": true
     },
     {
+      "uri": "model:magicpath/text/core:1",
+      "native": {
+        "openrouter": "juice/juice-1",
+        "vercel": "juice/juice-1"
+      },
+      "released": "2026-12-04",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/31ae65c3032e54d9378ddd7dcaa13c6a62bed1de/models/magicpath/juice-1.toml",
+      "current": true
+    },
+    {
       "uri": "model:meituan/text/core:2.5",
       "native": {
         "meituan": "LongCat-2.5",
@@ -4421,7 +4432,7 @@
       "uri": "model:meta/text/light:1.1",
       "native": {
         "meta": "muse-ember-1.1",
-        "openrouter": "meta/muse-ember-1.1:free",
+        "openrouter": "meta/muse-ember-1.1",
         "vercel": "meta/muse-ember-1.1"
       },
       "released": "2026-12-08",
@@ -4974,7 +4985,8 @@
       "native": {
         "minimax": "MiniMax-M4",
         "openrouter": "minimax/minimax-m4",
-        "vercel": "minimax/minimax-m4"
+        "vercel": "minimax/minimax-m4",
+        "fireworks": "accounts/fireworks/models/minimax-m4"
       },
       "released": "2026-12-03",
       "license": "proprietary",
@@ -5719,7 +5731,8 @@
     },
     {
       "uri": "model:mistral/text/ultra:1",
-      "native": {
+      "native": {},
+      "former_native": {
         "aimlapi": "mistralai/mistral-large"
       },
       "released": "2024-02-26",
@@ -6318,6 +6331,7 @@
       "native": {
         "openai": "gpt-6.3-astra",
         "bedrock": "openai.gpt-6.3-astra",
+        "azure": "gpt-6.3-astra",
         "openrouter": "openai/gpt-6.3-astra",
         "vercel": "openai/gpt-6.3-astra"
       },

@@ -1891,6 +1891,14 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "magicpath/juice-1",
+    "uri": "model:magicpath/text/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/31ae65c3032e54d9378ddd7dcaa13c6a62bed1de/models/magicpath/juice-1.toml",
+    "current": true
+  },
+  {
     "id": "meituan/longcat-2.5",
     "uri": "model:meituan/text/core:2.5",
     "license": "proprietary",
@@ -2419,7 +2427,8 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/mistral/mistral-large.toml",
-    "current": false
+    "current": false,
+    "former_native": { "aimlapi": "mistralai/mistral-large" }
   },
   {
     "id": "mistral/mistral-large-4",
