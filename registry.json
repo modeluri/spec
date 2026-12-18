@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -431,7 +431,7 @@
     {
       "uri": "model:alibaba/text/ultra:3.6",
       "native": {
-        "nanogpt": "qwen/qwen3.6-max-preview"
+        "mergegateway": "qwen/qwen3.6-max-preview"
       },
       "released": "2026-04-20",
       "license": "proprietary",
@@ -4258,7 +4258,7 @@
     {
       "uri": "model:levanto/decision/core:2",
       "native": {
-        "nearai": "levanto/sage-2"
+        "openrouter": "levanto/sage2"
       },
       "released": "2026-11-02",
       "license": "proprietary",
@@ -5293,6 +5293,32 @@
       "current": true
     },
     {
+      "uri": "model:mistral/text/core-weights:5preview",
+      "native": {
+        "mistral": "mistral-5-flash",
+        "openrouter": "mistralai/mistral-5-flash",
+        "huggingface": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
+      },
+      "released": "2026-12-17",
+      "license": "Mistral 5 Ecosystem Open-Weight License",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "current": true
+    },
+    {
+      "uri": "model:mistral/text/light-weights:5preview",
+      "native": {
+        "mistral": "mistral-5-nano",
+        "openrouter": "mistralai/mistral-5-nano",
+        "huggingface": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+      },
+      "released": "2026-12-17",
+      "license": "Mistral 5 Ecosystem Open-Weight License",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "current": true
+    },
+    {
       "uri": "model:mistral/transcribe/core:3",
       "native": {
         "mistral": "voxtral-small-transcribe-3-0",
@@ -6217,7 +6243,6 @@
     {
       "uri": "model:nvidia/text/core-guard-weights:3.5",
       "native": {
-        "nvidia": "nvidia/nemotron-3.5-content-safety",
         "huggingface": "nvidia/Nemotron-3.5-Content-Safety"
       },
       "released": "2026-06-02",
@@ -7835,6 +7860,17 @@
       "current": true
     },
     {
+      "uri": "model:sensenova/text/core:6.9",
+      "native": {
+        "sensenova": "sensenova-6.9-flash"
+      },
+      "released": "2026-12-14",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://www.sensetime.com/en/news/sensenova-6-9-flash-20261216-1725",
+      "current": true
+    },
+    {
       "uri": "model:sentence-transformers/embed/core-open/0.02b:2",
       "native": {
         "openrouter": "sentence-transformers/all-minilm-l6-v2",
@@ -8286,6 +8322,19 @@
       "current": true
     },
     {
+      "uri": "model:typesafe/decision/core:1.16.0",
+      "native": {
+        "typesafe": "jev-1.16.0",
+        "openrouter": "typesafe/jev-1.16",
+        "vercel": "typesafe-ai/jev-1.16.0"
+      },
+      "released": "2026-12-16",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.typesafe.ai/models.md",
+      "current": true
+    },
+    {
       "uri": "model:typesafe/decision/core:1.14.0",
       "native": {
         "typesafe": "jev-1.14.0",
@@ -8296,7 +8345,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/typesafe/jev-1.14.0.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:typesafe/decision/core:1.13.0",

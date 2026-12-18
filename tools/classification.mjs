@@ -2268,6 +2268,14 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "mistral/mistral-5-flash",
+    "uri": "model:mistral/text/core-weights:5preview",
+    "license": "Mistral 5 Ecosystem Open-Weight License",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "current": true
+  },
+  {
     "id": "mistral/mistral-small-3-1-24b-instruct-2503",
     "uri": "model:mistral/text/core-open/24b:3.1",
     "license": "Apache-2.0",
@@ -2387,6 +2395,14 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512",
+    "current": true
+  },
+  {
+    "id": "mistral/mistral-5-nano",
+    "uri": "model:mistral/text/light-weights:5preview",
+    "license": "Mistral 5 Ecosystem Open-Weight License",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "current": true
   },
   {
@@ -3521,6 +3537,14 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "sensenova/sensenova-6.9-flash",
+    "uri": "model:sensenova/text/core:6.9",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.sensetime.com/en/news/sensenova-6-9-flash-20261216-1725",
+    "current": true
+  },
+  {
     "id": "stepfun/step-3.5-flash",
     "uri": "model:stepfun/text/light-open:3.5",
     "license": "Apache-2.0",
@@ -3718,6 +3742,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/typesafe/jev-1.14.0.toml",
+    "current": false
+  },
+  {
+    "id": "typesafe/jev-1.16.0",
+    "uri": "model:typesafe/decision/core:1.16.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.typesafe.ai/models.md",
     "current": true
   },
   {
@@ -8379,5 +8411,15 @@ export const SKIPPED = [
     "id": "alibaba/qwen4-max-preview",
     "skip_reason": "snapshot-duplicate",
     "detail": "Superseded and deprecated pre-release preview snapshot of Qwen4 Max (model:alibaba/text/ultra:4)."
+  },
+  {
+    "id": "literal-labs/whittle-9b",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party ternary fine-tune by Literal Labs of Alibaba's Qwen3.5 9B (Hugging Face base_model: Qwen/Qwen3.5-9B; same text scope; SPEC section 3.7)."
+  },
+  {
+    "id": "tether/visionpsy2-850m",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party vision-language fine-tune by Tether QVAC of Alibaba's Qwen3.5 0.8B (Hugging Face base_model: Qwen/Qwen3.5-0.8B; same text scope; SPEC section 3.7)."
   }
 ];
