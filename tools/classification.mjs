@@ -754,6 +754,14 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "ath-maas/ovisocr3",
+    "uri": "model:ath-maas/text/core-ocr-open:3",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/ATH-MaaS/OvisOCR3",
+    "current": true
+  },
+  {
     "id": "baai/bge-m3",
     "uri": "model:baai/embed/core-open:m3",
     "license": "MIT",
@@ -848,6 +856,14 @@ export const CLASSIFICATION = [
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/bytedance-seed/seed-character.toml",
     "current": true
+  },
+  {
+    "id": "bytedance-seed/seed-character-251128",
+    "uri": "model:bytedance-seed/text/core-roleplay:25.11",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/e3c9e7e10f477e01ca431ecf37a4f1c5c5d45942/models/bytedance-seed/seed-character-251128.toml",
+    "current": false
   },
   {
     "id": "bytedance-seed/seed-translation",
@@ -1463,6 +1479,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/736acb896c605c1fbafb31f17d40c9dae8c93ebf/providers/google/models/gemini-4-hydrogen.toml",
+    "current": false
+  },
+  {
+    "id": "google/gemini-helium",
+    "uri": "model:google/text/core:helium",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://aistudio.google.com/docs/models/gemini-helium",
     "current": true
   },
   {
@@ -1915,6 +1939,14 @@ export const CLASSIFICATION = [
     "current": false
   },
   {
+    "id": "meituan/longcat-2.6-flash-preview",
+    "uri": "model:meituan/text/core:2.6preview",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://longcat.ai/platform/docs/change-log",
+    "current": false
+  },
+  {
     "id": "meituan/longcat-2.0",
     "uri": "model:meituan/text/core-open:2.0",
     "license": "MIT",
@@ -2144,7 +2176,8 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://microsoft.ai/news/mai-code-1-1-flash-br-better-faster-at-a-quarter-of-the-cost/",
-    "current": false
+    "current": false,
+    "former_native": { "githubcopilot": "mai-code-1.1-flash" }
   },
   {
     "id": "microsoft/mai-code-2-flash",
@@ -3310,6 +3343,14 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL",
+    "current": false
+  },
+  {
+    "id": "paddlepaddle/paddleocr-vl-1.6",
+    "uri": "model:paddlepaddle/text/core-ocr-open:1.6",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6",
     "current": true
   },
   {
@@ -4233,6 +4274,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/5267124fbd7665693c3375422215717210078d34/models/stepfun/stepaudio-2.5-chat.toml",
+    "current": false
+  },
+  {
+    "id": "stepfun/stepaudio-3-chat",
+    "uri": "model:stepfun/text/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/e3c9e7e10f477e01ca431ecf37a4f1c5c5d45942/models/stepfun/stepaudio-3-chat.toml",
     "current": true
   },
   {
@@ -6225,6 +6274,15 @@ export const INCOMPATIBLE = [
     "conflicts_with": "model:black-forest-labs/image/core-weights:1",
     "detail": "Parallel instruction-editing family (flux-kontext-dev) under FLUX.1 [dev] Non-Commercial License collides on the black-forest-labs/image/core-weights:1 slot held by primary flux-1-dev.",
     "evidence": "https://huggingface.co/black-forest-labs/FLUX.1-Kontext-dev"
+  },
+  {
+    "id": "bytedance-seed/coze-2.2-turbo",
+    "publisher": "bytedance-seed",
+    "name": "Coze 2.2 Turbo",
+    "reason": "slot-collision",
+    "conflicts_with": "model:bytedance-seed/text/core:2.2",
+    "detail": "Parallel Coze enterprise family released alongside Seed 2.2 Turbo at the same version (2.2), context and pricing (~$0.45/$2.23), colliding with primary `bytedance-seed/seed-2.2-turbo` on `model:bytedance-seed/text/core:2.2`.",
+    "evidence": "https://ark.volcengine.com/models/coze-2-2-turbo.md"
   },
   {
     "id": "bytedance-seed/seed-1-6-vision",
@@ -8421,5 +8479,20 @@ export const SKIPPED = [
     "id": "tether/visionpsy2-850m",
     "skip_reason": "third-party-derivation",
     "detail": "Third-party vision-language fine-tune by Tether QVAC of Alibaba's Qwen3.5 0.8B (Hugging Face base_model: Qwen/Qwen3.5-0.8B; same text scope; SPEC section 3.7)."
+  },
+  {
+    "id": "abacusai/smaug-flash",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party agentic-coding fine-tune by Abacus.AI of DeepSeek's DeepSeek V4 Flash 0731 (Hugging Face base_model: deepseek-ai/DeepSeek-V4-Flash-0731; same text scope; SPEC section 3.7)."
+  },
+  {
+    "id": "anthropic/claude-mythos-5-2",
+    "skip_reason": "restricted-not-on-sale",
+    "detail": "Restricted Claude Mythos 5.2 model granted through Anthropic's Cyber and Life Sciences Verification Programs; not publicly on sale for registry inclusion (SPEC.md section 5.1 / 8)."
+  },
+  {
+    "id": "xiaomi/xiaomi-ocr-0",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party OCR fine-tune by Xiaomi of Alibaba's Qwen3.5 0.8B Base (Hugging Face base_model: Qwen/Qwen3.5-0.8B-Base; same text scope; SPEC section 3.7)."
   }
 ];

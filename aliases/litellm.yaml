@@ -72,6 +72,14 @@ model_list:
     litellm_params:
       model: "anthropic/claude-haiku-4-5"
       api_key: os.environ/ANTHROPIC_API_KEY
+  - model_name: "model:google/text/core"
+    litellm_params:
+      model: "gemini/gemini-helium"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/text/core:helium"
+    litellm_params:
+      model: "gemini/gemini-helium"
+      api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/omni/core-rt"
     litellm_params:
       model: "gemini/gemini-4-live"
@@ -103,10 +111,6 @@ model_list:
   - model_name: "model:google/text/high:4"
     litellm_params:
       model: "gemini/gemini-4-neon"
-      api_key: os.environ/GEMINI_API_KEY
-  - model_name: "model:google/text/core"
-    litellm_params:
-      model: "gemini/gemini-4-hydrogen"
       api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/text/core:4"
     litellm_params:

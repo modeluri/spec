@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -1556,6 +1556,17 @@
       "current": false
     },
     {
+      "uri": "model:ath-maas/text/core-ocr-open:3",
+      "native": {
+        "huggingface": "ATH-MaaS/OvisOCR3"
+      },
+      "released": "2026-10-21",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/ATH-MaaS/OvisOCR3",
+      "current": true
+    },
+    {
       "uri": "model:baai/embed/core-open/7b:icl",
       "native": {
         "huggingface": "BAAI/bge-en-icl",
@@ -1886,7 +1897,7 @@
       "native": {
         "bytedance-seed": "doubao-seed-2-2-turbo-261215"
       },
-      "released": "2026-12-15",
+      "released": "2026-12-16",
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/740aa69ddc7111f5f3db95abc68c1424bb7b384b/models/bytedance-seed/seed-2.2-turbo.toml",
@@ -2020,6 +2031,17 @@
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/bytedance-seed/seedance-2.0-mini.toml",
       "current": true
+    },
+    {
+      "uri": "model:bytedance-seed/text/core-roleplay:25.11",
+      "native": {
+        "bytedance-seed": "doubao-seed-character-251128"
+      },
+      "released": "2026-04",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/e3c9e7e10f477e01ca431ecf37a4f1c5c5d45942/models/bytedance-seed/seed-character-251128.toml",
+      "current": false
     },
     {
       "uri": "model:bytedance-seed/text/core-code:2.0",
@@ -2993,6 +3015,19 @@
       "current": true
     },
     {
+      "uri": "model:google/text/core:helium",
+      "native": {
+        "google": "gemini-helium",
+        "openrouter": "google/gemini-helium",
+        "vercel": "google/gemini-helium"
+      },
+      "released": "2026-12-18",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://aistudio.google.com/docs/models/gemini-helium",
+      "current": true
+    },
+    {
       "uri": "model:google/omni/core-rt:4",
       "native": {
         "google": "gemini-4-live"
@@ -3051,7 +3086,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/736acb896c605c1fbafb31f17d40c9dae8c93ebf/providers/google/models/gemini-4-hydrogen.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:google/decision/core:1",
@@ -4371,6 +4406,17 @@
       "current": true
     },
     {
+      "uri": "model:meituan/text/core:2.6preview",
+      "native": {
+        "meituan": "LongCat-2.6-Flash-Preview"
+      },
+      "released": "2026-12-18",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://longcat.ai/platform/docs/change-log",
+      "current": false
+    },
+    {
       "uri": "model:meituan/text/core:2.5",
       "native": {
         "meituan": "LongCat-2.5",
@@ -4898,7 +4944,8 @@
     },
     {
       "uri": "model:microsoft/text/light-code:1.1",
-      "native": {
+      "native": {},
+      "former_native": {
         "githubcopilot": "mai-code-1.1-flash"
       },
       "released": "2026-08-11",
@@ -7323,6 +7370,17 @@
       "current": true
     },
     {
+      "uri": "model:paddlepaddle/text/core-ocr-open:1.6",
+      "native": {
+        "huggingface": "PaddlePaddle/PaddleOCR-VL-1.6"
+      },
+      "released": "2026-05-28",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6",
+      "current": true
+    },
+    {
       "uri": "model:paddlepaddle/text/core-ocr-open:1",
       "native": {
         "huggingface": "PaddlePaddle/PaddleOCR-VL"
@@ -7331,7 +7389,7 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:perceptron/text/core:1.5",
@@ -7629,7 +7687,6 @@
         "openrouter": "reflection/beam-1.0-501b-a23b",
         "vercel": "reflection/beam",
         "huggingface": "reflection/Beam-1.0-501B-A23B",
-        "together": "reflection/Beam-1.0-501B-A23B",
         "ollama": "beam"
       },
       "released": "2026-10-05",
@@ -7951,6 +8008,17 @@
       "current": false
     },
     {
+      "uri": "model:stepfun/text/core:3",
+      "native": {
+        "stepfun": "stepaudio-3-chat"
+      },
+      "released": "2026-12-18",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/e3c9e7e10f477e01ca431ecf37a4f1c5c5d45942/models/stepfun/stepaudio-3-chat.toml",
+      "current": true
+    },
+    {
       "uri": "model:stepfun/text/ultra:5",
       "native": {
         "stepfun": "step-5",
@@ -7987,7 +8055,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/5267124fbd7665693c3375422215717210078d34/models/stepfun/stepaudio-2.5-chat.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:stepfun/text/light-open:3.5",
@@ -9087,7 +9155,6 @@
       "uri": "model:zhipuai/text/core:5",
       "native": {
         "zhipuai": "glm-5-turbo",
-        "openrouter": "z-ai/glm-5-turbo",
         "vercel": "zai/glm-5-turbo"
       },
       "released": "2026-03-15",
@@ -9220,7 +9287,6 @@
       "uri": "model:zhipuai/text/core-open:4.5",
       "native": {
         "zhipuai": "glm-4.5",
-        "openrouter": "z-ai/glm-4.5",
         "vercel": "zai/glm-4.5",
         "huggingface": "zai-org/GLM-4.5"
       },

@@ -1,7 +1,7 @@
 {
   "source": "https://models.dev/catalog.json?type=all",
-  "fetched_at": "2026-12-18",
-  "models_dev_commit": "5b90e3072b714dec911a36dfa628eba1f05e0739",
+  "fetched_at": "2026-12-19",
+  "models_dev_commit": "e3c9e7e10f477e01ca431ecf37a4f1c5c5d45942",
   "carried_over_v2_only": [
     "google/gemini-4-live",
     "google/gemini-3.8-live",
