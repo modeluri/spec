@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -4475,9 +4475,24 @@
       "current": true
     },
     {
+      "uri": "model:meta/text/light-open/30b:1.5",
+      "native": {
+        "openrouter": "meta/muse-glimmer-1.5",
+        "vercel": "meta/muse-glimmer-1.5",
+        "huggingface": "meta-models/Muse-Glimmer-1.5-30B",
+        "deepinfra": "meta-models/Muse-Glimmer-1.5-30B"
+      },
+      "released": "2026-12-18",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "current": true
+    },
+    {
       "uri": "model:meta/text/light:1.1",
       "native": {
         "meta": "muse-ember-1.1",
+        "azure": "muse-ember-1.1",
         "openrouter": "meta/muse-ember-1.1",
         "vercel": "meta/muse-ember-1.1"
       },
@@ -4520,6 +4535,7 @@
       "uri": "model:meta/text/ultra:1.0",
       "native": {
         "meta": "muse-wonder-1.0",
+        "azure": "muse-wonder-1.0",
         "openrouter": "meta/muse-wonder",
         "vercel": "meta/muse-wonder-1.0"
       },
@@ -4533,6 +4549,7 @@
       "uri": "model:meta/text/core:1.3",
       "native": {
         "meta": "muse-spark-1.3",
+        "azure": "muse-spark-1.3",
         "openrouter": "meta/muse-spark-1.3",
         "vercel": "meta/muse-spark-1.3"
       },
@@ -4566,7 +4583,7 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:meta/text/core:1.2",
@@ -4683,8 +4700,7 @@
         "openrouter": "meta-llama/llama-3.3-70b-instruct",
         "vercel": "meta/llama-3.3-70b",
         "huggingface": "meta-llama/Llama-3.3-70B-Instruct",
-        "deepinfra": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
-        "groq": "llama-3.3-70b-versatile"
+        "deepinfra": "meta-llama/Llama-3.3-70B-Instruct-Turbo"
       },
       "released": "2024-12-06",
       "license": "Llama 3.3 Community License",
@@ -4791,8 +4807,7 @@
         "openrouter": "meta-llama/llama-3.1-8b-instruct",
         "vercel": "meta/llama-3.1-8b",
         "huggingface": "meta-llama/Llama-3.1-8B-Instruct",
-        "deepinfra": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
-        "groq": "llama-3.1-8b-instant"
+        "deepinfra": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo"
       },
       "released": "2024-07-23",
       "license": "Llama 3.1 Community License",
@@ -7095,7 +7110,7 @@
     {
       "uri": "model:openai/text/light:o4",
       "native": {
-        "vercel": "openai/o4-mini"
+        "helicone": "o4-mini"
       },
       "released": "2025-04-16",
       "license": "proprietary",
@@ -7169,7 +7184,7 @@
     {
       "uri": "model:openai/text/core:o1",
       "native": {
-        "vercel": "openai/o1"
+        "helicone": "o1"
       },
       "released": "2024-12-05",
       "license": "proprietary",
@@ -8369,7 +8384,6 @@
       "uri": "model:thinkingmachines/text/ultra-open/975b-a41b:1",
       "native": {
         "openrouter": "thinkingmachines/inkling",
-        "vercel": "thinkingmachines/inkling",
         "huggingface": "thinkingmachines/Inkling"
       },
       "released": "2026-07-15",

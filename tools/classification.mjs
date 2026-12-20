@@ -2048,6 +2048,14 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
+    "current": false
+  },
+  {
+    "id": "meta/muse-glimmer-1.5",
+    "uri": "model:meta/text/light-open/30b:1.5",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
     "current": true
   },
   {
@@ -7012,7 +7020,15 @@ export const INCOMPATIBLE = [
     "publisher": "substrate-ai",
     "name": "Orion Plus",
     "reason": "rolling-alias",
-    "detail": "Unpinned ID (pinned: false in the Serenity Edge model list) that follows the Orion family to its next version; the pinned release orion-plus-26.1 is not listed in models.dev.",
+    "detail": "Unpinned ID (pinned: false in the Serenity Edge model list) that follows the Orion family to its next version; since 18 December 2026 it resolves to the pinned release orion-plus-27.1.",
+    "evidence": "https://docs.serenityedge.ai/docs/models/"
+  },
+  {
+    "id": "substrate-ai/orion-plus-27.1",
+    "publisher": "substrate-ai",
+    "name": "Orion Plus 27.1",
+    "reason": "missing-evidence",
+    "detail": "The provider documents each Orion ID as the configuration it recommends for a kind of workload (sampling defaults, prompt handling, serving) and its own fine-tuned Orion models as still in preparation, without naming the underlying weights, so the publisher cannot be verified.",
     "evidence": "https://docs.serenityedge.ai/docs/models/"
   },
   {
@@ -7109,6 +7125,15 @@ export const INCOMPATIBLE = [
     "conflicts_with": "model:xiaomi/text/core-open:2.6",
     "detail": "Separate MIT checkpoint of MiMo-V2.6-Flash distilled from domain teachers to cut repeated tool calls, with no registered special to tell it apart, colliding with `xiaomi/mimo-v2.6-flash` on `model:xiaomi/text/core-open:2.6`.",
     "evidence": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD"
+  },
+  {
+    "id": "xiaomi/mimo-v2.6-pro-mopd",
+    "publisher": "xiaomi",
+    "name": "MiMo-V2.6-Pro-MOPD",
+    "reason": "slot-collision",
+    "conflicts_with": "model:xiaomi/text/high-open:2.6",
+    "detail": "Separate MIT checkpoint of MiMo-V2.6-Pro distilled from domain teachers to cut repeated tool calls, with no registered special to tell it apart, colliding with `xiaomi/mimo-v2.6-pro` on `model:xiaomi/text/high-open:2.6`.",
+    "evidence": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-MOPD"
   },
   {
     "id": "zhipuai/glm-4.5v",
@@ -8494,5 +8519,10 @@ export const SKIPPED = [
     "id": "xiaomi/xiaomi-ocr-0",
     "skip_reason": "third-party-derivation",
     "detail": "Third-party OCR fine-tune by Xiaomi of Alibaba's Qwen3.5 0.8B Base (Hugging Face base_model: Qwen/Qwen3.5-0.8B-Base; same text scope; SPEC section 3.7)."
+  },
+  {
+    "id": "affine/affine-i-9b",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party agentic-coding fine-tune by Affine (Bittensor Subnet 120) of Xiaomi's MiMo-V2.6-Distill-Qwen-9B, itself derived from Alibaba's Qwen3.5 9B (Hugging Face base_model: XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B; same text scope; SPEC section 3.7)."
   }
 ];

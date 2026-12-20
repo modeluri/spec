@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "license": "CC0-1.0",
   "note": "Real models from https://models.dev that cannot be assigned a canonical model URI under SPEC.md v0.3.0 without bending the grammar or guessing unverifiable facts. A resolver never resolves entries from this file. See SPEC.md, section 5.1.",
   "entries": [
@@ -1604,7 +1604,15 @@
       "publisher": "substrate-ai",
       "name": "Orion Plus",
       "reason": "rolling-alias",
-      "detail": "Unpinned ID (pinned: false in the Serenity Edge model list) that follows the Orion family to its next version; the pinned release orion-plus-26.1 is not listed in models.dev.",
+      "detail": "Unpinned ID (pinned: false in the Serenity Edge model list) that follows the Orion family to its next version; since 18 December 2026 it resolves to the pinned release orion-plus-27.1.",
+      "evidence": "https://docs.serenityedge.ai/docs/models/"
+    },
+    {
+      "id": "substrate-ai/orion-plus-27.1",
+      "publisher": "substrate-ai",
+      "name": "Orion Plus 27.1",
+      "reason": "missing-evidence",
+      "detail": "The provider documents each Orion ID as the configuration it recommends for a kind of workload (sampling defaults, prompt handling, serving) and its own fine-tuned Orion models as still in preparation, without naming the underlying weights, so the publisher cannot be verified.",
       "evidence": "https://docs.serenityedge.ai/docs/models/"
     },
     {
@@ -1773,6 +1781,15 @@
       "conflicts_with": "model:xiaomi/text/core-open:2.6",
       "detail": "Separate MIT checkpoint of MiMo-V2.6-Flash distilled from domain teachers to cut repeated tool calls, with no registered special to tell it apart, colliding with `xiaomi/mimo-v2.6-flash` on `model:xiaomi/text/core-open:2.6`.",
       "evidence": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD"
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-pro-mopd",
+      "publisher": "xiaomi",
+      "name": "MiMo-V2.6-Pro-MOPD",
+      "reason": "slot-collision",
+      "conflicts_with": "model:xiaomi/text/high-open:2.6",
+      "detail": "Separate MIT checkpoint of MiMo-V2.6-Pro distilled from domain teachers to cut repeated tool calls, with no registered special to tell it apart, colliding with `xiaomi/mimo-v2.6-pro` on `model:xiaomi/text/high-open:2.6`.",
+      "evidence": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-MOPD"
     },
     {
       "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
