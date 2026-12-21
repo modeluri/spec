@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -2286,7 +2286,6 @@
     {
       "uri": "model:cloudflare/decision/light-open/9b:1",
       "native": {
-        "deepinfra": "Cloudflare/clef-flash",
         "huggingface": "Cloudflare/clef-flash"
       },
       "released": "2026-10-01",
@@ -4024,8 +4023,7 @@
         "inclusionai": "Ling-3.0-flash",
         "openrouter": "inclusionai/ling-3.0-flash",
         "vercel": "inclusionai/ling-3.0-flash",
-        "huggingface": "inclusionAI/Ling-3.0-flash",
-        "deepinfra": "inclusionAI/Ling-3.0-flash"
+        "huggingface": "inclusionAI/Ling-3.0-flash"
       },
       "released": "2026-07-23",
       "license": "MIT",
@@ -6032,8 +6030,22 @@
       "current": true
     },
     {
-      "uri": "model:nace-ai/decision/high-finance:1",
+      "uri": "model:nace-ai/decision/high:2",
       "native": {
+        "openrouter": "nace-ai/drex-max-v2",
+        "vercel": "nace-ai/drex-max-v2",
+        "deepinfra": "nace-ai/drex-max-v2"
+      },
+      "released": "2026-12-11",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://console.nace.ai/docs/drex/reference/models",
+      "current": true
+    },
+    {
+      "uri": "model:nace-ai/decision/high-finance:1",
+      "native": {},
+      "former_native": {
         "openrouter": "nace-ai/drex-max-finance",
         "deepinfra": "nace-ai/drex-max-finance"
       },
@@ -6041,36 +6053,33 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://console.nace.ai/docs/drex/reference/models",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:nace-ai/decision/high-weights/27b:1",
       "native": {
-        "openrouter": "nace-ai/drex-max",
-        "deepinfra": "nace-ai/drex-max"
+        "huggingface": "nace-ai/drex-max-v1"
       },
       "released": "2026-10-14",
       "license": "Nace.AI Open RAIL-M",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/nace-ai/drex-max-v1",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:nace-ai/decision/core-weights/35b-a3b:2.0",
       "native": {
-        "deepinfra": "nace-ai/drex-v2.0",
         "huggingface": "nace-ai/drex-v2.0"
       },
       "released": "2026-10-06",
       "license": "Nace.AI Open RAIL-M",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/nace-ai/drex-v2.0",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:nace-ai/decision/core-weights:1.5",
       "native": {
-        "deepinfra": "nace-ai/drex-v1.5",
         "huggingface": "nace-ai/drex-v1.5"
       },
       "released": "2026-09-28",

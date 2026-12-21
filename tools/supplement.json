@@ -155,6 +155,19 @@
           "url": "https://huggingface.co/Salesforce/moirai-1.1-R-small"
         }
       ]
+    },
+    "nace-ai/drex-max": {
+      "id": "nace-ai/drex-max",
+      "name": "Drex Max",
+      "release_date": "2026-10-14",
+      "open_weights": true,
+      "license": "Nace.AI Open RAIL-M",
+      "weights": [
+        {
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/nace-ai/drex-max-v1"
+        }
+      ]
     }
   },
   "providers": {}

@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "license": "CC0-1.0",
   "note": "Real models from https://models.dev that cannot be assigned a canonical model URI under SPEC.md v0.3.0 without bending the grammar or guessing unverifiable facts. A resolver never resolves entries from this file. See SPEC.md, section 5.1.",
   "entries": [
@@ -835,14 +835,6 @@
       "reason": "missing-evidence",
       "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
       "evidence": "https://leonardo.ai/news/lucid-origin-ai-image-model"
-    },
-    {
-      "id": "meta/muse-video",
-      "publisher": "meta",
-      "name": "Muse Video",
-      "reason": "missing-evidence",
-      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one. Previewed only, with a single aggregator host.",
-      "evidence": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
     },
     {
       "id": "microsoft/phi-4-mini-reasoning",

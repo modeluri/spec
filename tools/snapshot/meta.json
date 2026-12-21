@@ -1,7 +1,7 @@
 {
   "source": "https://models.dev/catalog.json?type=all",
-  "fetched_at": "2026-12-20",
-  "models_dev_commit": "04ac3247560d69ea6c23e1b53964792056fe6e3f",
+  "fetched_at": "2026-12-21",
+  "models_dev_commit": "7918c86376b10ac9e82b8b15380de9b455d27314",
   "carried_over_v2_only": [
     "google/gemini-4-live",
     "google/gemini-3.8-live",
@@ -48,8 +48,8 @@
     "bytedance-seed/seedance-2.5-flash",
     "minimax/MiniMax-H3-Max",
     "mistral/codestral-embed-2505",
-    "nace-ai/drex-max",
     "nace-ai/drex-max-finance",
+    "nace-ai/drex-max-v2",
     "nvidia/nemotron-3.5-embed-1b",
     "nvidia/nemotron-3.5-embed-8b",
     "nvidia/nemotron-3-embed-1b",
@@ -277,7 +277,6 @@
     "perplexity/pplx-embed-context-v1-0.6b",
     "inception/mercury-decide",
     "morph/reflex",
-    "meta/muse-video",
     "sarvam/sarvam-prism",
     "tencent/kinfra-text-embedding-4b",
     "tencent/kinfra-text-embedding-0.6b",

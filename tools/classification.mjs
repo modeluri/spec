@@ -2629,7 +2629,7 @@ export const CLASSIFICATION = [
     "license": "Nace.AI Open RAIL-M",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/nace-ai/drex-v2.0",
-    "current": true
+    "current": false
   },
   {
     "id": "nex-agi/nex-n2-pro",
@@ -4546,11 +4546,20 @@ export const CLASSIFICATION = [
     "license": "Nace.AI Open RAIL-M",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/nace-ai/drex-max-v1",
-    "current": true
+    "current": false
   },
   {
     "id": "nace-ai/drex-max-finance",
     "uri": "model:nace-ai/decision/high-finance:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://console.nace.ai/docs/drex/reference/models",
+    "current": false,
+    "former_native": { "openrouter": "nace-ai/drex-max-finance", "deepinfra": "nace-ai/drex-max-finance" }
+  },
+  {
+    "id": "nace-ai/drex-max-v2",
+    "uri": "model:nace-ai/decision/high:2",
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://console.nace.ai/docs/drex/reference/models",
@@ -7458,14 +7467,6 @@ export const INCOMPATIBLE = [
     "evidence": "https://docs.morphllm.com/models/reflex"
   },
   {
-    "id": "meta/muse-video",
-    "publisher": "meta",
-    "name": "Muse Video",
-    "reason": "missing-evidence",
-    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one. Previewed only, with a single aggregator host.",
-    "evidence": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/"
-  },
-  {
     "id": "sarvam/sarvam-prism",
     "publisher": "sarvam",
     "name": "Sarvam Prism",
@@ -8524,5 +8525,20 @@ export const SKIPPED = [
     "id": "affine/affine-i-9b",
     "skip_reason": "third-party-derivation",
     "detail": "Third-party agentic-coding fine-tune by Affine (Bittensor Subnet 120) of Xiaomi's MiMo-V2.6-Distill-Qwen-9B, itself derived from Alibaba's Qwen3.5 9B (Hugging Face base_model: XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B; same text scope; SPEC section 3.7)."
+  },
+  {
+    "id": "allenai/molmo3-4b",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party vision-language fine-tune by Ai2 of Alibaba's Qwen3 4B Instruct 2507 with Google's SigLIP 2 vision encoder (Hugging Face base_model: Qwen/Qwen3-4B-Instruct-2507; same text scope; SPEC section 3.7)."
+  },
+  {
+    "id": "prime-intellect/intellect-4",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party agentic post-train by Prime Intellect of DeepSeek's DeepSeek V4 Flash Base (Hugging Face base_model: deepseek-ai/DeepSeek-V4-Flash-Base; same text scope; SPEC section 3.7)."
+  },
+  {
+    "id": "xiaofengalg/mechvl-4b-rl",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party mechanical-drawing fine-tune by XiaofengAlg of its own MechVL-4B-SFT, itself derived from Alibaba's Qwen3-VL 4B Instruct (Hugging Face base_model: XiaofengAlg/MechVL-4B-SFT; same text scope; SPEC section 3.7)."
   }
 ];
