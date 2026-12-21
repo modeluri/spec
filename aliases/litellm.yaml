@@ -82,7 +82,59 @@ model_list:
       api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/omni/core-rt"
     litellm_params:
-      model: "gemini/gemini-4-live"
+      model: "gemini/gemini-live-1"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/omni/core-rt:1"
+    litellm_params:
+      model: "gemini/gemini-live-1"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/omni/high-rt"
+    litellm_params:
+      model: "gemini/gemini-live-duplex-1"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/omni/high-rt:1"
+    litellm_params:
+      model: "gemini/gemini-live-duplex-1"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/audio/core"
+    litellm_params:
+      model: "gemini/lyria-4"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/audio/core:4"
+    litellm_params:
+      model: "gemini/lyria-4"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/decision/core"
+    litellm_params:
+      model: "gemini/gemini-decision-2"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/decision/core:2"
+    litellm_params:
+      model: "gemini/gemini-decision-2"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/transcribe/core-rt"
+    litellm_params:
+      model: "gemini/gemini-transcribe-live-1"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/transcribe/core-rt:1"
+    litellm_params:
+      model: "gemini/gemini-transcribe-live-1"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/transcribe/core"
+    litellm_params:
+      model: "gemini/gemini-transcribe-1"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/transcribe/core:1"
+    litellm_params:
+      model: "gemini/gemini-transcribe-1"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/image/core"
+    litellm_params:
+      model: "gemini/gemini-nano-banana-3"
+      api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/image/core:3"
+    litellm_params:
+      model: "gemini/gemini-nano-banana-3"
       api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/omni/core-rt:4"
     litellm_params:
@@ -115,10 +167,6 @@ model_list:
   - model_name: "model:google/text/core:4"
     litellm_params:
       model: "gemini/gemini-4-hydrogen"
-      api_key: os.environ/GEMINI_API_KEY
-  - model_name: "model:google/decision/core"
-    litellm_params:
-      model: "gemini/gemini-decision-1"
       api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/decision/core:1"
     litellm_params:
@@ -156,10 +204,6 @@ model_list:
     litellm_params:
       model: "gemini/gemini-3.8-live"
       api_key: os.environ/GEMINI_API_KEY
-  - model_name: "model:google/audio/core"
-    litellm_params:
-      model: "gemini/lyria-3.5"
-      api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/audio/core:3.5"
     litellm_params:
       model: "gemini/lyria-3.5"
@@ -172,17 +216,9 @@ model_list:
     litellm_params:
       model: "gemini/gemini-3.8-flash"
       api_key: os.environ/GEMINI_API_KEY
-  - model_name: "model:google/transcribe/core-rt"
-    litellm_params:
-      model: "gemini/gemini-3.5-transcribe-live"
-      api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/transcribe/core-rt:3.5"
     litellm_params:
       model: "gemini/gemini-3.5-transcribe-live"
-      api_key: os.environ/GEMINI_API_KEY
-  - model_name: "model:google/transcribe/core"
-    litellm_params:
-      model: "gemini/gemini-3.5-transcribe"
       api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/transcribe/core:3.5"
     litellm_params:
@@ -308,6 +344,10 @@ model_list:
     litellm_params:
       model: "gemini/gemini-3-flash-preview"
       api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/omni/core-rt:2.5"
+    litellm_params:
+      model: "gemini/gemini-2.5-flash-native-audio-preview-12-2025"
+      api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/image/core:2.5"
     litellm_params:
       model: "gemini/gemini-2.5-flash-image"
@@ -432,6 +472,10 @@ model_list:
     litellm_params:
       model: "openai/gpt-realtime-2.1-mini"
       api_key: os.environ/OPENAI_API_KEY
+  - model_name: "model:openai/omni/core-rt:2"
+    litellm_params:
+      model: "openai/gpt-realtime-2"
+      api_key: os.environ/OPENAI_API_KEY
   - model_name: "model:openai/omni/core-translate"
     litellm_params:
       model: "openai/gpt-realtime-translate"
@@ -504,6 +548,22 @@ model_list:
     litellm_params:
       model: "openai/gpt-5.1"
       api_key: os.environ/OPENAI_API_KEY
+  - model_name: "model:openai/omni/light-rt:1"
+    litellm_params:
+      model: "openai/gpt-realtime-mini"
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: "model:openai/omni/light:1"
+    litellm_params:
+      model: "openai/gpt-audio-mini"
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: "model:openai/omni/core-rt:1"
+    litellm_params:
+      model: "openai/gpt-realtime"
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: "model:openai/omni/core:1"
+    litellm_params:
+      model: "openai/gpt-audio"
+      api_key: os.environ/OPENAI_API_KEY
   - model_name: "model:openai/text/core:4.1"
     litellm_params:
       model: "openai/gpt-4.1"
@@ -511,6 +571,18 @@ model_list:
   - model_name: "model:openai/text/light:4.1"
     litellm_params:
       model: "openai/gpt-4.1-mini"
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: "model:openai/transcribe/core:4o"
+    litellm_params:
+      model: "openai/gpt-4o-transcribe"
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: "model:openai/transcribe/light:4o"
+    litellm_params:
+      model: "openai/gpt-4o-mini-transcribe"
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: "model:openai/tts/light:4o"
+    litellm_params:
+      model: "openai/gpt-4o-mini-tts"
       api_key: os.environ/OPENAI_API_KEY
   - model_name: "model:openai/text/light:4o"
     litellm_params:
@@ -535,6 +607,14 @@ model_list:
   - model_name: "model:openai/embed/light:3"
     litellm_params:
       model: "openai/text-embedding-3-small"
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: "model:openai/tts/core:1"
+    litellm_params:
+      model: "openai/tts-1"
+      api_key: os.environ/OPENAI_API_KEY
+  - model_name: "model:openai/tts/high:1"
+    litellm_params:
+      model: "openai/tts-1-hd"
       api_key: os.environ/OPENAI_API_KEY
   - model_name: "model:openai/embed/core:002"
     litellm_params:

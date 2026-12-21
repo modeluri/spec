@@ -118,6 +118,18 @@
       "current": true
     },
     {
+      "uri": "model:alibaba/audio/core:3.1",
+      "native": {
+        "alibaba": "qwen-audio-3.1-tts-next",
+        "openrouter": "qwen/qwen-audio-3.1-tts-next"
+      },
+      "released": "2026-10-22",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/alibaba/qwen-audio-3.1-tts-next.toml",
+      "current": true
+    },
+    {
       "uri": "model:alibaba/tts/core:3.1",
       "native": {
         "alibaba": "qwen-audio-3.1-tts-plus",
@@ -1523,6 +1535,28 @@
       "current": true
     },
     {
+      "uri": "model:assemblyai/tts/core:1.1",
+      "native": {
+        "openrouter": "assemblyai/assemblyai-tts-1-1"
+      },
+      "released": "2026-12-07",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/assemblyai/assemblyai-tts-1-1.toml",
+      "current": true
+    },
+    {
+      "uri": "model:assemblyai/tts/core:1",
+      "native": {
+        "openrouter": "assemblyai/assemblyai-tts-1"
+      },
+      "released": "2026-10-27",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/assemblyai/assemblyai-tts-1.toml",
+      "current": false
+    },
+    {
       "uri": "model:assemblyai/transcribe/core:3.6",
       "native": {
         "openrouter": "assemblyai/universal-3-6-pro"
@@ -1761,6 +1795,17 @@
       "current": true
     },
     {
+      "uri": "model:black-forest-labs/video/core:3.1",
+      "native": {
+        "openrouter": "black-forest-labs/flux-3-1-video"
+      },
+      "released": "2026-12-09",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/black-forest-labs/flux-3.1-video.toml",
+      "current": true
+    },
+    {
       "uri": "model:black-forest-labs/image/core:3.1",
       "native": {
         "openrouter": "black-forest-labs/flux-3-1-image"
@@ -1802,7 +1847,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://docs.bfl.ml/release-notes",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:black-forest-labs/image/light-open:2",
@@ -1904,6 +1949,18 @@
       "current": true
     },
     {
+      "uri": "model:bytedance-seed/video/core:2.6",
+      "native": {
+        "bytedance-seed": "doubao-seedance-2-6-261215",
+        "openrouter": "bytedance/seedance-2.6"
+      },
+      "released": "2026-12-16",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/bytedance-seed/seedance-2.6.toml",
+      "current": true
+    },
+    {
       "uri": "model:bytedance-seed/video/light:2.5",
       "native": {
         "bytedance-seed": "doubao-seedance-2-5-flash-261115",
@@ -1961,7 +2018,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:bytedance-seed/audio/core:1",
@@ -2259,6 +2316,17 @@
       "current": true
     },
     {
+      "uri": "model:cartesia/tts/core:3",
+      "native": {
+        "opencode": "sonic-3"
+      },
+      "released": "2025-10-27",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.cartesia.ai/build-with-cartesia/tts-models/older-models",
+      "current": false
+    },
+    {
       "uri": "model:cloudflare/decision/core-open:2",
       "native": {
         "cloudflare": "@cf/cloudflare/clef-2",
@@ -2292,6 +2360,30 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/Cloudflare/clef-flash",
+      "current": true
+    },
+    {
+      "uri": "model:cohere/transcribe/core-open:2",
+      "native": {
+        "cohere": "cohere-transcribe-2.0",
+        "openrouter": "cohere/transcribe-2"
+      },
+      "released": "2026-12-07",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "current": true
+    },
+    {
+      "uri": "model:cohere/transcribe/nano-open:2",
+      "native": {
+        "cohere": "cohere-transcribe-2.0-nano",
+        "openrouter": "cohere/transcribe-2-nano"
+      },
+      "released": "2026-12-07",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
       "current": true
     },
     {
@@ -2394,7 +2486,7 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:cohere/text/light-weights:1",
@@ -2591,6 +2683,17 @@
       "tier_source": "registry",
       "evidence": "https://deepgram.com/learn/introducing-nova-3-speech-to-text-api",
       "current": true
+    },
+    {
+      "uri": "model:deepgram/tts/core:1",
+      "native": {
+        "cloudflareworkersai": "@cf/deepgram/aura-1"
+      },
+      "released": "2024-03-12",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/deepgram/aura-1.toml",
+      "current": false
     },
     {
       "uri": "model:deepreinforce/text/ultra-code-open:1.5",
@@ -2948,6 +3051,28 @@
       "current": true
     },
     {
+      "uri": "model:fish-audio/transcribe/core:2",
+      "native": {
+        "openrouter": "fish-audio/transcribe-2-pro:free"
+      },
+      "released": "2026-12-02",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.fish.audio/developer-guide/models-pricing/models/transcribe-2",
+      "current": true
+    },
+    {
+      "uri": "model:fish-audio/tts/core:3",
+      "native": {
+        "openrouter": "fish-audio/s3-pro"
+      },
+      "released": "2026-12-02",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro",
+      "current": true
+    },
+    {
       "uri": "model:fish-audio/transcribe/core:1",
       "native": {
         "openrouter": "fish-audio/transcribe-1-pro"
@@ -2956,7 +3081,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/fish-audio/transcribe-1-pro.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:fish-audio/tts/core:2.1",
@@ -2967,7 +3092,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/fish-audio/s2.1-pro.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:fish-audio/tts/core-weights/4.6b:2",
@@ -2989,7 +3114,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/fish-audio/transcribe-1.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:fish-audio/tts/core:1",
@@ -3027,6 +3152,96 @@
       "current": true
     },
     {
+      "uri": "model:google/omni/core-rt:1",
+      "native": {
+        "google": "gemini-live-1",
+        "vercel": "google/gemini-live-1"
+      },
+      "released": "2026-12-16",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://aistudio.google.com/docs/models/gemini-live-1",
+      "current": true
+    },
+    {
+      "uri": "model:google/omni/high-rt:1",
+      "native": {
+        "google": "gemini-live-duplex-1",
+        "vercel": "google/gemini-live-duplex-1"
+      },
+      "released": "2026-12-16",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+      "current": true
+    },
+    {
+      "uri": "model:google/audio/core:4",
+      "native": {
+        "google": "lyria-4",
+        "openrouter": "google/lyria-4"
+      },
+      "released": "2026-12-15",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://aistudio.google.com/docs/models/lyria-4",
+      "current": true
+    },
+    {
+      "uri": "model:google/decision/core:2",
+      "native": {
+        "google": "gemini-decision-2",
+        "vertex": "gemini-decision-2",
+        "openrouter": "google/gemini-decision-2",
+        "vercel": "google/gemini-decision-2"
+      },
+      "released": "2026-12-15",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://aistudio.google.com/docs/models/gemini-decision-2",
+      "current": true
+    },
+    {
+      "uri": "model:google/transcribe/core-rt:1",
+      "native": {
+        "google": "gemini-transcribe-live-1",
+        "vertex": "gemini-transcribe-live-1",
+        "vercel": "google/gemini-transcribe-live-1"
+      },
+      "released": "2026-12-10",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://aistudio.google.com/docs/models/gemini-transcribe-live-1",
+      "current": true
+    },
+    {
+      "uri": "model:google/transcribe/core:1",
+      "native": {
+        "google": "gemini-transcribe-1",
+        "vertex": "gemini-transcribe-1",
+        "vercel": "google/gemini-transcribe-1"
+      },
+      "released": "2026-12-10",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://aistudio.google.com/docs/models/gemini-transcribe-1",
+      "current": true
+    },
+    {
+      "uri": "model:google/image/core:3",
+      "native": {
+        "google": "gemini-nano-banana-3",
+        "vertex": "gemini-nano-banana-3",
+        "openrouter": "google/gemini-nano-banana-3",
+        "vercel": "google/gemini-nano-banana-3"
+      },
+      "released": "2026-12-08",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://aistudio.google.com/docs/models/gemini-nano-banana-3",
+      "current": true
+    },
+    {
       "uri": "model:google/omni/core-rt:4",
       "native": {
         "google": "gemini-4-live"
@@ -3035,7 +3250,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://aistudio.google.com/docs/models/gemini-4-live",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:google/omni/core-translate:4",
@@ -3098,7 +3313,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://aistudio.google.com/docs/models/gemini-decision-1",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:google/text/ultra:4",
@@ -3189,7 +3404,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://aistudio.google.com/docs/models/lyria-3.5",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:google/text/light:3.8",
@@ -3216,7 +3431,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-3.5-transcribe-live.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:google/transcribe/core:3.5",
@@ -3230,7 +3445,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://aistudio.google.com/docs/models/gemini-3.5-transcribe",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:google/timeseries/core-weights:3.0",
@@ -3551,6 +3766,17 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-3-flash-preview.toml",
+      "current": false
+    },
+    {
+      "uri": "model:google/omni/core-rt:2.5",
+      "native": {
+        "google": "gemini-2.5-flash-native-audio-preview-12-2025"
+      },
+      "released": "2025-12-12",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/google/gemini-2.5-flash-native-audio-preview-12-2025.toml",
       "current": false
     },
     {
@@ -4179,6 +4405,17 @@
       "current": true
     },
     {
+      "uri": "model:kuaishou/video/core:4.5preview",
+      "native": {
+        "cloudflareaigateway": "klingai/kling-v4-5-preview"
+      },
+      "released": "2026-12-14",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/kuaishou/kling-v4.5-preview.toml",
+      "current": false
+    },
+    {
       "uri": "model:kuaishou/image/core:4.0",
       "native": {
         "cloudflareaigateway": "klingai/kling-v4-image"
@@ -4278,6 +4515,18 @@
       "current": false
     },
     {
+      "uri": "model:langchain/decision/core:1",
+      "native": {
+        "openrouter": "langchain/raven-1:free",
+        "vercel": "langchain/raven-1"
+      },
+      "released": "2026-12-16",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/langchain/raven-1.toml",
+      "current": true
+    },
+    {
       "uri": "model:leonardo/image/core:1.0",
       "native": {
         "cloudflareworkersai": "@cf/leonardo/phoenix-1.0"
@@ -4308,6 +4557,17 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/lightonai/LightOnOCR-3-0.8B",
+      "current": true
+    },
+    {
+      "uri": "model:lightonai/text/core-ocr-open/4b:3",
+      "native": {
+        "munito": "lightonai/lightonocr-3-4b"
+      },
+      "released": "2026-10-06",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/lightonai/LightOnOCR-3-4B",
       "current": true
     },
     {
@@ -4487,6 +4747,43 @@
       "current": true
     },
     {
+      "uri": "model:meta/omni/core-rt:1.0",
+      "native": {
+        "vercel": "meta/muse-realtime-voice-1.0"
+      },
+      "released": "2026-12-17",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/meta/muse-realtime-voice-1.0.toml",
+      "current": true
+    },
+    {
+      "uri": "model:meta/image/core:2.0",
+      "native": {
+        "meta": "muse-image-2.0",
+        "openrouter": "meta/muse-image-2",
+        "vercel": "meta/muse-image-2.0"
+      },
+      "released": "2026-12-16",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/meta/muse-image-2.0.toml",
+      "current": true
+    },
+    {
+      "uri": "model:meta/video/core:2.0",
+      "native": {
+        "meta": "muse-video-2.0",
+        "openrouter": "meta/muse-video-2",
+        "vercel": "meta/muse-video-2.0"
+      },
+      "released": "2026-12-16",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/meta/muse-video-2.0.toml",
+      "current": true
+    },
+    {
       "uri": "model:meta/text/light:1.1",
       "native": {
         "meta": "muse-ember-1.1",
@@ -4607,7 +4904,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://developer.meta.com/ai/resources/blog/build-with-muse-Image/",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:meta/text/core:1.1",
@@ -4980,6 +5277,17 @@
       "current": false
     },
     {
+      "uri": "model:microsoft/image/core:2.5",
+      "native": {
+        "tokenrouter": "microsoft/mai-image-2.5"
+      },
+      "released": "2026-06-02",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/microsoft/mai-image-2.5.toml",
+      "current": false
+    },
+    {
       "uri": "model:microsoft/transcribe/core:1.5",
       "native": {
         "openrouter": "microsoft/mai-transcribe-1.5"
@@ -5001,6 +5309,17 @@
       "tier_source": "registry",
       "evidence": "https://microsoft.ai/news/mai-voice-2/",
       "current": false
+    },
+    {
+      "uri": "model:microsoft/embed/core-open/0.6b:1",
+      "native": {
+        "munito": "microsoft/harrier-oss-v1-0.6b"
+      },
+      "released": "2026-03-30",
+      "license": "MIT",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/microsoft/harrier-oss-v1-0.6b",
+      "current": true
     },
     {
       "uri": "model:microsoft/text/core-open:4",
@@ -5688,6 +6007,17 @@
       "current": true
     },
     {
+      "uri": "model:mistral/text/core-ocr:2",
+      "native": {
+        "vertex": "mistral-ocr-2505"
+      },
+      "released": "2025-05-22",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/mistral/mistral-ocr-2505.toml",
+      "current": false
+    },
+    {
       "uri": "model:mistral/text/high:3",
       "native": {
         "edenai": "mistral-medium-3"
@@ -6153,6 +6483,19 @@
       "tier_source": "registry",
       "evidence": "https://huggingface.co/nomic-ai/nomic-embed-text-v1",
       "current": false
+    },
+    {
+      "uri": "model:nvidia/decision/core-weights/8b:3.5",
+      "native": {
+        "nvidia": "nvidia/nemotron-3.5-decision-8b",
+        "openrouter": "nvidia/nemotron-3.5-decision-8b",
+        "deepinfra": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"
+      },
+      "released": "2026-12-15",
+      "license": "OpenMDW-1.1",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "current": true
     },
     {
       "uri": "model:nvidia/rerank/core-weights/1b:3.5",
@@ -6661,6 +7004,18 @@
       "current": true
     },
     {
+      "uri": "model:openai/omni/core-rt:2",
+      "native": {
+        "openai": "gpt-realtime-2",
+        "vercel": "openai/gpt-realtime-2"
+      },
+      "released": "2026-05-07",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/deprecations",
+      "current": false
+    },
+    {
       "uri": "model:openai/omni/core-translate:1",
       "native": {
         "openai": "gpt-realtime-translate"
@@ -6968,6 +7323,41 @@
       "current": false
     },
     {
+      "uri": "model:openai/image/light:1",
+      "native": {
+        "azure": "gpt-image-1-mini"
+      },
+      "released": "2025-10-06",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/deprecations",
+      "current": false
+    },
+    {
+      "uri": "model:openai/omni/light-rt:1",
+      "native": {
+        "openai": "gpt-realtime-mini",
+        "vercel": "openai/gpt-realtime-mini"
+      },
+      "released": "2025-10-06",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/deprecations",
+      "current": false
+    },
+    {
+      "uri": "model:openai/omni/light:1",
+      "native": {
+        "openai": "gpt-audio-mini",
+        "openrouter": "openai/gpt-audio-mini"
+      },
+      "released": "2025-10-06",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/deprecations",
+      "current": false
+    },
+    {
       "uri": "model:openai/text/ultra:5",
       "native": {
         "azure": "gpt-5-pro"
@@ -6987,6 +7377,29 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/openai/gpt-5-codex.toml",
+      "current": false
+    },
+    {
+      "uri": "model:openai/omni/core-rt:1",
+      "native": {
+        "openai": "gpt-realtime"
+      },
+      "released": "2025-08-28",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/deprecations",
+      "current": false
+    },
+    {
+      "uri": "model:openai/omni/core:1",
+      "native": {
+        "openai": "gpt-audio",
+        "openrouter": "openai/gpt-audio"
+      },
+      "released": "2025-08-28",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/deprecations",
       "current": false
     },
     {
@@ -7169,6 +7582,43 @@
       "current": false
     },
     {
+      "uri": "model:openai/transcribe/core:4o",
+      "native": {
+        "openai": "gpt-4o-transcribe",
+        "openrouter": "openai/gpt-4o-transcribe",
+        "vercel": "openai/gpt-4o-transcribe"
+      },
+      "released": "2025-03-20",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/deprecations",
+      "current": false
+    },
+    {
+      "uri": "model:openai/transcribe/light:4o",
+      "native": {
+        "openai": "gpt-4o-mini-transcribe",
+        "openrouter": "openai/gpt-4o-mini-transcribe",
+        "vercel": "openai/gpt-4o-mini-transcribe"
+      },
+      "released": "2025-03-20",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/deprecations",
+      "current": false
+    },
+    {
+      "uri": "model:openai/tts/light:4o",
+      "native": {
+        "openai": "gpt-4o-mini-tts"
+      },
+      "released": "2025-03-20",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/deprecations",
+      "current": false
+    },
+    {
       "uri": "model:openai/text/ultra:o1",
       "native": {
         "poe": "openai/o1-pro"
@@ -7302,6 +7752,30 @@
       "tier_source": "registry",
       "evidence": "https://huggingface.co/openai/whisper-large-v3",
       "current": true
+    },
+    {
+      "uri": "model:openai/tts/core:1",
+      "native": {
+        "openai": "tts-1",
+        "vercel": "openai/tts-1"
+      },
+      "released": "2023-11-06",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/deprecations",
+      "current": false
+    },
+    {
+      "uri": "model:openai/tts/high:1",
+      "native": {
+        "openai": "tts-1-hd",
+        "vercel": "openai/tts-1-hd"
+      },
+      "released": "2023-11-06",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.openai.com/api/docs/deprecations",
+      "current": false
     },
     {
       "uri": "model:openai/text/core:3.5",
@@ -7438,6 +7912,17 @@
       "current": false
     },
     {
+      "uri": "model:perplexity/decision/core-open/27b:1.3",
+      "native": {
+        "munito": "perplexity-ai/pplx-decider-v1.3"
+      },
+      "released": "2026-11-12",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/perplexity-ai/pplx-decider-v1.3",
+      "current": true
+    },
+    {
       "uri": "model:perplexity/decision/core-open/27b:1.2",
       "native": {
         "perplexityagent": "pplx-decider-v1.2"
@@ -7446,7 +7931,7 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/perplexity-ai/pplx-decider-v1.2",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:perplexity/decision/light-open/4b:1.2",
@@ -7988,6 +8473,17 @@
       "current": true
     },
     {
+      "uri": "model:sourceful/image/core:2.6",
+      "native": {
+        "openrouter": "sourceful/riverflow-v2.6-pro"
+      },
+      "released": "2026-10-29",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/sourceful/riverflow-v2.6-pro.toml",
+      "current": true
+    },
+    {
       "uri": "model:sourceful/image/core:2.5",
       "native": {
         "openrouter": "sourceful/riverflow-v2.5-pro"
@@ -7996,7 +8492,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://www.riverflow.ai/research/introducing-riverflow-2-5",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:sourceful/image/light:2.5",
@@ -8030,6 +8526,17 @@
       "tier_source": "registry",
       "evidence": "https://www.riverflow.ai/research/introducing-riverflow-2-0",
       "current": false
+    },
+    {
+      "uri": "model:stabilityai/image/core-weights/8b:3.5",
+      "native": {
+        "bedrock": "stability.sd3-5-large-v1:0"
+      },
+      "released": "2024-10-22",
+      "license": "Stability AI Community License",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/stabilityai/stable-diffusion-3.5-large",
+      "current": true
     },
     {
       "uri": "model:stepfun/text/core:3",
@@ -8400,6 +8907,17 @@
       "tier_source": "registry",
       "evidence": "https://huggingface.co/thinkingmachines/Inkling",
       "current": false
+    },
+    {
+      "uri": "model:twelvelabs/text/core:1.5",
+      "native": {
+        "bedrock": "global.twelvelabs.pegasus-1-5-v1:0"
+      },
+      "released": "2026-04-19",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/twelvelabs/pegasus1.5.toml",
+      "current": true
     },
     {
       "uri": "model:twelvelabs/embed/core:3.0",

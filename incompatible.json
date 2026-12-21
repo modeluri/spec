@@ -5,6 +5,14 @@
   "note": "Real models from https://models.dev that cannot be assigned a canonical model URI under SPEC.md v0.3.0 without bending the grammar or guessing unverifiable facts. A resolver never resolves entries from this file. See SPEC.md, section 5.1.",
   "entries": [
     {
+      "id": "alibaba/decision-model",
+      "publisher": "alibaba",
+      "name": "Decision Model",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/alibaba/decision-model.toml"
+    },
+    {
       "id": "alibaba/happyhorse-1.0",
       "publisher": "alibaba",
       "name": "HappyHorse-1.0",
@@ -21,6 +29,40 @@
       "conflicts_with": "model:alibaba/video/core",
       "detail": "Parallel HappyHorse video family, versioned 1.x, collides on Alibaba's closed `video/core` slot held by Wan3.0.",
       "evidence": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+    },
+    {
+      "id": "alibaba/happywan",
+      "publisher": "alibaba",
+      "name": "HappyWan",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/alibaba/happywan.toml"
+    },
+    {
+      "id": "alibaba/happywan-prime",
+      "publisher": "alibaba",
+      "name": "HappyWan Prime",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/alibaba/happywan-prime.toml"
+    },
+    {
+      "id": "alibaba/qwen-audio-3.0-asr-flash-filetrans",
+      "publisher": "alibaba",
+      "name": "Qwen-Audio-3.0-ASR Flash Filetrans",
+      "reason": "slot-collision",
+      "conflicts_with": "model:alibaba/transcribe/light:3.0",
+      "detail": "Asynchronous long-recording edition of Qwen-Audio-3.0-ASR Flash collides on the same `transcribe/light:3.0` slot; batch file transcription is not a URI axis.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/alibaba/qwen-audio-3.0-asr-flash-filetrans.toml"
+    },
+    {
+      "id": "alibaba/qwen-audio-3.1-asr-flash-filetrans",
+      "publisher": "alibaba",
+      "name": "Qwen-Audio-3.1-ASR Flash Filetrans",
+      "reason": "slot-collision",
+      "conflicts_with": "model:alibaba/transcribe/light:3.1",
+      "detail": "Asynchronous long-recording edition of Qwen-Audio-3.1-ASR Flash collides on the same `transcribe/light:3.1` slot; batch file transcription is not a URI axis.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/alibaba/qwen-audio-3.1-asr-flash-filetrans.toml"
     },
     {
       "id": "alibaba/qwen-flash",
@@ -256,6 +298,14 @@
       "conflicts_with": "model:amazon/embed/core",
       "detail": "Legacy Titan embedding family collides on Amazon's closed `embed/core` slot held by Nova Multimodal Embeddings; its own version numbers overlap Nova's.",
       "evidence": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-text-embeddings-v2.html"
+    },
+    {
+      "id": "baai/bge-reranker-base",
+      "publisher": "baai",
+      "name": "BGE Reranker Base",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/BAAI/bge-reranker-base"
     },
     {
       "id": "black-forest-labs/flux-1-kontext-dev",
@@ -735,6 +785,14 @@
       "evidence": "https://huggingface.co/openpangu/openPangu-2.0-Pro"
     },
     {
+      "id": "ibm/granite-embedding-278m-multilingual",
+      "publisher": "ibm",
+      "name": "Granite Embedding 278M Multilingual",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/ibm-granite/granite-embedding-278m-multilingual"
+    },
+    {
       "id": "inception/mercury-decide",
       "publisher": "inception",
       "name": "Mercury Decide",
@@ -853,6 +911,15 @@
       "conflicts_with": "model:microsoft/text/ultra-open:4",
       "detail": "Reasoning-mode fine-tune of Phi-4 (14B) at identical Azure pricing ($0.125/$0.50), exposed as a separate model ID rather than a reasoning request parameter.",
       "evidence": "https://huggingface.co/microsoft/Phi-4-reasoning"
+    },
+    {
+      "id": "minimax/MiniMax-H3-Max-Turbo",
+      "publisher": "minimax",
+      "name": "MiniMax H3 Max Turbo",
+      "reason": "slot-collision",
+      "conflicts_with": "model:minimax/video/light:3",
+      "detail": "Faster, lower-cost edition of MiniMax-H3-Max at MiniMax-H3-Lite's output price ($0.04 per second at 768P), colliding on the `video/light:3` slot; the closed core, light and high rungs are all taken.",
+      "evidence": "https://platform.minimax.io/docs/guides/pricing-paygo"
     },
     {
       "id": "minimax/MiniMax-M2.5-highspeed",
@@ -1065,6 +1132,14 @@
       "evidence": "https://github.com/anomalyco/models.dev/blob/5267124fbd7665693c3375422215717210078d34/models/moonshotai/kimi-k3.1-pro-highspeed.toml"
     },
     {
+      "id": "morph/prism-text",
+      "publisher": "morph",
+      "name": "Prism",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/morph/prism-text.toml"
+    },
+    {
       "id": "morph/reflex",
       "publisher": "morph",
       "name": "Reflex",
@@ -1114,6 +1189,15 @@
       "reason": "missing-evidence",
       "detail": "The Hugging Face link points to an 11B checkpoint released in 2026-08, not the 12B NIM release of 2026-03 this record describes, so its licence cannot be verified.",
       "evidence": "https://huggingface.co/nvidia/NVIDIA-NemotronLabs-VoiceChat-11B"
+    },
+    {
+      "id": "openai/gpt-4o-transcribe-diarize",
+      "publisher": "openai",
+      "name": "GPT-4o Transcribe Diarize",
+      "reason": "slot-collision",
+      "conflicts_with": "model:openai/transcribe/core:4o",
+      "detail": "Speaker-diarization edition of GPT-4o Transcribe collides on the same `transcribe/core:4o` slot; diarization is not a URI axis.",
+      "evidence": "https://developers.openai.com/api/docs/deprecations"
     },
     {
       "id": "openai/gpt-5-chat-latest",
@@ -1271,6 +1355,15 @@
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/openai/gpt-image-2.5-sunburst.toml"
     },
     {
+      "id": "openai/gpt-live-1",
+      "publisher": "openai",
+      "name": "GPT-Live 1",
+      "reason": "slot-collision",
+      "conflicts_with": "model:openai/omni/core-rt:2.1",
+      "detail": "Parallel GPT-Live full-duplex voice family (v1/live endpoint) colliding on the openai/omni/core-rt slot with GPT-Realtime-2.1; deprecated by OpenAI in favour of gpt-live-1.1.",
+      "evidence": "https://developers.openai.com/api/docs/deprecations"
+    },
+    {
       "id": "openai/gpt-live-1.1",
       "publisher": "openai",
       "name": "GPT-Live 1.1",
@@ -1278,6 +1371,15 @@
       "conflicts_with": "model:openai/omni/core-rt:2.1",
       "detail": "Parallel GPT-Live full-duplex voice family (v1/live endpoint) colliding on the openai/omni/core-rt slot with GPT-Realtime-2.1; neither is deprecated or presented as the other's successor.",
       "evidence": "https://developers.openai.com/api/docs/models/gpt-live-1.1"
+    },
+    {
+      "id": "openai/gpt-live-1.2",
+      "publisher": "openai",
+      "name": "GPT-Live 1.2",
+      "reason": "slot-collision",
+      "conflicts_with": "model:openai/omni/core-rt:2.1",
+      "detail": "Parallel GPT-Live full-duplex voice family (v1/live endpoint) colliding on the openai/omni/core-rt slot with GPT-Realtime-2.1; neither is deprecated or presented as the other's successor.",
+      "evidence": "https://developers.openai.com/api/docs/models/gpt-live-1.2"
     },
     {
       "id": "openai/gpt-live-transcribe",
@@ -1295,6 +1397,15 @@
       "reason": "rolling-alias",
       "detail": "Unpinned -latest ID whose default snapshot is omni-moderation-2024-09-26; the pinned snapshot is not listed in models.dev.",
       "evidence": "https://developers.openai.com/api/docs/models/omni-moderation-latest"
+    },
+    {
+      "id": "openai/whisper-1",
+      "publisher": "openai",
+      "name": "Whisper",
+      "reason": "slot-collision",
+      "conflicts_with": "model:openai/transcribe/core:1",
+      "detail": "Closed API edition of Whisper, numbered 1, collides with GPT-Transcribe on the `transcribe/core:1` slot; deprecated by OpenAI in favour of gpt-live-transcribe or gpt-transcribe.",
+      "evidence": "https://developers.openai.com/api/docs/deprecations"
     },
     {
       "id": "openbmb/minicpm-v-4.7-1b",
@@ -1501,6 +1612,15 @@
       "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v4.1-vector.toml"
     },
     {
+      "id": "recraft/remove-background",
+      "publisher": "recraft",
+      "name": "Recraft Remove Background",
+      "reason": "slot-collision",
+      "conflicts_with": "model:recraft/image/core",
+      "detail": "Background-removal utility collides on Recraft's closed `image/core` slot; the task is not a URI axis.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/recraft/remove-background.toml"
+    },
+    {
       "id": "resemble-ai/chatterbox-nano",
       "publisher": "resemble-ai",
       "name": "Chatterbox Nano",
@@ -1584,6 +1704,139 @@
       "evidence": "https://huggingface.co/shibing624/text2vec-base-chinese"
     },
     {
+      "id": "stabilityai/stable-image-conservative-upscale",
+      "publisher": "stabilityai",
+      "name": "Stable Image Conservative Upscale",
+      "reason": "slot-collision",
+      "conflicts_with": "model:stabilityai/image/core",
+      "detail": "Upscaling utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-conservative-upscale.toml"
+    },
+    {
+      "id": "stabilityai/stable-image-control-sketch",
+      "publisher": "stabilityai",
+      "name": "Stable Image Control Sketch",
+      "reason": "slot-collision",
+      "conflicts_with": "model:stabilityai/image/core",
+      "detail": "Sketch-control utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-control-sketch.toml"
+    },
+    {
+      "id": "stabilityai/stable-image-control-structure",
+      "publisher": "stabilityai",
+      "name": "Stable Image Control Structure",
+      "reason": "slot-collision",
+      "conflicts_with": "model:stabilityai/image/core",
+      "detail": "Structure-control utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-control-structure.toml"
+    },
+    {
+      "id": "stabilityai/stable-image-core",
+      "publisher": "stabilityai",
+      "name": "Stable Image Core",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-core.toml"
+    },
+    {
+      "id": "stabilityai/stable-image-creative-upscale",
+      "publisher": "stabilityai",
+      "name": "Stable Image Creative Upscale",
+      "reason": "slot-collision",
+      "conflicts_with": "model:stabilityai/image/core",
+      "detail": "Upscaling utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-creative-upscale.toml"
+    },
+    {
+      "id": "stabilityai/stable-image-erase-object",
+      "publisher": "stabilityai",
+      "name": "Stable Image Erase Object",
+      "reason": "slot-collision",
+      "conflicts_with": "model:stabilityai/image/core",
+      "detail": "Object-removal utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-erase-object.toml"
+    },
+    {
+      "id": "stabilityai/stable-image-fast-upscale",
+      "publisher": "stabilityai",
+      "name": "Stable Image Fast Upscale",
+      "reason": "slot-collision",
+      "conflicts_with": "model:stabilityai/image/core",
+      "detail": "Upscaling utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-fast-upscale.toml"
+    },
+    {
+      "id": "stabilityai/stable-image-inpaint",
+      "publisher": "stabilityai",
+      "name": "Stable Image Inpaint",
+      "reason": "slot-collision",
+      "conflicts_with": "model:stabilityai/image/core",
+      "detail": "Inpainting utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-inpaint.toml"
+    },
+    {
+      "id": "stabilityai/stable-image-outpaint",
+      "publisher": "stabilityai",
+      "name": "Stable Image Outpaint",
+      "reason": "slot-collision",
+      "conflicts_with": "model:stabilityai/image/core",
+      "detail": "Outpainting utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-outpaint.toml"
+    },
+    {
+      "id": "stabilityai/stable-image-remove-background",
+      "publisher": "stabilityai",
+      "name": "Stable Image Remove Background",
+      "reason": "slot-collision",
+      "conflicts_with": "model:stabilityai/image/core",
+      "detail": "Background-removal utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-remove-background.toml"
+    },
+    {
+      "id": "stabilityai/stable-image-search-and-recolor",
+      "publisher": "stabilityai",
+      "name": "Stable Image Search and Recolor",
+      "reason": "slot-collision",
+      "conflicts_with": "model:stabilityai/image/core",
+      "detail": "Recoloring utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-search-and-recolor.toml"
+    },
+    {
+      "id": "stabilityai/stable-image-search-and-replace",
+      "publisher": "stabilityai",
+      "name": "Stable Image Search and Replace",
+      "reason": "slot-collision",
+      "conflicts_with": "model:stabilityai/image/core",
+      "detail": "Object-replacement utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-search-and-replace.toml"
+    },
+    {
+      "id": "stabilityai/stable-image-style-guide",
+      "publisher": "stabilityai",
+      "name": "Stable Image Style Guide",
+      "reason": "slot-collision",
+      "conflicts_with": "model:stabilityai/image/core",
+      "detail": "Style-guide utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-style-guide.toml"
+    },
+    {
+      "id": "stabilityai/stable-image-style-transfer",
+      "publisher": "stabilityai",
+      "name": "Stable Image Style Transfer",
+      "reason": "slot-collision",
+      "conflicts_with": "model:stabilityai/image/core",
+      "detail": "Style-transfer utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-style-transfer.toml"
+    },
+    {
+      "id": "stabilityai/stable-image-ultra",
+      "publisher": "stabilityai",
+      "name": "Stable Image Ultra",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-ultra.toml"
+    },
+    {
       "id": "stepfun/step-5-preview",
       "publisher": "stepfun",
       "name": "Step 5 Preview",
@@ -1646,6 +1899,22 @@
       "reason": "missing-evidence",
       "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
       "evidence": "https://cloud.tencent.com/document/product/1823/133515"
+    },
+    {
+      "id": "tencent/kinfra-vl-embedding-2b",
+      "publisher": "tencent",
+      "name": "Kinfra VL Embedding 2B",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/tencent/kinfra-vl-embedding-2b.toml"
+    },
+    {
+      "id": "tencent/kinfra-vl-embedding-8b",
+      "publisher": "tencent",
+      "name": "Kinfra VL Embedding 8B",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/tencent/kinfra-vl-embedding-8b.toml"
     },
     {
       "id": "thenlper/gte-base",
@@ -1844,6 +2113,14 @@
       "reason": "missing-evidence",
       "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
       "evidence": "https://huggingface.co/zai-org/GLM-OCR"
+    },
+    {
+      "id": "zhipuai/glm-tts",
+      "publisher": "zhipuai",
+      "name": "GLM-TTS",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/zai-org/GLM-TTS"
     }
   ]
 }

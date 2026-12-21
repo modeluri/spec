@@ -967,7 +967,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
-    "current": true
+    "current": false
   },
   {
     "id": "canopylabs/orpheus-v1-english",
@@ -1311,7 +1311,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://aistudio.google.com/docs/models/gemini-4-live",
-    "current": true
+    "current": false
   },
   {
     "id": "google/gemini-3.8-live",
@@ -1335,7 +1335,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://aistudio.google.com/docs/models/lyria-3.5",
-    "current": true
+    "current": false
   },
   {
     "id": "google/genie-4",
@@ -1375,7 +1375,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://aistudio.google.com/docs/models/gemini-3.5-transcribe",
-    "current": true
+    "current": false
   },
   {
     "id": "google/gemini-decision-1",
@@ -1383,7 +1383,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://aistudio.google.com/docs/models/gemini-decision-1",
-    "current": true
+    "current": false
   },
   {
     "id": "google/embeddinggemma-2",
@@ -1655,7 +1655,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-3.5-transcribe-live.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "google/gemini-2.5-flash-tts",
@@ -4707,7 +4707,7 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026",
-    "current": true
+    "current": false
   },
   {
     "id": "microsoft/microsoft-decision-1.1",
@@ -5131,7 +5131,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://docs.bfl.ml/release-notes",
-    "current": true
+    "current": false
   },
   {
     "id": "canopylabs/orpheus-3b-0.1-ft",
@@ -5163,7 +5163,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://developer.meta.com/ai/resources/blog/build-with-muse-Image/",
-    "current": true
+    "current": false
   },
   {
     "id": "meta/muse-voice-transcribe-1.0",
@@ -5211,7 +5211,7 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/perplexity-ai/pplx-decider-v1.2",
-    "current": true
+    "current": false
   },
   {
     "id": "perplexity/pplx-decider-flash-v1.2",
@@ -5860,7 +5860,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/fish-audio/s2.1-pro.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "fish-audio/s2-pro",
@@ -5884,7 +5884,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/fish-audio/transcribe-1-pro.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "fish-audio/transcribe-1",
@@ -5892,7 +5892,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/fish-audio/transcribe-1.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "heygen/heygen-voice-1",
@@ -6084,7 +6084,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://www.riverflow.ai/research/introducing-riverflow-2-5",
-    "current": true
+    "current": false
   },
   {
     "id": "sourceful/riverflow-v2.5-fast",
@@ -6132,6 +6132,358 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "current": true
+  },
+  {
+    "id": "alibaba/qwen-audio-3.1-tts-next",
+    "uri": "model:alibaba/audio/core:3.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/alibaba/qwen-audio-3.1-tts-next.toml",
+    "current": true
+  },
+  {
+    "id": "assemblyai/assemblyai-tts-1",
+    "uri": "model:assemblyai/tts/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/assemblyai/assemblyai-tts-1.toml",
+    "current": false
+  },
+  {
+    "id": "assemblyai/assemblyai-tts-1-1",
+    "uri": "model:assemblyai/tts/core:1.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/assemblyai/assemblyai-tts-1-1.toml",
+    "current": true
+  },
+  {
+    "id": "black-forest-labs/flux-3.1-video",
+    "uri": "model:black-forest-labs/video/core:3.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/black-forest-labs/flux-3.1-video.toml",
+    "current": true
+  },
+  {
+    "id": "bytedance-seed/seedance-2.6",
+    "uri": "model:bytedance-seed/video/core:2.6",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/bytedance-seed/seedance-2.6.toml",
+    "current": true
+  },
+  {
+    "id": "cartesia/sonic-3",
+    "uri": "model:cartesia/tts/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.cartesia.ai/build-with-cartesia/tts-models/older-models",
+    "current": false
+  },
+  {
+    "id": "cohere/cohere-transcribe-2.0",
+    "uri": "model:cohere/transcribe/core-open:2",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+    "current": true
+  },
+  {
+    "id": "cohere/cohere-transcribe-2.0-nano",
+    "uri": "model:cohere/transcribe/nano-open:2",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+    "current": true
+  },
+  {
+    "id": "deepgram/aura-1",
+    "uri": "model:deepgram/tts/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/deepgram/aura-1.toml",
+    "current": false
+  },
+  {
+    "id": "fish-audio/s3-pro",
+    "uri": "model:fish-audio/tts/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro",
+    "current": true
+  },
+  {
+    "id": "fish-audio/transcribe-2-pro",
+    "uri": "model:fish-audio/transcribe/core:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.fish.audio/developer-guide/models-pricing/models/transcribe-2",
+    "current": true
+  },
+  {
+    "id": "google/gemini-2.5-flash-native-audio-preview-12-2025",
+    "uri": "model:google/omni/core-rt:2.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/google/gemini-2.5-flash-native-audio-preview-12-2025.toml",
+    "current": false
+  },
+  {
+    "id": "google/gemini-decision-2",
+    "uri": "model:google/decision/core:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://aistudio.google.com/docs/models/gemini-decision-2",
+    "current": true
+  },
+  {
+    "id": "google/gemini-live-1",
+    "uri": "model:google/omni/core-rt:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://aistudio.google.com/docs/models/gemini-live-1",
+    "current": true
+  },
+  {
+    "id": "google/gemini-live-duplex-1",
+    "uri": "model:google/omni/high-rt:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://aistudio.google.com/docs/models/gemini-live-duplex-1",
+    "current": true
+  },
+  {
+    "id": "google/gemini-nano-banana-3",
+    "uri": "model:google/image/core:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://aistudio.google.com/docs/models/gemini-nano-banana-3",
+    "current": true
+  },
+  {
+    "id": "google/gemini-transcribe-1",
+    "uri": "model:google/transcribe/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://aistudio.google.com/docs/models/gemini-transcribe-1",
+    "current": true
+  },
+  {
+    "id": "google/gemini-transcribe-live-1",
+    "uri": "model:google/transcribe/core-rt:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://aistudio.google.com/docs/models/gemini-transcribe-live-1",
+    "current": true
+  },
+  {
+    "id": "google/lyria-4",
+    "uri": "model:google/audio/core:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://aistudio.google.com/docs/models/lyria-4",
+    "current": true
+  },
+  {
+    "id": "kuaishou/kling-v4.5-preview",
+    "uri": "model:kuaishou/video/core:4.5preview",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/kuaishou/kling-v4.5-preview.toml",
+    "current": false
+  },
+  {
+    "id": "langchain/raven-1",
+    "uri": "model:langchain/decision/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/langchain/raven-1.toml",
+    "current": true
+  },
+  {
+    "id": "lightonai/lightonocr-3-4b",
+    "uri": "model:lightonai/text/core-ocr-open/4b:3",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/lightonai/LightOnOCR-3-4B",
+    "current": true
+  },
+  {
+    "id": "meta/muse-image-2.0",
+    "uri": "model:meta/image/core:2.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/meta/muse-image-2.0.toml",
+    "current": true
+  },
+  {
+    "id": "meta/muse-realtime-voice-1.0",
+    "uri": "model:meta/omni/core-rt:1.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/meta/muse-realtime-voice-1.0.toml",
+    "current": true
+  },
+  {
+    "id": "meta/muse-video-2.0",
+    "uri": "model:meta/video/core:2.0",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/meta/muse-video-2.0.toml",
+    "current": true
+  },
+  {
+    "id": "microsoft/harrier-oss-v1-0.6b",
+    "uri": "model:microsoft/embed/core-open/0.6b:1",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/microsoft/harrier-oss-v1-0.6b",
+    "current": true
+  },
+  {
+    "id": "microsoft/mai-image-2.5",
+    "uri": "model:microsoft/image/core:2.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/microsoft/mai-image-2.5.toml",
+    "current": false
+  },
+  {
+    "id": "mistral/mistral-ocr-2505",
+    "uri": "model:mistral/text/core-ocr:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/mistral/mistral-ocr-2505.toml",
+    "current": false
+  },
+  {
+    "id": "nvidia/nemotron-3.5-decision-8b",
+    "uri": "model:nvidia/decision/core-weights/8b:3.5",
+    "license": "OpenMDW-1.1",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+    "current": true
+  },
+  {
+    "id": "openai/gpt-4o-transcribe",
+    "uri": "model:openai/transcribe/core:4o",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/deprecations",
+    "current": false
+  },
+  {
+    "id": "openai/gpt-4o-mini-transcribe",
+    "uri": "model:openai/transcribe/light:4o",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/deprecations",
+    "current": false
+  },
+  {
+    "id": "openai/gpt-4o-mini-tts",
+    "uri": "model:openai/tts/light:4o",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/deprecations",
+    "current": false
+  },
+  {
+    "id": "openai/gpt-realtime-2",
+    "uri": "model:openai/omni/core-rt:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/deprecations",
+    "current": false
+  },
+  {
+    "id": "openai/tts-1",
+    "uri": "model:openai/tts/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/deprecations",
+    "current": false
+  },
+  {
+    "id": "openai/tts-1-hd",
+    "uri": "model:openai/tts/high:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/deprecations",
+    "current": false
+  },
+  {
+    "id": "openai/gpt-image-1-mini",
+    "uri": "model:openai/image/light:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/deprecations",
+    "current": false
+  },
+  {
+    "id": "openai/gpt-realtime",
+    "uri": "model:openai/omni/core-rt:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/deprecations",
+    "current": false
+  },
+  {
+    "id": "openai/gpt-realtime-mini",
+    "uri": "model:openai/omni/light-rt:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/deprecations",
+    "current": false
+  },
+  {
+    "id": "openai/gpt-audio",
+    "uri": "model:openai/omni/core:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/deprecations",
+    "current": false
+  },
+  {
+    "id": "openai/gpt-audio-mini",
+    "uri": "model:openai/omni/light:1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.openai.com/api/docs/deprecations",
+    "current": false
+  },
+  {
+    "id": "perplexity/pplx-decider-v1.3",
+    "uri": "model:perplexity/decision/core-open/27b:1.3",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/perplexity-ai/pplx-decider-v1.3",
+    "current": true
+  },
+  {
+    "id": "sourceful/riverflow-v2.6-pro",
+    "uri": "model:sourceful/image/core:2.6",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/sourceful/riverflow-v2.6-pro.toml",
+    "current": true
+  },
+  {
+    "id": "stabilityai/stable-diffusion-3.5-large",
+    "uri": "model:stabilityai/image/core-weights/8b:3.5",
+    "license": "Stability AI Community License",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/stabilityai/stable-diffusion-3.5-large",
+    "current": true
+  },
+  {
+    "id": "twelvelabs/pegasus1.5",
+    "uri": "model:twelvelabs/text/core:1.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/twelvelabs/pegasus1.5.toml",
     "current": true
   },
 ];
@@ -7977,6 +8329,283 @@ export const INCOMPATIBLE = [
     "reason": "missing-evidence",
     "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
     "evidence": "https://huggingface.co/vllm-sr/d3-mini"
+  },
+  {
+    "id": "alibaba/decision-model",
+    "publisher": "alibaba",
+    "name": "Decision Model",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/alibaba/decision-model.toml"
+  },
+  {
+    "id": "alibaba/happywan",
+    "publisher": "alibaba",
+    "name": "HappyWan",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/alibaba/happywan.toml"
+  },
+  {
+    "id": "alibaba/happywan-prime",
+    "publisher": "alibaba",
+    "name": "HappyWan Prime",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/alibaba/happywan-prime.toml"
+  },
+  {
+    "id": "baai/bge-reranker-base",
+    "publisher": "baai",
+    "name": "BGE Reranker Base",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/BAAI/bge-reranker-base"
+  },
+  {
+    "id": "ibm/granite-embedding-278m-multilingual",
+    "publisher": "ibm",
+    "name": "Granite Embedding 278M Multilingual",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/ibm-granite/granite-embedding-278m-multilingual"
+  },
+  {
+    "id": "morph/prism-text",
+    "publisher": "morph",
+    "name": "Prism",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/morph/prism-text.toml"
+  },
+  {
+    "id": "tencent/kinfra-vl-embedding-2b",
+    "publisher": "tencent",
+    "name": "Kinfra VL Embedding 2B",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/tencent/kinfra-vl-embedding-2b.toml"
+  },
+  {
+    "id": "tencent/kinfra-vl-embedding-8b",
+    "publisher": "tencent",
+    "name": "Kinfra VL Embedding 8B",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/tencent/kinfra-vl-embedding-8b.toml"
+  },
+  {
+    "id": "zhipuai/glm-tts",
+    "publisher": "zhipuai",
+    "name": "GLM-TTS",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/zai-org/GLM-TTS"
+  },
+  {
+    "id": "stabilityai/stable-image-core",
+    "publisher": "stabilityai",
+    "name": "Stable Image Core",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-core.toml"
+  },
+  {
+    "id": "stabilityai/stable-image-ultra",
+    "publisher": "stabilityai",
+    "name": "Stable Image Ultra",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-ultra.toml"
+  },
+  {
+    "id": "alibaba/qwen-audio-3.0-asr-flash-filetrans",
+    "publisher": "alibaba",
+    "name": "Qwen-Audio-3.0-ASR Flash Filetrans",
+    "reason": "slot-collision",
+    "conflicts_with": "model:alibaba/transcribe/light:3.0",
+    "detail": "Asynchronous long-recording edition of Qwen-Audio-3.0-ASR Flash collides on the same `transcribe/light:3.0` slot; batch file transcription is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/alibaba/qwen-audio-3.0-asr-flash-filetrans.toml"
+  },
+  {
+    "id": "alibaba/qwen-audio-3.1-asr-flash-filetrans",
+    "publisher": "alibaba",
+    "name": "Qwen-Audio-3.1-ASR Flash Filetrans",
+    "reason": "slot-collision",
+    "conflicts_with": "model:alibaba/transcribe/light:3.1",
+    "detail": "Asynchronous long-recording edition of Qwen-Audio-3.1-ASR Flash collides on the same `transcribe/light:3.1` slot; batch file transcription is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/alibaba/qwen-audio-3.1-asr-flash-filetrans.toml"
+  },
+  {
+    "id": "recraft/remove-background",
+    "publisher": "recraft",
+    "name": "Recraft Remove Background",
+    "reason": "slot-collision",
+    "conflicts_with": "model:recraft/image/core",
+    "detail": "Background-removal utility collides on Recraft's closed `image/core` slot; the task is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/recraft/remove-background.toml"
+  },
+  {
+    "id": "stabilityai/stable-image-conservative-upscale",
+    "publisher": "stabilityai",
+    "name": "Stable Image Conservative Upscale",
+    "reason": "slot-collision",
+    "conflicts_with": "model:stabilityai/image/core",
+    "detail": "Upscaling utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-conservative-upscale.toml"
+  },
+  {
+    "id": "stabilityai/stable-image-creative-upscale",
+    "publisher": "stabilityai",
+    "name": "Stable Image Creative Upscale",
+    "reason": "slot-collision",
+    "conflicts_with": "model:stabilityai/image/core",
+    "detail": "Upscaling utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-creative-upscale.toml"
+  },
+  {
+    "id": "stabilityai/stable-image-fast-upscale",
+    "publisher": "stabilityai",
+    "name": "Stable Image Fast Upscale",
+    "reason": "slot-collision",
+    "conflicts_with": "model:stabilityai/image/core",
+    "detail": "Upscaling utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-fast-upscale.toml"
+  },
+  {
+    "id": "stabilityai/stable-image-control-sketch",
+    "publisher": "stabilityai",
+    "name": "Stable Image Control Sketch",
+    "reason": "slot-collision",
+    "conflicts_with": "model:stabilityai/image/core",
+    "detail": "Sketch-control utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-control-sketch.toml"
+  },
+  {
+    "id": "stabilityai/stable-image-control-structure",
+    "publisher": "stabilityai",
+    "name": "Stable Image Control Structure",
+    "reason": "slot-collision",
+    "conflicts_with": "model:stabilityai/image/core",
+    "detail": "Structure-control utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-control-structure.toml"
+  },
+  {
+    "id": "stabilityai/stable-image-erase-object",
+    "publisher": "stabilityai",
+    "name": "Stable Image Erase Object",
+    "reason": "slot-collision",
+    "conflicts_with": "model:stabilityai/image/core",
+    "detail": "Object-removal utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-erase-object.toml"
+  },
+  {
+    "id": "stabilityai/stable-image-inpaint",
+    "publisher": "stabilityai",
+    "name": "Stable Image Inpaint",
+    "reason": "slot-collision",
+    "conflicts_with": "model:stabilityai/image/core",
+    "detail": "Inpainting utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-inpaint.toml"
+  },
+  {
+    "id": "stabilityai/stable-image-outpaint",
+    "publisher": "stabilityai",
+    "name": "Stable Image Outpaint",
+    "reason": "slot-collision",
+    "conflicts_with": "model:stabilityai/image/core",
+    "detail": "Outpainting utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-outpaint.toml"
+  },
+  {
+    "id": "stabilityai/stable-image-remove-background",
+    "publisher": "stabilityai",
+    "name": "Stable Image Remove Background",
+    "reason": "slot-collision",
+    "conflicts_with": "model:stabilityai/image/core",
+    "detail": "Background-removal utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-remove-background.toml"
+  },
+  {
+    "id": "stabilityai/stable-image-search-and-recolor",
+    "publisher": "stabilityai",
+    "name": "Stable Image Search and Recolor",
+    "reason": "slot-collision",
+    "conflicts_with": "model:stabilityai/image/core",
+    "detail": "Recoloring utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-search-and-recolor.toml"
+  },
+  {
+    "id": "stabilityai/stable-image-search-and-replace",
+    "publisher": "stabilityai",
+    "name": "Stable Image Search and Replace",
+    "reason": "slot-collision",
+    "conflicts_with": "model:stabilityai/image/core",
+    "detail": "Object-replacement utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-search-and-replace.toml"
+  },
+  {
+    "id": "stabilityai/stable-image-style-guide",
+    "publisher": "stabilityai",
+    "name": "Stable Image Style Guide",
+    "reason": "slot-collision",
+    "conflicts_with": "model:stabilityai/image/core",
+    "detail": "Style-guide utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-style-guide.toml"
+  },
+  {
+    "id": "stabilityai/stable-image-style-transfer",
+    "publisher": "stabilityai",
+    "name": "Stable Image Style Transfer",
+    "reason": "slot-collision",
+    "conflicts_with": "model:stabilityai/image/core",
+    "detail": "Style-transfer utility collides on Stability AI's closed `image/core` slot; the task is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/stabilityai/stable-image-style-transfer.toml"
+  },
+  {
+    "id": "openai/gpt-4o-transcribe-diarize",
+    "publisher": "openai",
+    "name": "GPT-4o Transcribe Diarize",
+    "reason": "slot-collision",
+    "conflicts_with": "model:openai/transcribe/core:4o",
+    "detail": "Speaker-diarization edition of GPT-4o Transcribe collides on the same `transcribe/core:4o` slot; diarization is not a URI axis.",
+    "evidence": "https://developers.openai.com/api/docs/deprecations"
+  },
+  {
+    "id": "openai/whisper-1",
+    "publisher": "openai",
+    "name": "Whisper",
+    "reason": "slot-collision",
+    "conflicts_with": "model:openai/transcribe/core:1",
+    "detail": "Closed API edition of Whisper, numbered 1, collides with GPT-Transcribe on the `transcribe/core:1` slot; deprecated by OpenAI in favour of gpt-live-transcribe or gpt-transcribe.",
+    "evidence": "https://developers.openai.com/api/docs/deprecations"
+  },
+  {
+    "id": "openai/gpt-live-1",
+    "publisher": "openai",
+    "name": "GPT-Live 1",
+    "reason": "slot-collision",
+    "conflicts_with": "model:openai/omni/core-rt:2.1",
+    "detail": "Parallel GPT-Live full-duplex voice family (v1/live endpoint) colliding on the openai/omni/core-rt slot with GPT-Realtime-2.1; deprecated by OpenAI in favour of gpt-live-1.1.",
+    "evidence": "https://developers.openai.com/api/docs/deprecations"
+  },
+  {
+    "id": "openai/gpt-live-1.2",
+    "publisher": "openai",
+    "name": "GPT-Live 1.2",
+    "reason": "slot-collision",
+    "conflicts_with": "model:openai/omni/core-rt:2.1",
+    "detail": "Parallel GPT-Live full-duplex voice family (v1/live endpoint) colliding on the openai/omni/core-rt slot with GPT-Realtime-2.1; neither is deprecated or presented as the other's successor.",
+    "evidence": "https://developers.openai.com/api/docs/models/gpt-live-1.2"
+  },
+  {
+    "id": "minimax/MiniMax-H3-Max-Turbo",
+    "publisher": "minimax",
+    "name": "MiniMax H3 Max Turbo",
+    "reason": "slot-collision",
+    "conflicts_with": "model:minimax/video/light:3",
+    "detail": "Faster, lower-cost edition of MiniMax-H3-Max at MiniMax-H3-Lite's output price ($0.04 per second at 768P), colliding on the `video/light:3` slot; the closed core, light and high rungs are all taken.",
+    "evidence": "https://platform.minimax.io/docs/guides/pricing-paygo"
   },
 ];
 

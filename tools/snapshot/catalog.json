@@ -8915,6 +8915,11 @@
      "id": "reflex",
      "name": "Reflex",
      "canonical_model_id": "morph/reflex"
+    },
+    "prism-text": {
+     "id": "prism-text",
+     "name": "Prism",
+     "canonical_model_id": "morph/prism-text"
     }
    }
   },
@@ -13014,6 +13019,21 @@
      "id": "text-embedding-v3",
      "name": "Text Embedding v3",
      "canonical_model_id": "alibaba/text-embedding-v3"
+    },
+    "decision-model": {
+     "id": "decision-model",
+     "name": "Decision Model",
+     "canonical_model_id": "alibaba/decision-model"
+    },
+    "happywan": {
+     "id": "happywan",
+     "name": "HappyWan",
+     "canonical_model_id": "alibaba/happywan"
+    },
+    "happywan-prime": {
+     "id": "happywan-prime",
+     "name": "HappyWan Prime",
+     "canonical_model_id": "alibaba/happywan-prime"
     },
     "qwen3.8-2.4t-a95b": {
      "id": "qwen3.8-2.4t-a95b",
@@ -45103,6 +45123,56 @@
      "name": "GPT Image 2.6 Sunburst",
      "canonical_model_id": "openai/gpt-image-2.6-sunburst"
     },
+    "gpt-4o-transcribe": {
+     "id": "gpt-4o-transcribe",
+     "name": "GPT-4o Transcribe",
+     "canonical_model_id": "openai/gpt-4o-transcribe"
+    },
+    "gpt-4o-mini-transcribe": {
+     "id": "gpt-4o-mini-transcribe",
+     "name": "GPT-4o Mini Transcribe",
+     "canonical_model_id": "openai/gpt-4o-mini-transcribe"
+    },
+    "gpt-4o-mini-tts": {
+     "id": "gpt-4o-mini-tts",
+     "name": "GPT-4o Mini TTS",
+     "canonical_model_id": "openai/gpt-4o-mini-tts"
+    },
+    "gpt-realtime-2": {
+     "id": "gpt-realtime-2",
+     "name": "GPT-Realtime-2",
+     "canonical_model_id": "openai/gpt-realtime-2"
+    },
+    "tts-1": {
+     "id": "tts-1",
+     "name": "TTS-1",
+     "canonical_model_id": "openai/tts-1"
+    },
+    "tts-1-hd": {
+     "id": "tts-1-hd",
+     "name": "TTS-1 HD",
+     "canonical_model_id": "openai/tts-1-hd"
+    },
+    "gpt-realtime": {
+     "id": "gpt-realtime",
+     "name": "GPT-Realtime",
+     "canonical_model_id": "openai/gpt-realtime"
+    },
+    "gpt-realtime-mini": {
+     "id": "gpt-realtime-mini",
+     "name": "GPT-Realtime Mini",
+     "canonical_model_id": "openai/gpt-realtime-mini"
+    },
+    "gpt-audio": {
+     "id": "gpt-audio",
+     "name": "GPT-Audio",
+     "canonical_model_id": "openai/gpt-audio"
+    },
+    "gpt-audio-mini": {
+     "id": "gpt-audio-mini",
+     "name": "GPT-Audio Mini",
+     "canonical_model_id": "openai/gpt-audio-mini"
+    },
     "gpt-live-1.1": {
      "id": "gpt-live-1.1",
      "name": "GPT-Live 1.1",
@@ -45122,6 +45192,26 @@
      "id": "gpt-5-search-api",
      "name": "GPT-5 Search API",
      "canonical_model_id": "openai/gpt-5-search-api"
+    },
+    "gpt-4o-transcribe-diarize": {
+     "id": "gpt-4o-transcribe-diarize",
+     "name": "GPT-4o Transcribe Diarize",
+     "canonical_model_id": "openai/gpt-4o-transcribe-diarize"
+    },
+    "whisper-1": {
+     "id": "whisper-1",
+     "name": "Whisper",
+     "canonical_model_id": "openai/whisper-1"
+    },
+    "gpt-live-1": {
+     "id": "gpt-live-1",
+     "name": "GPT-Live 1",
+     "canonical_model_id": "openai/gpt-live-1"
+    },
+    "gpt-live-1.2": {
+     "id": "gpt-live-1.2",
+     "name": "GPT-Live 1.2",
+     "canonical_model_id": "openai/gpt-live-1.2"
     },
     "gpt-realtime-whisper": {
      "id": "gpt-realtime-whisper",
@@ -70479,6 +70569,21 @@
       "cache_read": 0.005
      },
      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214"
+    },
+    "lightonai/lightonocr-3-4b": {
+     "id": "lightonai/lightonocr-3-4b",
+     "name": "LightOnOCR 3 4B",
+     "canonical_model_id": "lightonai/lightonocr-3-4b"
+    },
+    "microsoft/harrier-oss-v1-0.6b": {
+     "id": "microsoft/harrier-oss-v1-0.6b",
+     "name": "Harrier OSS v1 0.6B",
+     "canonical_model_id": "microsoft/harrier-oss-v1-0.6b"
+    },
+    "perplexity-ai/pplx-decider-v1.3": {
+     "id": "perplexity-ai/pplx-decider-v1.3",
+     "name": "pplx-decider-v1.3",
+     "canonical_model_id": "perplexity/pplx-decider-v1.3"
     }
    }
   },
@@ -112223,6 +112328,11 @@
       "cache_write": 0.836875
      },
      "canonical_model_id": "anthropic/claude-haiku-4-5"
+    },
+    "gemini-nano-banana-3": {
+     "id": "gemini-nano-banana-3",
+     "name": "Nano Banana 3",
+     "canonical_model_id": "google/gemini-nano-banana-3"
     }
    }
   },
@@ -138583,6 +138693,41 @@
      "name": "Grok Voice 3.0",
      "canonical_model_id": "xai/grok-voice-3.0"
     },
+    "google/gemini-live-1": {
+     "id": "google/gemini-live-1",
+     "name": "Gemini Live 1",
+     "canonical_model_id": "google/gemini-live-1"
+    },
+    "google/gemini-live-duplex-1": {
+     "id": "google/gemini-live-duplex-1",
+     "name": "Gemini Live Duplex 1",
+     "canonical_model_id": "google/gemini-live-duplex-1"
+    },
+    "google/gemini-transcribe-1": {
+     "id": "google/gemini-transcribe-1",
+     "name": "Gemini Transcribe 1",
+     "canonical_model_id": "google/gemini-transcribe-1"
+    },
+    "google/gemini-transcribe-live-1": {
+     "id": "google/gemini-transcribe-live-1",
+     "name": "Gemini Transcribe Live 1",
+     "canonical_model_id": "google/gemini-transcribe-live-1"
+    },
+    "meta/muse-image-2.0": {
+     "id": "meta/muse-image-2.0",
+     "name": "Muse Image 2.0",
+     "canonical_model_id": "meta/muse-image-2.0"
+    },
+    "meta/muse-realtime-voice-1.0": {
+     "id": "meta/muse-realtime-voice-1.0",
+     "name": "Muse Realtime Voice 1.0",
+     "canonical_model_id": "meta/muse-realtime-voice-1.0"
+    },
+    "meta/muse-video-2.0": {
+     "id": "meta/muse-video-2.0",
+     "name": "Muse Video 2.0",
+     "canonical_model_id": "meta/muse-video-2.0"
+    },
     "openai/gpt-live-1.1": {
      "id": "openai/gpt-live-1.1",
      "name": "GPT-Live 1.1",
@@ -138592,6 +138737,16 @@
      "id": "openai/gpt-live-transcribe",
      "name": "GPT Live Transcribe",
      "canonical_model_id": "openai/gpt-live-transcribe"
+    },
+    "alibaba/happywan": {
+     "id": "alibaba/happywan",
+     "name": "HappyWan",
+     "canonical_model_id": "alibaba/happywan"
+    },
+    "alibaba/happywan-prime": {
+     "id": "alibaba/happywan-prime",
+     "name": "HappyWan Prime",
+     "canonical_model_id": "alibaba/happywan-prime"
     }
    }
   },
@@ -144313,6 +144468,16 @@
      "id": "muse-image-1.0",
      "name": "Muse Image",
      "canonical_model_id": "meta/muse-image-1.0"
+    },
+    "muse-image-2.0": {
+     "id": "muse-image-2.0",
+     "name": "Muse Image 2",
+     "canonical_model_id": "meta/muse-image-2.0"
+    },
+    "muse-video-2.0": {
+     "id": "muse-video-2.0",
+     "name": "Muse Video 2",
+     "canonical_model_id": "meta/muse-video-2.0"
     }
    }
   },
@@ -154951,6 +155116,21 @@
       "output": 0
      },
      "canonical_model_id": "zhipuai/glm-5.3"
+    },
+    "microsoft/mai-image-2.5": {
+     "id": "microsoft/mai-image-2.5",
+     "name": "MAI-Image-2.5",
+     "canonical_model_id": "microsoft/mai-image-2.5"
+    },
+    "openai/gpt-audio": {
+     "id": "openai/gpt-audio",
+     "name": "GPT-Audio",
+     "canonical_model_id": "openai/gpt-audio"
+    },
+    "openai/gpt-audio-mini": {
+     "id": "openai/gpt-audio-mini",
+     "name": "GPT-Audio Mini",
+     "canonical_model_id": "openai/gpt-audio-mini"
     },
     "seed-2-0-code-preview-260328": {
      "id": "seed-2-0-code-preview-260328",
@@ -167341,6 +167521,46 @@
      "name": "Gemini Decision 1",
      "canonical_model_id": "google/gemini-decision-1"
     },
+    "gemini-2.5-flash-native-audio-preview-12-2025": {
+     "id": "gemini-2.5-flash-native-audio-preview-12-2025",
+     "name": "Gemini 2.5 Flash Native Audio Preview 12-2025",
+     "canonical_model_id": "google/gemini-2.5-flash-native-audio-preview-12-2025"
+    },
+    "gemini-decision-2": {
+     "id": "gemini-decision-2",
+     "name": "Gemini Decision 2",
+     "canonical_model_id": "google/gemini-decision-2"
+    },
+    "gemini-live-1": {
+     "id": "gemini-live-1",
+     "name": "Gemini Live 1",
+     "canonical_model_id": "google/gemini-live-1"
+    },
+    "gemini-live-duplex-1": {
+     "id": "gemini-live-duplex-1",
+     "name": "Gemini Live Duplex 1",
+     "canonical_model_id": "google/gemini-live-duplex-1"
+    },
+    "gemini-nano-banana-3": {
+     "id": "gemini-nano-banana-3",
+     "name": "Nano Banana 3",
+     "canonical_model_id": "google/gemini-nano-banana-3"
+    },
+    "gemini-transcribe-1": {
+     "id": "gemini-transcribe-1",
+     "name": "Gemini Transcribe 1",
+     "canonical_model_id": "google/gemini-transcribe-1"
+    },
+    "gemini-transcribe-live-1": {
+     "id": "gemini-transcribe-live-1",
+     "name": "Gemini Transcribe Live 1",
+     "canonical_model_id": "google/gemini-transcribe-live-1"
+    },
+    "lyria-4": {
+     "id": "lyria-4",
+     "name": "Lyria 4",
+     "canonical_model_id": "google/lyria-4"
+    },
     "gemini-3.8-live-extended-thinking": {
      "id": "gemini-3.8-live-extended-thinking",
      "name": "Gemini 3.8 Live Extended Thinking",
@@ -170064,6 +170284,11 @@
      "id": "text-embedding-3-small",
      "name": "text-embedding-3-small",
      "canonical_model_id": "openai/text-embedding-3-small"
+    },
+    "gemini-decision-2": {
+     "id": "gemini-decision-2",
+     "name": "Gemini Decision 2",
+     "canonical_model_id": "google/gemini-decision-2"
     },
     "qwen3-embedding-8b": {
      "id": "qwen3-embedding-8b",
@@ -179851,6 +180076,11 @@
       "output": 0.23
      },
      "canonical_model_id": "nvidia/nemotron-nano-9b-v2"
+    },
+    "openai/gpt-live-1": {
+     "id": "openai/gpt-live-1",
+     "name": "GPT-Live 1",
+     "canonical_model_id": "openai/gpt-live-1"
     }
    }
   },
@@ -205208,6 +205438,16 @@
      "id": "kinfra-text-embedding-0.6b",
      "name": "Kinfra Text Embedding 0.6B",
      "canonical_model_id": "tencent/kinfra-text-embedding-0.6b"
+    },
+    "kinfra-vl-embedding-2b": {
+     "id": "kinfra-vl-embedding-2b",
+     "name": "Kinfra VL Embedding 2B",
+     "canonical_model_id": "tencent/kinfra-vl-embedding-2b"
+    },
+    "kinfra-vl-embedding-8b": {
+     "id": "kinfra-vl-embedding-8b",
+     "name": "Kinfra VL Embedding 8B",
+     "canonical_model_id": "tencent/kinfra-vl-embedding-8b"
     }
    }
   },
@@ -211051,6 +211291,11 @@
      "name": "GLM-OCR",
      "canonical_model_id": "zhipuai/glm-ocr"
     },
+    "glm-tts": {
+     "id": "glm-tts",
+     "name": "GLM-TTS",
+     "canonical_model_id": "zhipuai/glm-tts"
+    },
     "glm-image": {
      "id": "glm-image",
      "name": "GLM-Image",
@@ -213408,6 +213653,11 @@
      "name": "Seedance 2.0 Mini",
      "canonical_model_id": "bytedance-seed/seedance-2.0-mini"
     },
+    "doubao-seedance-2-6-261215": {
+     "id": "doubao-seedance-2-6-261215",
+     "name": "Seedance 2.6",
+     "canonical_model_id": "bytedance-seed/seedance-2.6"
+    },
     "doubao-seedance-2-5-260628": {
      "id": "doubao-seedance-2-5-260628",
      "name": "Seedance 2.5",
@@ -214183,6 +214433,11 @@
      "id": "MiniMax-Hailuo-02",
      "name": "Hailuo 02",
      "canonical_model_id": "minimax/MiniMax-Hailuo-02"
+    },
+    "MiniMax-H3-Max-Turbo": {
+     "id": "MiniMax-H3-Max-Turbo",
+     "name": "MiniMax H3 Max Turbo",
+     "canonical_model_id": "minimax/MiniMax-H3-Max-Turbo"
     },
     "MiniMax-H3-NC": {
      "id": "MiniMax-H3-NC",
@@ -225147,6 +225402,11 @@
      "id": "sentence-transformers/all-MiniLM-L6-v2",
      "name": "all-MiniLM-L6-v2",
      "canonical_model_id": "sentence-transformers/all-minilm-l6-v2"
+    },
+    "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4": {
+     "id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+     "name": "Nemotron 3.5 Decision 8B",
+     "canonical_model_id": "nvidia/nemotron-3.5-decision-8b"
     },
     "sentence-transformers/paraphrase-MiniLM-L6-v2": {
      "id": "sentence-transformers/paraphrase-MiniLM-L6-v2",
@@ -236524,6 +236784,16 @@
      "id": "cohere-transcribe-03-2026",
      "name": "Cohere Transcribe",
      "canonical_model_id": "cohere/cohere-transcribe-03-2026"
+    },
+    "cohere-transcribe-2.0": {
+     "id": "cohere-transcribe-2.0",
+     "name": "Cohere Transcribe 2",
+     "canonical_model_id": "cohere/cohere-transcribe-2.0"
+    },
+    "cohere-transcribe-2.0-nano": {
+     "id": "cohere-transcribe-2.0-nano",
+     "name": "Cohere Transcribe 2 Nano",
+     "canonical_model_id": "cohere/cohere-transcribe-2.0-nano"
     },
     "embed-english-v3.0": {
      "id": "embed-english-v3.0",
@@ -255099,6 +255369,31 @@
      "name": "Veo 3.1 Lite",
      "canonical_model_id": "google/veo-3.1-lite-generate-001"
     },
+    "gemini-decision-2": {
+     "id": "gemini-decision-2",
+     "name": "Gemini Decision 2",
+     "canonical_model_id": "google/gemini-decision-2"
+    },
+    "gemini-nano-banana-3": {
+     "id": "gemini-nano-banana-3",
+     "name": "Nano Banana 3",
+     "canonical_model_id": "google/gemini-nano-banana-3"
+    },
+    "gemini-transcribe-1": {
+     "id": "gemini-transcribe-1",
+     "name": "Gemini Transcribe 1",
+     "canonical_model_id": "google/gemini-transcribe-1"
+    },
+    "gemini-transcribe-live-1": {
+     "id": "gemini-transcribe-live-1",
+     "name": "Gemini Transcribe Live 1",
+     "canonical_model_id": "google/gemini-transcribe-live-1"
+    },
+    "mistral-ocr-2505": {
+     "id": "mistral-ocr-2505",
+     "name": "Mistral OCR 2",
+     "canonical_model_id": "mistral/mistral-ocr-2505"
+    },
     "veo-3.1-fast-generate-001": {
      "id": "veo-3.1-fast-generate-001",
      "name": "Veo 3.1 Fast",
@@ -273541,6 +273836,11 @@
       "cache_read": 0.015825
      },
      "canonical_model_id": "ibm/granite-4.2-8b"
+    },
+    "google/gemini-nano-banana-3": {
+     "id": "google/gemini-nano-banana-3",
+     "name": "Nano Banana 3",
+     "canonical_model_id": "google/gemini-nano-banana-3"
     }
    }
   },
@@ -275735,6 +276035,11 @@
       "output": 0.318
      },
      "canonical_model_id": "mistral/mistral-small-3-1-24b-instruct-2503"
+    },
+    "ibm/granite-embedding-278m-multilingual": {
+     "id": "ibm/granite-embedding-278m-multilingual",
+     "name": "Granite Embedding 278M Multilingual",
+     "canonical_model_id": "ibm/granite-embedding-278m-multilingual"
     }
    }
   },
@@ -280486,6 +280791,31 @@
      "name": "Gen-4.5",
      "canonical_model_id": "runway/gen-4.5"
     },
+    "google/nano-banana-3": {
+     "id": "google/nano-banana-3",
+     "name": "Nano Banana 3",
+     "canonical_model_id": "google/gemini-nano-banana-3"
+    },
+    "klingai/kling-v4-5-preview": {
+     "id": "klingai/kling-v4-5-preview",
+     "name": "Kling 4.5 Preview",
+     "canonical_model_id": "kuaishou/kling-v4.5-preview"
+    },
+    "openai/gpt-4o-transcribe": {
+     "id": "openai/gpt-4o-transcribe",
+     "name": "GPT-4o Transcribe",
+     "canonical_model_id": "openai/gpt-4o-transcribe"
+    },
+    "openai/tts-1": {
+     "id": "openai/tts-1",
+     "name": "TTS-1",
+     "canonical_model_id": "openai/tts-1"
+    },
+    "openai/tts-1-hd": {
+     "id": "openai/tts-1-hd",
+     "name": "TTS-1 HD",
+     "canonical_model_id": "openai/tts-1-hd"
+    },
     "google/gemini-omni-1.2-flash": {
      "id": "google/gemini-omni-1.2-flash",
      "name": "Gemini Omni 1.2 Flash",
@@ -280620,6 +280950,16 @@
      "id": "pruna/p-image-edit-lora",
      "name": "P-Image-Edit-LoRA",
      "canonical_model_id": "pruna/p-image-edit-lora"
+    },
+    "alibaba/happywan": {
+     "id": "alibaba/happywan",
+     "name": "HappyWan",
+     "canonical_model_id": "alibaba/happywan"
+    },
+    "alibaba/happywan-prime": {
+     "id": "alibaba/happywan-prime",
+     "name": "HappyWan Prime",
+     "canonical_model_id": "alibaba/happywan-prime"
     },
     "xai/grok-imagine-image-2.0": {
      "id": "xai/grok-imagine-image-2.0",
@@ -282946,6 +283286,16 @@
      "id": "qwen-image-3.0-pro",
      "name": "Qwen-Image-3.0-Pro",
      "canonical_model_id": "alibaba/qwen-image-3.0-pro"
+    },
+    "decision-model": {
+     "id": "decision-model",
+     "name": "Decision Model",
+     "canonical_model_id": "alibaba/decision-model"
+    },
+    "happywan": {
+     "id": "happywan",
+     "name": "HappyWan",
+     "canonical_model_id": "alibaba/happywan"
     },
     "qwen4-max-preview": {
      "id": "qwen4-max-preview",
@@ -360175,6 +360525,16 @@
      "name": "Qwen-Image-3.0-Pro",
      "canonical_model_id": "alibaba/qwen-image-3.0-pro"
     },
+    "decision-model": {
+     "id": "decision-model",
+     "name": "Decision Model",
+     "canonical_model_id": "alibaba/decision-model"
+    },
+    "happywan": {
+     "id": "happywan",
+     "name": "HappyWan",
+     "canonical_model_id": "alibaba/happywan"
+    },
     "qwen4-max-preview": {
      "id": "qwen4-max-preview",
      "name": "Qwen4 Max Preview",
@@ -386558,6 +386918,81 @@
      "name": "Kokoro 82M",
      "canonical_model_id": "hexgrad/kokoro-82m"
     },
+    "qwen/qwen-audio-3.1-tts-next": {
+     "id": "qwen/qwen-audio-3.1-tts-next",
+     "name": "Qwen-Audio-3.1-TTS Next",
+     "canonical_model_id": "alibaba/qwen-audio-3.1-tts-next"
+    },
+    "assemblyai/assemblyai-tts-1": {
+     "id": "assemblyai/assemblyai-tts-1",
+     "name": "AssemblyAI-TTS-1",
+     "canonical_model_id": "assemblyai/assemblyai-tts-1"
+    },
+    "assemblyai/assemblyai-tts-1-1": {
+     "id": "assemblyai/assemblyai-tts-1-1",
+     "name": "AssemblyAI-TTS-1.1",
+     "canonical_model_id": "assemblyai/assemblyai-tts-1-1"
+    },
+    "black-forest-labs/flux-3-1-video": {
+     "id": "black-forest-labs/flux-3-1-video",
+     "name": "FLUX 3.1 Video",
+     "canonical_model_id": "black-forest-labs/flux-3.1-video"
+    },
+    "bytedance/seedance-2.6": {
+     "id": "bytedance/seedance-2.6",
+     "name": "Seedance 2.6",
+     "canonical_model_id": "bytedance-seed/seedance-2.6"
+    },
+    "cohere/transcribe-2": {
+     "id": "cohere/transcribe-2",
+     "name": "Transcribe 2",
+     "canonical_model_id": "cohere/cohere-transcribe-2.0"
+    },
+    "cohere/transcribe-2-nano": {
+     "id": "cohere/transcribe-2-nano",
+     "name": "Transcribe 2 Nano",
+     "canonical_model_id": "cohere/cohere-transcribe-2.0-nano"
+    },
+    "fish-audio/s3-pro": {
+     "id": "fish-audio/s3-pro",
+     "name": "S3 Pro",
+     "canonical_model_id": "fish-audio/s3-pro"
+    },
+    "fish-audio/s3-pro:free": {
+     "id": "fish-audio/s3-pro:free",
+     "name": "S3 Pro (free)",
+     "canonical_model_id": "fish-audio/s3-pro"
+    },
+    "fish-audio/transcribe-2-pro:free": {
+     "id": "fish-audio/transcribe-2-pro:free",
+     "name": "Transcribe 2 Pro (free)",
+     "canonical_model_id": "fish-audio/transcribe-2-pro"
+    },
+    "meta/muse-image-2": {
+     "id": "meta/muse-image-2",
+     "name": "Muse Image 2",
+     "canonical_model_id": "meta/muse-image-2.0"
+    },
+    "meta/muse-video-2": {
+     "id": "meta/muse-video-2",
+     "name": "Muse Video 2",
+     "canonical_model_id": "meta/muse-video-2.0"
+    },
+    "openai/gpt-4o-transcribe": {
+     "id": "openai/gpt-4o-transcribe",
+     "name": "GPT-4o Transcribe",
+     "canonical_model_id": "openai/gpt-4o-transcribe"
+    },
+    "openai/gpt-4o-mini-transcribe": {
+     "id": "openai/gpt-4o-mini-transcribe",
+     "name": "GPT-4o Mini Transcribe",
+     "canonical_model_id": "openai/gpt-4o-mini-transcribe"
+    },
+    "sourceful/riverflow-v2.6-pro": {
+     "id": "sourceful/riverflow-v2.6-pro",
+     "name": "Riverflow 2.6 Pro",
+     "canonical_model_id": "sourceful/riverflow-v2.6-pro"
+    },
     "google/chirp-3": {
      "id": "google/chirp-3",
      "name": "Chirp 3",
@@ -386722,6 +387157,31 @@
      "id": "thenlper/gte-base",
      "name": "GTE Base",
      "canonical_model_id": "thenlper/gte-base"
+    },
+    "alibaba/happywan": {
+     "id": "alibaba/happywan",
+     "name": "HappyWan",
+     "canonical_model_id": "alibaba/happywan"
+    },
+    "alibaba/happywan-prime": {
+     "id": "alibaba/happywan-prime",
+     "name": "HappyWan Prime",
+     "canonical_model_id": "alibaba/happywan-prime"
+    },
+    "qwen/qwen-audio-3.1-asr-flash-filetrans": {
+     "id": "qwen/qwen-audio-3.1-asr-flash-filetrans",
+     "name": "Qwen-Audio-3.1-ASR Flash Filetrans",
+     "canonical_model_id": "alibaba/qwen-audio-3.1-asr-flash-filetrans"
+    },
+    "recraft/remove-background": {
+     "id": "recraft/remove-background",
+     "name": "Recraft Remove Background",
+     "canonical_model_id": "recraft/remove-background"
+    },
+    "openai/whisper-1": {
+     "id": "openai/whisper-1",
+     "name": "Whisper",
+     "canonical_model_id": "openai/whisper-1"
     },
     "google/gemini-embedding-2-preview": {
      "id": "google/gemini-embedding-2-preview",
@@ -390221,6 +390681,11 @@
      "name": "Qwen-Image-3.0-Pro",
      "canonical_model_id": "alibaba/qwen-image-3.0-pro"
     },
+    "qwen-audio-3.1-tts-next": {
+     "id": "qwen-audio-3.1-tts-next",
+     "name": "Qwen-Audio-3.1-TTS Next",
+     "canonical_model_id": "alibaba/qwen-audio-3.1-tts-next"
+    },
     "tongyi-embedding-vision-plus": {
      "id": "tongyi-embedding-vision-plus",
      "name": "Tongyi Embedding-Vision-Plus",
@@ -390280,6 +390745,31 @@
      "id": "z-image-turbo",
      "name": "Z-Image-Turbo",
      "canonical_model_id": "alibaba/z-image-turbo"
+    },
+    "decision-model": {
+     "id": "decision-model",
+     "name": "Decision Model",
+     "canonical_model_id": "alibaba/decision-model"
+    },
+    "happywan": {
+     "id": "happywan",
+     "name": "HappyWan",
+     "canonical_model_id": "alibaba/happywan"
+    },
+    "happywan-prime": {
+     "id": "happywan-prime",
+     "name": "HappyWan Prime",
+     "canonical_model_id": "alibaba/happywan-prime"
+    },
+    "qwen-audio-3.0-asr-flash-filetrans": {
+     "id": "qwen-audio-3.0-asr-flash-filetrans",
+     "name": "Qwen-Audio-3.0-ASR Flash Filetrans",
+     "canonical_model_id": "alibaba/qwen-audio-3.0-asr-flash-filetrans"
+    },
+    "qwen-audio-3.1-asr-flash-filetrans": {
+     "id": "qwen-audio-3.1-asr-flash-filetrans",
+     "name": "Qwen-Audio-3.1-ASR Flash Filetrans",
+     "canonical_model_id": "alibaba/qwen-audio-3.1-asr-flash-filetrans"
     },
     "deepseek-v4.1-flash": {
      "id": "deepseek-v4.1-flash",
@@ -398048,6 +398538,11 @@
      "name": "Phoenix 1.0",
      "canonical_model_id": "leonardo/phoenix-1.0"
     },
+    "@cf/deepgram/aura-1": {
+     "id": "@cf/deepgram/aura-1",
+     "name": "Aura-1",
+     "canonical_model_id": "deepgram/aura-1"
+    },
     "@cf/leonardo/lucid-origin": {
      "id": "@cf/leonardo/lucid-origin",
      "name": "Lucid Origin",
@@ -398057,6 +398552,11 @@
      "id": "@cf/pfnet/plamo-embedding-1b",
      "name": "PLaMo Embedding 1B",
      "canonical_model_id": "pfnet/plamo-embedding-1b"
+    },
+    "@cf/baai/bge-reranker-base": {
+     "id": "@cf/baai/bge-reranker-base",
+     "name": "BGE Reranker Base",
+     "canonical_model_id": "baai/bge-reranker-base"
     },
     "@cf/black-forest-labs/flux-1-schnell": {
      "id": "@cf/black-forest-labs/flux-1-schnell",
@@ -406436,6 +406936,36 @@
      "name": "voyage-code-4",
      "canonical_model_id": "voyageai/voyage-code-4"
     },
+    "sonic-3": {
+     "id": "sonic-3",
+     "name": "Sonic 3",
+     "canonical_model_id": "cartesia/sonic-3"
+    },
+    "gemini-decision-2": {
+     "id": "gemini-decision-2",
+     "name": "Gemini Decision 2",
+     "canonical_model_id": "google/gemini-decision-2"
+    },
+    "gemini-nano-banana-3": {
+     "id": "gemini-nano-banana-3",
+     "name": "Nano Banana 3",
+     "canonical_model_id": "google/gemini-nano-banana-3"
+    },
+    "gemini-transcribe-1": {
+     "id": "gemini-transcribe-1",
+     "name": "Gemini Transcribe 1",
+     "canonical_model_id": "google/gemini-transcribe-1"
+    },
+    "muse-image-2.0": {
+     "id": "muse-image-2.0",
+     "name": "Muse Image 2",
+     "canonical_model_id": "meta/muse-image-2.0"
+    },
+    "muse-video-2.0": {
+     "id": "muse-video-2.0",
+     "name": "Muse Video 2",
+     "canonical_model_id": "meta/muse-video-2.0"
+    },
     "gemini-omni-1.2-flash": {
      "id": "gemini-omni-1.2-flash",
      "name": "Gemini Omni 1.2 Flash",
@@ -406445,6 +406975,11 @@
      "id": "gpt-live-1.1",
      "name": "GPT-Live 1.1",
      "canonical_model_id": "openai/gpt-live-1.1"
+    },
+    "gpt-live-1": {
+     "id": "gpt-live-1",
+     "name": "GPT-Live 1",
+     "canonical_model_id": "openai/gpt-live-1"
     },
     "qwen3-embedding-8b": {
      "id": "qwen3-embedding-8b",
@@ -417550,6 +418085,16 @@
      "id": "mai-image-2.6-flash",
      "name": "MAI-Image-2.6-Flash",
      "canonical_model_id": "microsoft/mai-image-2.6-flash"
+    },
+    "gpt-live-1": {
+     "id": "gpt-live-1",
+     "name": "GPT-Live 1",
+     "canonical_model_id": "openai/gpt-live-1"
+    },
+    "gpt-live-1.2": {
+     "id": "gpt-live-1.2",
+     "name": "GPT-Live 1.2",
+     "canonical_model_id": "openai/gpt-live-1.2"
     }
    }
   },
@@ -431540,6 +432085,11 @@
      "id": "muse-image",
      "name": "Muse Image",
      "canonical_model_id": "meta/muse-image-1.0"
+    },
+    "nano-banana-3": {
+     "id": "nano-banana-3",
+     "name": "Nano Banana 3",
+     "canonical_model_id": "google/gemini-nano-banana-3"
     }
    }
   },
@@ -464871,6 +465421,21 @@
      "name": "Marengo 3.0",
      "canonical_model_id": "twelvelabs/marengo3.0"
     },
+    "stability.sd3-5-large-v1:0": {
+     "id": "stability.sd3-5-large-v1:0",
+     "name": "Stable Diffusion 3.5 Large",
+     "canonical_model_id": "stabilityai/stable-diffusion-3.5-large"
+    },
+    "us.twelvelabs.pegasus-1-5-v1:0": {
+     "id": "us.twelvelabs.pegasus-1-5-v1:0",
+     "name": "Pegasus 1.5 (US)",
+     "canonical_model_id": "twelvelabs/pegasus1.5"
+    },
+    "global.twelvelabs.pegasus-1-5-v1:0": {
+     "id": "global.twelvelabs.pegasus-1-5-v1:0",
+     "name": "Pegasus 1.5 (Global)",
+     "canonical_model_id": "twelvelabs/pegasus1.5"
+    },
     "cohere.embed-english-v3": {
      "id": "cohere.embed-english-v3",
      "name": "Embed English 3",
@@ -464890,6 +465455,81 @@
      "id": "amazon.titan-embed-image-v1",
      "name": "Titan Multimodal Embeddings G1",
      "canonical_model_id": "amazon/titan-embed-image-v1"
+    },
+    "stability.stable-image-core-v1:1": {
+     "id": "stability.stable-image-core-v1:1",
+     "name": "Stable Image Core",
+     "canonical_model_id": "stabilityai/stable-image-core"
+    },
+    "stability.stable-image-ultra-v1:1": {
+     "id": "stability.stable-image-ultra-v1:1",
+     "name": "Stable Image Ultra",
+     "canonical_model_id": "stabilityai/stable-image-ultra"
+    },
+    "us.stability.stable-conservative-upscale-v1:0": {
+     "id": "us.stability.stable-conservative-upscale-v1:0",
+     "name": "Stable Image Conservative Upscale",
+     "canonical_model_id": "stabilityai/stable-image-conservative-upscale"
+    },
+    "us.stability.stable-creative-upscale-v1:0": {
+     "id": "us.stability.stable-creative-upscale-v1:0",
+     "name": "Stable Image Creative Upscale",
+     "canonical_model_id": "stabilityai/stable-image-creative-upscale"
+    },
+    "us.stability.stable-fast-upscale-v1:0": {
+     "id": "us.stability.stable-fast-upscale-v1:0",
+     "name": "Stable Image Fast Upscale",
+     "canonical_model_id": "stabilityai/stable-image-fast-upscale"
+    },
+    "us.stability.stable-image-control-sketch-v1:0": {
+     "id": "us.stability.stable-image-control-sketch-v1:0",
+     "name": "Stable Image Control Sketch",
+     "canonical_model_id": "stabilityai/stable-image-control-sketch"
+    },
+    "us.stability.stable-image-control-structure-v1:0": {
+     "id": "us.stability.stable-image-control-structure-v1:0",
+     "name": "Stable Image Control Structure",
+     "canonical_model_id": "stabilityai/stable-image-control-structure"
+    },
+    "us.stability.stable-image-erase-object-v1:0": {
+     "id": "us.stability.stable-image-erase-object-v1:0",
+     "name": "Stable Image Erase Object",
+     "canonical_model_id": "stabilityai/stable-image-erase-object"
+    },
+    "us.stability.stable-image-inpaint-v1:0": {
+     "id": "us.stability.stable-image-inpaint-v1:0",
+     "name": "Stable Image Inpaint",
+     "canonical_model_id": "stabilityai/stable-image-inpaint"
+    },
+    "us.stability.stable-outpaint-v1:0": {
+     "id": "us.stability.stable-outpaint-v1:0",
+     "name": "Stable Image Outpaint",
+     "canonical_model_id": "stabilityai/stable-image-outpaint"
+    },
+    "us.stability.stable-image-remove-background-v1:0": {
+     "id": "us.stability.stable-image-remove-background-v1:0",
+     "name": "Stable Image Remove Background",
+     "canonical_model_id": "stabilityai/stable-image-remove-background"
+    },
+    "us.stability.stable-image-search-recolor-v1:0": {
+     "id": "us.stability.stable-image-search-recolor-v1:0",
+     "name": "Stable Image Search and Recolor",
+     "canonical_model_id": "stabilityai/stable-image-search-and-recolor"
+    },
+    "us.stability.stable-image-search-replace-v1:0": {
+     "id": "us.stability.stable-image-search-replace-v1:0",
+     "name": "Stable Image Search and Replace",
+     "canonical_model_id": "stabilityai/stable-image-search-and-replace"
+    },
+    "us.stability.stable-image-style-guide-v1:0": {
+     "id": "us.stability.stable-image-style-guide-v1:0",
+     "name": "Stable Image Style Guide",
+     "canonical_model_id": "stabilityai/stable-image-style-guide"
+    },
+    "us.stability.stable-style-transfer-v1:0": {
+     "id": "us.stability.stable-style-transfer-v1:0",
+     "name": "Stable Image Style Transfer",
+     "canonical_model_id": "stabilityai/stable-image-style-transfer"
     }
    }
   },
@@ -466366,6 +467006,16 @@
      "id": "nvidia/nemotron-3.5-rerank-8b",
      "name": "Nemotron 3.5 Rerank 8B",
      "canonical_model_id": "nvidia/nemotron-3.5-rerank-8b"
+    },
+    "nvidia/nemotron-3.5-decision-8b": {
+     "id": "nvidia/nemotron-3.5-decision-8b",
+     "name": "Nemotron 3.5 Decision 8B",
+     "canonical_model_id": "nvidia/nemotron-3.5-decision-8b"
+    },
+    "perplexity-ai/pplx-decider-v1.3": {
+     "id": "perplexity-ai/pplx-decider-v1.3",
+     "name": "pplx-decider-v1.3",
+     "canonical_model_id": "perplexity/pplx-decider-v1.3"
     },
     "fastino/gliner2-pii": {
      "id": "fastino/gliner2-pii",
@@ -483416,6 +484066,21 @@
       "cache_read": 0.0045
      },
      "canonical_model_id": "deepseek/deepseek-v4.1-flash-1214"
+    },
+    "lightonai/lightonocr-3-4b": {
+     "id": "lightonai/lightonocr-3-4b",
+     "name": "LightOnOCR 3 4B",
+     "canonical_model_id": "lightonai/lightonocr-3-4b"
+    },
+    "microsoft/harrier-oss-v1-0.6b": {
+     "id": "microsoft/harrier-oss-v1-0.6b",
+     "name": "Harrier OSS v1 0.6B",
+     "canonical_model_id": "microsoft/harrier-oss-v1-0.6b"
+    },
+    "perplexity-ai/pplx-decider-v1.3": {
+     "id": "perplexity-ai/pplx-decider-v1.3",
+     "name": "pplx-decider-v1.3",
+     "canonical_model_id": "perplexity/pplx-decider-v1.3"
     }
    }
   },
@@ -522744,6 +523409,270 @@
    "release_date": "2024-12",
    "open_weights": true
   },
+  "alibaba/qwen-audio-3.1-tts-next": {
+   "id": "alibaba/qwen-audio-3.1-tts-next",
+   "name": "Qwen-Audio-3.1-TTS Next",
+   "release_date": "2026-10-22",
+   "open_weights": false
+  },
+  "assemblyai/assemblyai-tts-1": {
+   "id": "assemblyai/assemblyai-tts-1",
+   "name": "AssemblyAI-TTS-1",
+   "release_date": "2026-10-27",
+   "open_weights": false
+  },
+  "assemblyai/assemblyai-tts-1-1": {
+   "id": "assemblyai/assemblyai-tts-1-1",
+   "name": "AssemblyAI-TTS-1.1",
+   "release_date": "2026-12-07",
+   "open_weights": false
+  },
+  "black-forest-labs/flux-3.1-video": {
+   "id": "black-forest-labs/flux-3.1-video",
+   "name": "FLUX 3.1 Video",
+   "release_date": "2026-12-09",
+   "open_weights": false
+  },
+  "bytedance-seed/seedance-2.6": {
+   "id": "bytedance-seed/seedance-2.6",
+   "name": "Seedance 2.6",
+   "release_date": "2026-12-16",
+   "open_weights": false
+  },
+  "cartesia/sonic-3": {
+   "id": "cartesia/sonic-3",
+   "name": "Sonic 3",
+   "release_date": "2025-10-27",
+   "open_weights": false
+  },
+  "cohere/cohere-transcribe-2.0": {
+   "id": "cohere/cohere-transcribe-2.0",
+   "name": "Cohere Transcribe 2",
+   "release_date": "2026-12-07",
+   "open_weights": true
+  },
+  "cohere/cohere-transcribe-2.0-nano": {
+   "id": "cohere/cohere-transcribe-2.0-nano",
+   "name": "Cohere Transcribe 2 Nano",
+   "release_date": "2026-12-07",
+   "open_weights": true
+  },
+  "deepgram/aura-1": {
+   "id": "deepgram/aura-1",
+   "name": "Aura-1",
+   "release_date": "2024-03-12",
+   "open_weights": false
+  },
+  "fish-audio/s3-pro": {
+   "id": "fish-audio/s3-pro",
+   "name": "S3 Pro",
+   "release_date": "2026-12-02",
+   "open_weights": false
+  },
+  "fish-audio/transcribe-2-pro": {
+   "id": "fish-audio/transcribe-2-pro",
+   "name": "Transcribe 2 Pro (free)",
+   "release_date": "2026-12-02",
+   "open_weights": false
+  },
+  "google/gemini-2.5-flash-native-audio-preview-12-2025": {
+   "id": "google/gemini-2.5-flash-native-audio-preview-12-2025",
+   "name": "Gemini 2.5 Flash Native Audio Preview 12-2025",
+   "release_date": "2025-12-12",
+   "open_weights": false
+  },
+  "google/gemini-decision-2": {
+   "id": "google/gemini-decision-2",
+   "name": "Gemini Decision 2",
+   "release_date": "2026-12-15",
+   "open_weights": false
+  },
+  "google/gemini-live-1": {
+   "id": "google/gemini-live-1",
+   "name": "Gemini Live 1",
+   "release_date": "2026-12-16",
+   "open_weights": false
+  },
+  "google/gemini-live-duplex-1": {
+   "id": "google/gemini-live-duplex-1",
+   "name": "Gemini Live Duplex 1",
+   "release_date": "2026-12-16",
+   "open_weights": false
+  },
+  "google/gemini-nano-banana-3": {
+   "id": "google/gemini-nano-banana-3",
+   "name": "Nano Banana 3",
+   "release_date": "2026-12-08",
+   "open_weights": false
+  },
+  "google/gemini-transcribe-1": {
+   "id": "google/gemini-transcribe-1",
+   "name": "Gemini Transcribe 1",
+   "release_date": "2026-12-10",
+   "open_weights": false
+  },
+  "google/gemini-transcribe-live-1": {
+   "id": "google/gemini-transcribe-live-1",
+   "name": "Gemini Transcribe Live 1",
+   "release_date": "2026-12-10",
+   "open_weights": false
+  },
+  "google/lyria-4": {
+   "id": "google/lyria-4",
+   "name": "Lyria 4",
+   "release_date": "2026-12-15",
+   "open_weights": false
+  },
+  "kuaishou/kling-v4.5-preview": {
+   "id": "kuaishou/kling-v4.5-preview",
+   "name": "Kling 4.5 Preview",
+   "release_date": "2026-12-14",
+   "open_weights": false
+  },
+  "langchain/raven-1": {
+   "id": "langchain/raven-1",
+   "name": "Raven-1",
+   "release_date": "2026-12-16",
+   "open_weights": false
+  },
+  "lightonai/lightonocr-3-4b": {
+   "id": "lightonai/lightonocr-3-4b",
+   "name": "LightOnOCR 3 4B",
+   "release_date": "2026-10-06",
+   "open_weights": true
+  },
+  "meta/muse-image-2.0": {
+   "id": "meta/muse-image-2.0",
+   "name": "Muse Image 2",
+   "release_date": "2026-12-16",
+   "open_weights": false
+  },
+  "meta/muse-realtime-voice-1.0": {
+   "id": "meta/muse-realtime-voice-1.0",
+   "name": "Muse Realtime Voice 1.0",
+   "release_date": "2026-12-17",
+   "open_weights": false
+  },
+  "meta/muse-video-2.0": {
+   "id": "meta/muse-video-2.0",
+   "name": "Muse Video 2",
+   "release_date": "2026-12-16",
+   "open_weights": false
+  },
+  "microsoft/harrier-oss-v1-0.6b": {
+   "id": "microsoft/harrier-oss-v1-0.6b",
+   "name": "Harrier OSS v1 0.6B",
+   "release_date": "2026-03-30",
+   "open_weights": true
+  },
+  "microsoft/mai-image-2.5": {
+   "id": "microsoft/mai-image-2.5",
+   "name": "MAI-Image-2.5",
+   "release_date": "2026-06-02",
+   "open_weights": false
+  },
+  "mistral/mistral-ocr-2505": {
+   "id": "mistral/mistral-ocr-2505",
+   "name": "Mistral OCR 2",
+   "release_date": "2025-05-22",
+   "open_weights": false
+  },
+  "nvidia/nemotron-3.5-decision-8b": {
+   "id": "nvidia/nemotron-3.5-decision-8b",
+   "name": "Nemotron 3.5 Decision 8B",
+   "release_date": "2026-12-15",
+   "open_weights": true
+  },
+  "openai/gpt-4o-transcribe": {
+   "id": "openai/gpt-4o-transcribe",
+   "name": "GPT-4o Transcribe",
+   "release_date": "2025-03-20",
+   "open_weights": false
+  },
+  "openai/gpt-4o-mini-transcribe": {
+   "id": "openai/gpt-4o-mini-transcribe",
+   "name": "GPT-4o Mini Transcribe",
+   "release_date": "2025-03-20",
+   "open_weights": false
+  },
+  "openai/gpt-4o-mini-tts": {
+   "id": "openai/gpt-4o-mini-tts",
+   "name": "GPT-4o Mini TTS",
+   "release_date": "2025-03-20",
+   "open_weights": false
+  },
+  "openai/gpt-realtime-2": {
+   "id": "openai/gpt-realtime-2",
+   "name": "GPT-Realtime-2",
+   "release_date": "2026-05-07",
+   "open_weights": false
+  },
+  "openai/tts-1": {
+   "id": "openai/tts-1",
+   "name": "TTS-1",
+   "release_date": "2023-11-06",
+   "open_weights": false
+  },
+  "openai/tts-1-hd": {
+   "id": "openai/tts-1-hd",
+   "name": "TTS-1 HD",
+   "release_date": "2023-11-06",
+   "open_weights": false
+  },
+  "openai/gpt-image-1-mini": {
+   "id": "openai/gpt-image-1-mini",
+   "name": "GPT-Image-1-Mini",
+   "release_date": "2025-10-06",
+   "open_weights": false
+  },
+  "openai/gpt-realtime": {
+   "id": "openai/gpt-realtime",
+   "name": "GPT-Realtime",
+   "release_date": "2025-08-28",
+   "open_weights": false
+  },
+  "openai/gpt-realtime-mini": {
+   "id": "openai/gpt-realtime-mini",
+   "name": "GPT-Realtime Mini",
+   "release_date": "2025-10-06",
+   "open_weights": false
+  },
+  "openai/gpt-audio": {
+   "id": "openai/gpt-audio",
+   "name": "GPT-Audio",
+   "release_date": "2025-08-28",
+   "open_weights": false
+  },
+  "openai/gpt-audio-mini": {
+   "id": "openai/gpt-audio-mini",
+   "name": "GPT-Audio Mini",
+   "release_date": "2025-10-06",
+   "open_weights": false
+  },
+  "perplexity/pplx-decider-v1.3": {
+   "id": "perplexity/pplx-decider-v1.3",
+   "name": "pplx-decider-v1.3",
+   "release_date": "2026-11-12",
+   "open_weights": true
+  },
+  "sourceful/riverflow-v2.6-pro": {
+   "id": "sourceful/riverflow-v2.6-pro",
+   "name": "Riverflow 2.6 Pro",
+   "release_date": "2026-10-29",
+   "open_weights": false
+  },
+  "stabilityai/stable-diffusion-3.5-large": {
+   "id": "stabilityai/stable-diffusion-3.5-large",
+   "name": "Stable Diffusion 3.5 Large",
+   "release_date": "2024-10-22",
+   "open_weights": true
+  },
+  "twelvelabs/pegasus1.5": {
+   "id": "twelvelabs/pegasus1.5",
+   "name": "Pegasus 1.5 (US)",
+   "release_date": "2026-04-19",
+   "open_weights": false
+  },
   "google/gemini-3.8-live-extended-thinking": {
    "id": "google/gemini-3.8-live-extended-thinking",
    "name": "Gemini 3.8 Live Extended Thinking",
@@ -523289,6 +524218,198 @@
    "name": "Decision Small",
    "release_date": "2026-10-10",
    "open_weights": true
+  },
+  "alibaba/decision-model": {
+   "id": "alibaba/decision-model",
+   "name": "Decision Model",
+   "release_date": "2026-11-25",
+   "open_weights": false
+  },
+  "alibaba/happywan": {
+   "id": "alibaba/happywan",
+   "name": "HappyWan",
+   "release_date": "2026-12-07",
+   "open_weights": false
+  },
+  "alibaba/happywan-prime": {
+   "id": "alibaba/happywan-prime",
+   "name": "HappyWan Prime",
+   "release_date": "2026-12-07",
+   "open_weights": false
+  },
+  "baai/bge-reranker-base": {
+   "id": "baai/bge-reranker-base",
+   "name": "BGE Reranker Base",
+   "release_date": "2023-09-12",
+   "open_weights": true
+  },
+  "ibm/granite-embedding-278m-multilingual": {
+   "id": "ibm/granite-embedding-278m-multilingual",
+   "name": "Granite Embedding 278M Multilingual",
+   "release_date": "2024-12-18",
+   "open_weights": true
+  },
+  "morph/prism-text": {
+   "id": "morph/prism-text",
+   "name": "Prism",
+   "release_date": "2026-12-09",
+   "open_weights": false
+  },
+  "tencent/kinfra-vl-embedding-2b": {
+   "id": "tencent/kinfra-vl-embedding-2b",
+   "name": "Kinfra VL Embedding 2B",
+   "release_date": "2026-07",
+   "open_weights": false
+  },
+  "tencent/kinfra-vl-embedding-8b": {
+   "id": "tencent/kinfra-vl-embedding-8b",
+   "name": "Kinfra VL Embedding 8B",
+   "release_date": "2026-07",
+   "open_weights": false
+  },
+  "zhipuai/glm-tts": {
+   "id": "zhipuai/glm-tts",
+   "name": "GLM-TTS",
+   "release_date": "2025-12-10",
+   "open_weights": true
+  },
+  "stabilityai/stable-image-core": {
+   "id": "stabilityai/stable-image-core",
+   "name": "Stable Image Core",
+   "release_date": "2024-03-21",
+   "open_weights": false
+  },
+  "stabilityai/stable-image-ultra": {
+   "id": "stabilityai/stable-image-ultra",
+   "name": "Stable Image Ultra",
+   "release_date": "2024-06-05",
+   "open_weights": false
+  },
+  "alibaba/qwen-audio-3.0-asr-flash-filetrans": {
+   "id": "alibaba/qwen-audio-3.0-asr-flash-filetrans",
+   "name": "Qwen-Audio-3.0-ASR Flash Filetrans",
+   "release_date": "2026-07-30",
+   "open_weights": false
+  },
+  "alibaba/qwen-audio-3.1-asr-flash-filetrans": {
+   "id": "alibaba/qwen-audio-3.1-asr-flash-filetrans",
+   "name": "Qwen-Audio-3.1-ASR Flash Filetrans",
+   "release_date": "2026-09-21",
+   "open_weights": false
+  },
+  "recraft/remove-background": {
+   "id": "recraft/remove-background",
+   "name": "Recraft Remove Background",
+   "release_date": "2024-10-06",
+   "open_weights": false
+  },
+  "stabilityai/stable-image-conservative-upscale": {
+   "id": "stabilityai/stable-image-conservative-upscale",
+   "name": "Stable Image Conservative Upscale",
+   "release_date": "2024-05-20",
+   "open_weights": false
+  },
+  "stabilityai/stable-image-creative-upscale": {
+   "id": "stabilityai/stable-image-creative-upscale",
+   "name": "Stable Image Creative Upscale",
+   "release_date": "2024-03-21",
+   "open_weights": false
+  },
+  "stabilityai/stable-image-fast-upscale": {
+   "id": "stabilityai/stable-image-fast-upscale",
+   "name": "Stable Image Fast Upscale",
+   "release_date": "2024-09-10",
+   "open_weights": false
+  },
+  "stabilityai/stable-image-control-sketch": {
+   "id": "stabilityai/stable-image-control-sketch",
+   "name": "Stable Image Control Sketch",
+   "release_date": "2024-04-30",
+   "open_weights": false
+  },
+  "stabilityai/stable-image-control-structure": {
+   "id": "stabilityai/stable-image-control-structure",
+   "name": "Stable Image Control Structure",
+   "release_date": "2024-04-30",
+   "open_weights": false
+  },
+  "stabilityai/stable-image-erase-object": {
+   "id": "stabilityai/stable-image-erase-object",
+   "name": "Stable Image Erase Object",
+   "release_date": "2024-05-20",
+   "open_weights": false
+  },
+  "stabilityai/stable-image-inpaint": {
+   "id": "stabilityai/stable-image-inpaint",
+   "name": "Stable Image Inpaint",
+   "release_date": "2024-03-21",
+   "open_weights": false
+  },
+  "stabilityai/stable-image-outpaint": {
+   "id": "stabilityai/stable-image-outpaint",
+   "name": "Stable Image Outpaint",
+   "release_date": "2024-03-21",
+   "open_weights": false
+  },
+  "stabilityai/stable-image-remove-background": {
+   "id": "stabilityai/stable-image-remove-background",
+   "name": "Stable Image Remove Background",
+   "release_date": "2024-03-21",
+   "open_weights": false
+  },
+  "stabilityai/stable-image-search-and-recolor": {
+   "id": "stabilityai/stable-image-search-and-recolor",
+   "name": "Stable Image Search and Recolor",
+   "release_date": "2024-08-19",
+   "open_weights": false
+  },
+  "stabilityai/stable-image-search-and-replace": {
+   "id": "stabilityai/stable-image-search-and-replace",
+   "name": "Stable Image Search and Replace",
+   "release_date": "2024-03-21",
+   "open_weights": false
+  },
+  "stabilityai/stable-image-style-guide": {
+   "id": "stabilityai/stable-image-style-guide",
+   "name": "Stable Image Style Guide",
+   "release_date": "2024-07-25",
+   "open_weights": false
+  },
+  "stabilityai/stable-image-style-transfer": {
+   "id": "stabilityai/stable-image-style-transfer",
+   "name": "Stable Image Style Transfer",
+   "release_date": "2025-04-01",
+   "open_weights": false
+  },
+  "openai/gpt-4o-transcribe-diarize": {
+   "id": "openai/gpt-4o-transcribe-diarize",
+   "name": "GPT-4o Transcribe Diarize",
+   "release_date": "2025-10-17",
+   "open_weights": false
+  },
+  "openai/whisper-1": {
+   "id": "openai/whisper-1",
+   "name": "Whisper",
+   "release_date": "2023-03-01",
+   "open_weights": false
+  },
+  "openai/gpt-live-1": {
+   "id": "openai/gpt-live-1",
+   "name": "GPT-Live 1",
+   "release_date": "2026-09-10",
+   "open_weights": false
+  },
+  "openai/gpt-live-1.2": {
+   "id": "openai/gpt-live-1.2",
+   "name": "GPT-Live 1.2",
+   "release_date": "2026-12-18",
+   "open_weights": false
+  },
+  "minimax/MiniMax-H3-Max-Turbo": {
+   "id": "minimax/MiniMax-H3-Max-Turbo",
+   "name": "MiniMax H3 Max Turbo",
+   "release_date": "2026-09-02",
+   "open_weights": false
   },
   "google/gemini-embedding-2-preview": {
    "id": "google/gemini-embedding-2-preview",
