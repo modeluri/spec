@@ -3355,6 +3355,20 @@
       "current": true
     },
     {
+      "uri": "model:google/image/core:2.1",
+      "native": {
+        "google": "gemini-nano-banana-2.1",
+        "vertex": "gemini-nano-banana-2.1",
+        "openrouter": "google/gemini-nano-banana-2.1",
+        "vercel": "google/gemini-nano-banana-2.1"
+      },
+      "released": "2026-10-06",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-nano-banana-2.1.toml",
+      "current": false
+    },
+    {
       "uri": "model:google/tts/core:3.8",
       "native": {
         "google": "gemini-3.8-flash-tts",

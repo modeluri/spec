@@ -647,15 +647,6 @@
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-flash-lite-latest.toml"
     },
     {
-      "id": "google/gemini-nano-banana-2.1",
-      "publisher": "google",
-      "name": "Nano Banana 2.1",
-      "reason": "slot-collision",
-      "conflicts_with": "model:google/image/core:3.1",
-      "detail": "Parallel `nano-banana` 2.1 branding collides with the primary `gemini-*-image` `core` image slot (`gemini-3.1-flash-image`).",
-      "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-nano-banana-2.1.toml"
-    },
-    {
       "id": "google/gemini-omni-1.1-flash",
       "publisher": "google",
       "name": "Gemini Omni 1.1 Flash",

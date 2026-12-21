@@ -68558,6 +68558,11 @@
      "id": "databricks-bge-large-en",
      "name": "BGE Large EN v1.5",
      "canonical_model_id": "baai/bge-large-en-v1.5"
+    },
+    "databricks-gemini-nano-banana-2-1": {
+     "id": "databricks-gemini-nano-banana-2-1",
+     "name": "Nano Banana 2.1",
+     "canonical_model_id": "google/gemini-nano-banana-2.1"
     }
    }
   },
@@ -155177,6 +155182,11 @@
      "name": "MiMo-V2-Omni",
      "canonical_model_id": "xiaomi/mimo-v2-omni"
     },
+    "google/gemini-nano-banana-2.1": {
+     "id": "google/gemini-nano-banana-2.1",
+     "name": "Nano Banana 2.1",
+     "canonical_model_id": "google/gemini-nano-banana-2.1"
+    },
     "moonshotai/kimi-k2.5": {
      "id": "moonshotai/kimi-k2.5",
      "name": "Kimi K2.5",
@@ -167575,6 +167585,11 @@
      "id": "gemini-omni-1.2-flash",
      "name": "Gemini Omni 1.2 Flash",
      "canonical_model_id": "google/gemini-omni-1.2-flash"
+    },
+    "gemini-nano-banana-2.1": {
+     "id": "gemini-nano-banana-2.1",
+     "name": "Nano Banana 2.1",
+     "canonical_model_id": "google/gemini-nano-banana-2.1"
     },
     "gemini-3.5-transcribe-live": {
      "id": "gemini-3.5-transcribe-live",
@@ -280981,6 +280996,11 @@
      "name": "Grok TTS",
      "canonical_model_id": "xai/grok-tts"
     },
+    "google/nano-banana-2.1": {
+     "id": "google/nano-banana-2.1",
+     "name": "Nano Banana 2.1",
+     "canonical_model_id": "google/gemini-nano-banana-2.1"
+    },
     "quiverai/arrow-2-telos": {
      "id": "quiverai/arrow-2-telos",
      "name": "Arrow 2 Telos",
@@ -358585,6 +358605,11 @@
      "id": "MiniMax-H3",
      "name": "MiniMax H3",
      "canonical_model_id": "minimax/MiniMax-H3"
+    },
+    "gemini-nano-banana-2.1": {
+     "id": "gemini-nano-banana-2.1",
+     "name": "Nano Banana 2.1",
+     "canonical_model_id": "google/gemini-nano-banana-2.1"
     }
    }
   },
@@ -407020,6 +407045,11 @@
      "id": "minimax-h3-video",
      "name": "MiniMax H3",
      "canonical_model_id": "minimax/MiniMax-H3"
+    },
+    "gemini-nano-banana-2.1": {
+     "id": "gemini-nano-banana-2.1",
+     "name": "Nano Banana 2.1",
+     "canonical_model_id": "google/gemini-nano-banana-2.1"
     },
     "seedance-2.5": {
      "id": "seedance-2.5",

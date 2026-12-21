@@ -184,6 +184,10 @@ model_list:
     litellm_params:
       model: "gemini/gemini-4-argon"
       api_key: os.environ/GEMINI_API_KEY
+  - model_name: "model:google/image/core:2.1"
+    litellm_params:
+      model: "gemini/gemini-nano-banana-2.1"
+      api_key: os.environ/GEMINI_API_KEY
   - model_name: "model:google/tts/core"
     litellm_params:
       model: "gemini/gemini-3.8-flash-tts"

@@ -6263,6 +6263,14 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "google/gemini-nano-banana-2.1",
+    "uri": "model:google/image/core:2.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-nano-banana-2.1.toml",
+    "current": false
+  },
+  {
     "id": "google/gemini-transcribe-1",
     "uri": "model:google/transcribe/core:1",
     "license": "proprietary",
@@ -6823,15 +6831,6 @@ export const INCOMPATIBLE = [
     "reason": "rolling-alias",
     "detail": "Unpinned rolling pointer (`-latest`) whose underlying model changes silently without a version bump.",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-flash-lite-latest.toml"
-  },
-  {
-    "id": "google/gemini-nano-banana-2.1",
-    "publisher": "google",
-    "name": "Nano Banana 2.1",
-    "reason": "slot-collision",
-    "conflicts_with": "model:google/image/core:3.1",
-    "detail": "Parallel `nano-banana` 2.1 branding collides with the primary `gemini-*-image` `core` image slot (`gemini-3.1-flash-image`).",
-    "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/google/gemini-nano-banana-2.1.toml"
   },
   {
     "id": "google/gemini-3.8-live-extended-thinking",
