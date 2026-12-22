@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -1185,6 +1185,38 @@
       "current": false
     },
     {
+      "uri": "model:anthropic/text/core:5.6",
+      "native": {
+        "anthropic": "claude-sonnet-5-6",
+        "bedrock": "anthropic.claude-sonnet-5-6",
+        "vertex": "claude-sonnet-5-6@default",
+        "azure": "claude-sonnet-5-6",
+        "openrouter": "anthropic/claude-sonnet-5.6",
+        "vercel": "anthropic/claude-sonnet-5.6"
+      },
+      "released": "2026-12-21",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/8290d39942e758910f0b13eb3336bbcb9cefeffb/providers/anthropic/models/claude-sonnet-5-6.toml",
+      "current": true
+    },
+    {
+      "uri": "model:anthropic/text/high:5.6",
+      "native": {
+        "anthropic": "claude-opus-5-6",
+        "bedrock": "anthropic.claude-opus-5-6",
+        "vertex": "claude-opus-5-6@default",
+        "azure": "claude-opus-5-6",
+        "openrouter": "anthropic/claude-opus-5.6",
+        "vercel": "anthropic/claude-opus-5.6"
+      },
+      "released": "2026-12-21",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/8290d39942e758910f0b13eb3336bbcb9cefeffb/providers/anthropic/models/claude-opus-5-6.toml",
+      "current": true
+    },
+    {
       "uri": "model:anthropic/text/ultra:5.2",
       "native": {
         "anthropic": "claude-fable-5-2",
@@ -1230,7 +1262,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/3a3d83e481d959331605c5c8374a1fe7cc803cb4/providers/anthropic/models/claude-sonnet-5-5.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:anthropic/text/high:5.5",
@@ -1246,7 +1278,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/1ba7a9dff9a2be54e824d7211475b8d9d3b4c5de/providers/anthropic/models/claude-opus-5-5.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:anthropic/text/ultra:5.1",
@@ -1683,6 +1715,17 @@
       "license": "MIT",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/BAAI/bge-large-en-v1.5",
+      "current": true
+    },
+    {
+      "uri": "model:baidu/text/light-open:5.5preview",
+      "native": {
+        "huggingface": "baidu/ERNIE-5.5-Flash-Preview"
+      },
+      "released": "2026-11-11",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
       "current": true
     },
     {
@@ -2671,6 +2714,17 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://deepgram.com/learn/introducing-aura-2-enterprise-text-to-speech",
+      "current": true
+    },
+    {
+      "uri": "model:deepgram/transcribe/core-medical:3",
+      "native": {
+        "vercel": "deepgram/nova-3-medical"
+      },
+      "released": "2025-03-03",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.deepgram.com/docs/models-languages-overview",
       "current": true
     },
     {
@@ -5686,6 +5740,57 @@
       "current": true
     },
     {
+      "uri": "model:mistral/transcribe/core:3.1",
+      "native": {
+        "mistral": "voxtral-small-transcribe-3-1",
+        "openrouter": "mistralai/voxtral-small-transcribe-3-1",
+        "vercel": "mistral/voxtral-small-transcribe-3.1"
+      },
+      "released": "2026-12-21",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "current": true
+    },
+    {
+      "uri": "model:mistral/transcribe/light-rt:3.1",
+      "native": {
+        "mistral": "voxtral-mini-transcribe-realtime-3-1",
+        "vercel": "mistral/voxtral-mini-transcribe-realtime-3.1"
+      },
+      "released": "2026-12-21",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "current": true
+    },
+    {
+      "uri": "model:mistral/transcribe/light:3.1",
+      "native": {
+        "mistral": "voxtral-mini-transcribe-3-1",
+        "openrouter": "mistralai/voxtral-mini-transcribe-3-1",
+        "vercel": "mistral/voxtral-mini-transcribe-3.1"
+      },
+      "released": "2026-12-21",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "current": true
+    },
+    {
+      "uri": "model:mistral/tts/light:3.1",
+      "native": {
+        "mistral": "voxtral-mini-tts-3-1",
+        "openrouter": "mistralai/voxtral-mini-tts-3-1",
+        "vercel": "mistral/voxtral-mini-tts-3.1"
+      },
+      "released": "2026-12-21",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "current": true
+    },
+    {
       "uri": "model:mistral/text/core-weights:5preview",
       "native": {
         "mistral": "mistral-5-flash",
@@ -5722,7 +5827,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://docs.mistral.ai/resources/release-notes/2026-10-20-voxtral-3-audio-family-release",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:mistral/transcribe/light-rt:3",
@@ -5733,7 +5838,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://docs.mistral.ai/resources/release-notes/2026-10-20-voxtral-3-audio-family-release",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:mistral/transcribe/light:3",
@@ -5746,7 +5851,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://docs.mistral.ai/resources/release-notes/2026-10-20-voxtral-3-audio-family-release",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:mistral/tts/light:3",
@@ -5759,7 +5864,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://docs.mistral.ai/resources/release-notes/2026-10-20-voxtral-3-audio-family-release",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:mistral/text/ultra:4",
@@ -8629,6 +8734,7 @@
       "uri": "model:subquadratic/decision/core:1.3",
       "native": {
         "subquadratic": "subq-snap-1.3",
+        "openrouter": "subquadratic/subq-snap-1.3",
         "vercel": "subquadratic/subq-snap-1.3"
       },
       "released": "2026-12-07",
@@ -9874,7 +9980,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/zhipuai/glm-4.5-flash.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:zhipuai/video/core:3",

@@ -3,7 +3,7 @@
 A sane, canonical URI for any AI model, and a moratorium on opaque model names.
 
 ```text
-model:anthropic/text/core:5.5@bedrock
+model:anthropic/text/core:5.6@bedrock
 ```
 
 - Site: <https://modeluri.org>
@@ -20,8 +20,8 @@ Needs Node 18 or later (or Bun), nothing to install.
 
 ```text
 $ node cli/model-uri.mjs model:anthropic/text/core@bedrock
-model:anthropic/text/core:5.5@bedrock
-anthropic.claude-sonnet-5-5
+model:anthropic/text/core:5.6@bedrock
+anthropic.claude-sonnet-5-6
 note: bedrock-runtime needs a geographic or global inference profile in front of this id (us., eu., global.); the bare id works on bedrock-mantle only.
 ```
 

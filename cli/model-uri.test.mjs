@@ -268,7 +268,7 @@ test("litellm aliases: pinned URIs for every eligible entry, version-less ones f
   assert.equal(names.length, eligible.length + eligible.filter((x) => x.current).length);
   assert.equal(new Set(names).size, names.length);
   assert.equal(yaml.includes("/undefined"), false);
-  assert.ok(yaml.includes('model_name: "model:anthropic/text/core"\n    litellm_params:\n      model: "anthropic/claude-sonnet-5-5"'));
+  assert.ok(yaml.includes('model_name: "model:anthropic/text/core"\n    litellm_params:\n      model: "anthropic/claude-sonnet-5-6"'));
   assert.equal(read("aliases/litellm.yaml"), yaml);
 });
 

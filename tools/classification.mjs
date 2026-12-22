@@ -599,6 +599,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/3a3d83e481d959331605c5c8374a1fe7cc803cb4/providers/anthropic/models/claude-sonnet-5-5.toml",
+    "current": false
+  },
+  {
+    "id": "anthropic/claude-sonnet-5-6",
+    "uri": "model:anthropic/text/core:5.6",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/8290d39942e758910f0b13eb3336bbcb9cefeffb/providers/anthropic/models/claude-sonnet-5-6.toml",
     "current": true
   },
   {
@@ -615,6 +623,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/1ba7a9dff9a2be54e824d7211475b8d9d3b4c5de/providers/anthropic/models/claude-opus-5-5.toml",
+    "current": false
+  },
+  {
+    "id": "anthropic/claude-opus-5-6",
+    "uri": "model:anthropic/text/high:5.6",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/8290d39942e758910f0b13eb3336bbcb9cefeffb/providers/anthropic/models/claude-opus-5-6.toml",
     "current": true
   },
   {
@@ -815,6 +831,14 @@ export const CLASSIFICATION = [
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/baidu/ERNIE-4.5-VL-424B-A47B-PT",
+    "current": true
+  },
+  {
+    "id": "baidu/ernie-5.5-flash-preview",
+    "uri": "model:baidu/text/light-open:5.5preview",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
     "current": true
   },
   {
@@ -4202,7 +4226,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/zhipuai/glm-4.5-flash.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "zhipuai/glm-5",
@@ -4819,6 +4843,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://docs.mistral.ai/resources/release-notes/2026-10-20-voxtral-3-audio-family-release",
+    "current": false
+  },
+  {
+    "id": "mistral/voxtral-small-transcribe-3-1",
+    "uri": "model:mistral/transcribe/core:3.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
     "current": true
   },
   {
@@ -4827,6 +4859,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://docs.mistral.ai/resources/release-notes/2026-10-20-voxtral-3-audio-family-release",
+    "current": false
+  },
+  {
+    "id": "mistral/voxtral-mini-transcribe-3-1",
+    "uri": "model:mistral/transcribe/light:3.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
     "current": true
   },
   {
@@ -4843,6 +4883,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://docs.mistral.ai/resources/release-notes/2026-10-20-voxtral-3-audio-family-release",
+    "current": false
+  },
+  {
+    "id": "mistral/voxtral-mini-transcribe-realtime-3-1",
+    "uri": "model:mistral/transcribe/light-rt:3.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
     "current": true
   },
   {
@@ -4859,6 +4907,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://docs.mistral.ai/resources/release-notes/2026-10-20-voxtral-3-audio-family-release",
+    "current": false
+  },
+  {
+    "id": "mistral/voxtral-mini-tts-3-1",
+    "uri": "model:mistral/tts/light:3.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
     "current": true
   },
   {
@@ -5855,6 +5911,14 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "deepgram/nova-3-medical",
+    "uri": "model:deepgram/transcribe/core-medical:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.deepgram.com/docs/models-languages-overview",
+    "current": true
+  },
+  {
     "id": "fish-audio/s2.1-pro",
     "uri": "model:fish-audio/tts/core:2.1",
     "license": "proprietary",
@@ -6624,6 +6688,15 @@ export const INCOMPATIBLE = [
     "conflicts_with": "model:alibaba/text/light:3.8",
     "detail": "Text-output omni-input variant whose primary output is text, colliding on the alibaba/text/light:3.8 slot with Qwen3.8 Flash.",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/alibaba/qwen3.8-omni-flash.toml"
+  },
+  {
+    "id": "alibaba/qwen-audio-3.1-understanding",
+    "publisher": "alibaba",
+    "name": "Qwen Audio 3.1 Understanding",
+    "reason": "slot-collision",
+    "conflicts_with": "model:alibaba/text/core",
+    "detail": "Parallel audio-input family with text output (speaker-labelled transcription and question answering over speech, music and sounds) colliding with the general Qwen line on model:alibaba/text/core; audio input is not a URI axis.",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/8290d39942e758910f0b13eb3336bbcb9cefeffb/models/alibaba/qwen-audio-3.1-understanding.toml"
   },
   {
     "id": "alibaba/qwq-32b",
@@ -7541,6 +7614,14 @@ export const INCOMPATIBLE = [
     "evidence": "https://github.com/anomalyco/models.dev/blob/5267124fbd7665693c3375422215717210078d34/models/moonshotai/kimi-k3.1-pro-highspeed.toml"
   },
   {
+    "id": "moonshotai/kimi-k3.2-flash",
+    "publisher": "moonshotai",
+    "name": "Kimi K3.2 Flash",
+    "reason": "missing-evidence",
+    "detail": "Open weights are announced but neither published nor licensed yet, so the `open`/`weights` suffix cannot be assigned; API access is also still to come (Kimi apps and coding plans only).",
+    "evidence": "https://www.kimi.com/blog/kimi-k3-2-flash"
+  },
+  {
     "id": "openai/gpt-6-astra-healthcare",
     "publisher": "openai",
     "name": "GPT-6 Astra Healthcare",
@@ -8192,6 +8273,30 @@ export const INCOMPATIBLE = [
     "reason": "missing-evidence",
     "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
     "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/deepgram/flux-tts.toml"
+  },
+  {
+    "id": "baidu/unlimited-svg",
+    "publisher": "baidu",
+    "name": "Unlimited SVG",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/baidu/Unlimited-SVG"
+  },
+  {
+    "id": "deepgram/flux-general-en",
+    "publisher": "deepgram",
+    "name": "Flux General (English)",
+    "reason": "rolling-alias",
+    "detail": "Alias that follows Deepgram's default Flux STT version (v1.0 today, with a switch announced); the pinned releases flux-general-en-v1.0 and flux-general-en-v1.5 are not listed in models.dev.",
+    "evidence": "https://developers.deepgram.com/docs/flux/model-versions"
+  },
+  {
+    "id": "deepgram/flux-general-multi",
+    "publisher": "deepgram",
+    "name": "Flux General (Multilingual)",
+    "reason": "rolling-alias",
+    "detail": "Alias that follows Deepgram's default Flux STT version (v1.0 today, with a switch announced); the pinned releases flux-general-multi-v1.0 and flux-general-multi-v1.5 are not listed in models.dev.",
+    "evidence": "https://developers.deepgram.com/docs/flux/model-versions"
   },
   {
     "id": "intfloat/multilingual-e5-large",
@@ -9168,5 +9273,25 @@ export const SKIPPED = [
     "id": "xiaofengalg/mechvl-4b-rl",
     "skip_reason": "third-party-derivation",
     "detail": "Third-party mechanical-drawing fine-tune by XiaofengAlg of its own MechVL-4B-SFT, itself derived from Alibaba's Qwen3-VL 4B Instruct (Hugging Face base_model: XiaofengAlg/MechVL-4B-SFT; same text scope; SPEC section 3.7)."
+  },
+  {
+    "id": "kwaipilot/kat-coder-v2.5-dev",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party agentic-coding post-train by Kwaipilot of Alibaba's Qwen3.6 35B-A3B (Hugging Face base_model: Qwen3.6-35B-A3B; same text scope; SPEC section 3.7)."
+  },
+  {
+    "id": "prism-ml/ternary-bonsai-2.5-27b",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party ternary-weight build of Alibaba's Qwen3.8 27B (Hugging Face base_model: Qwen/Qwen3.8-27B; same text scope; SPEC section 3.7)."
+  },
+  {
+    "id": "baidu/ernie-light-dt-1.0",
+    "skip_reason": "third-party-derivation",
+    "detail": "Model by Baidu based on Zhipu AI's open GLM weights, per its OpenRouter description (https://openrouter.ai/baidu/ernie-light-dt-1.0-intl); same text scope; SPEC section 3.7."
+  },
+  {
+    "id": "tbc/mischief-2",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party variant by TBC of MiniMax's MiniMax H3 with an added adapter, per its OpenRouter description (https://openrouter.ai/tbc/mischief-2); same video scope; SPEC section 3.7."
   }
 ];

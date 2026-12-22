@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "license": "CC0-1.0",
   "note": "Real models from https://models.dev that cannot be assigned a canonical model URI under SPEC.md v0.3.0 without bending the grammar or guessing unverifiable facts. A resolver never resolves entries from this file. See SPEC.md, section 5.1.",
   "entries": [
@@ -63,6 +63,15 @@
       "conflicts_with": "model:alibaba/transcribe/light:3.1",
       "detail": "Asynchronous long-recording edition of Qwen-Audio-3.1-ASR Flash collides on the same `transcribe/light:3.1` slot; batch file transcription is not a URI axis.",
       "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/alibaba/qwen-audio-3.1-asr-flash-filetrans.toml"
+    },
+    {
+      "id": "alibaba/qwen-audio-3.1-understanding",
+      "publisher": "alibaba",
+      "name": "Qwen Audio 3.1 Understanding",
+      "reason": "slot-collision",
+      "conflicts_with": "model:alibaba/text/core",
+      "detail": "Parallel audio-input family with text output (speaker-labelled transcription and question answering over speech, music and sounds) colliding with the general Qwen line on model:alibaba/text/core; audio input is not a URI axis.",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/8290d39942e758910f0b13eb3336bbcb9cefeffb/models/alibaba/qwen-audio-3.1-understanding.toml"
     },
     {
       "id": "alibaba/qwen-flash",
@@ -308,6 +317,14 @@
       "evidence": "https://huggingface.co/BAAI/bge-reranker-base"
     },
     {
+      "id": "baidu/unlimited-svg",
+      "publisher": "baidu",
+      "name": "Unlimited SVG",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/baidu/Unlimited-SVG"
+    },
+    {
       "id": "black-forest-labs/flux-1-kontext-dev",
       "publisher": "black-forest-labs",
       "name": "FLUX.1 Kontext [dev]",
@@ -508,6 +525,22 @@
       "conflicts_with": "model:cohere/text/light-weights:1",
       "detail": "Regional variant (European and Asia-Pacific languages) colliding on the same model:cohere/text/light-weights slot as tiny-aya-global.",
       "evidence": "https://huggingface.co/CohereLabs/tiny-aya-water"
+    },
+    {
+      "id": "deepgram/flux-general-en",
+      "publisher": "deepgram",
+      "name": "Flux General (English)",
+      "reason": "rolling-alias",
+      "detail": "Alias that follows Deepgram's default Flux STT version (v1.0 today, with a switch announced); the pinned releases flux-general-en-v1.0 and flux-general-en-v1.5 are not listed in models.dev.",
+      "evidence": "https://developers.deepgram.com/docs/flux/model-versions"
+    },
+    {
+      "id": "deepgram/flux-general-multi",
+      "publisher": "deepgram",
+      "name": "Flux General (Multilingual)",
+      "reason": "rolling-alias",
+      "detail": "Alias that follows Deepgram's default Flux STT version (v1.0 today, with a switch announced); the pinned releases flux-general-multi-v1.0 and flux-general-multi-v1.5 are not listed in models.dev.",
+      "evidence": "https://developers.deepgram.com/docs/flux/model-versions"
     },
     {
       "id": "deepgram/flux-tts",
@@ -1121,6 +1154,14 @@
       "conflicts_with": "model:moonshotai/text/ultra-weights:3.1",
       "detail": "Faster serving tier of Kimi K3.1 Pro exposed as a separate model ID rather than a deployment parameter.",
       "evidence": "https://github.com/anomalyco/models.dev/blob/5267124fbd7665693c3375422215717210078d34/models/moonshotai/kimi-k3.1-pro-highspeed.toml"
+    },
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "publisher": "moonshotai",
+      "name": "Kimi K3.2 Flash",
+      "reason": "missing-evidence",
+      "detail": "Open weights are announced but neither published nor licensed yet, so the `open`/`weights` suffix cannot be assigned; API access is also still to come (Kimi apps and coding plans only).",
+      "evidence": "https://www.kimi.com/blog/kimi-k3-2-flash"
     },
     {
       "id": "morph/prism-text",

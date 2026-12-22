@@ -38,8 +38,8 @@ test("resolve_model_uri resolves current, pinned, @bedrock, and @local, and flag
   const bedrock = callTool("resolve_model_uri", { uri: "model:anthropic/text/core@bedrock" });
   assert.equal(bedrock.isError, false);
   assert.equal(bedrock.data.ok, true);
-  assert.equal(bedrock.data.uri, "model:anthropic/text/core:5.5@bedrock");
-  assert.equal(bedrock.data.native, "anthropic.claude-sonnet-5-5");
+  assert.equal(bedrock.data.uri, "model:anthropic/text/core:5.6@bedrock");
+  assert.equal(bedrock.data.native, "anthropic.claude-sonnet-5-6");
   assert.match(bedrock.data.hint, /inference profile/);
   assert.equal(bedrock.data.license, "proprietary");
 
@@ -54,9 +54,9 @@ test("resolve_model_uri resolves current, pinned, @bedrock, and @local, and flag
 });
 
 test("lookup_native_model finds current, superseded, and incompatible entries", () => {
-  const current = callTool("lookup_native_model", { query: "claude-sonnet-5-5", host: "anthropic" });
+  const current = callTool("lookup_native_model", { query: "claude-sonnet-5-6", host: "anthropic" });
   assert.equal(current.isError, false);
-  assert.equal(current.data.registry_matches[0].uri, "model:anthropic/text/core:5.5");
+  assert.equal(current.data.registry_matches[0].uri, "model:anthropic/text/core:5.6");
   assert.equal(current.data.registry_matches[0].current, true);
 
   const old = callTool("lookup_native_model", { query: "Qwen/Qwen3.5-35B-A3B", host: "huggingface" });
