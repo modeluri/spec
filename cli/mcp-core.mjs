@@ -79,7 +79,7 @@ export const TOOLS = [
   {
     name: "lookup_native_model",
     description:
-      "Reverse-lookup a native model identifier or name (e.g. 'claude-sonnet-5-5', 'gemini-3.5-flash-lite', 'Qwen/Qwen3.6-35B-A3B') to its canonical Model URI, whether it is still current or superseded (with the replacement URI), or why it is in incompatible.json.",
+      "Reverse-lookup a native model identifier or name (e.g. 'claude-sonnet-5-6', 'gemini-3.5-flash-lite', 'Qwen/Qwen3.6-35B-A3B') to its canonical Model URI, whether it is still current or superseded (with the replacement URI), or why it is in incompatible.json.",
     inputSchema: {
       type: "object",
       properties: {

@@ -365,7 +365,7 @@ The `native` field of the registry points to these identifiers. A model URI alwa
 
 ## 8. Examples
 
-Tiers are assigned with the registry rule from the publishers' own descriptions and price lists as of 21 November 2026. No publisher has declared them.
+Tiers are assigned with the registry rule from the publishers' own descriptions and price lists as of 21 November 2026 (22 December 2026 for Claude Sonnet 5.6 and Claude Opus 5.6). No publisher has declared them.
 
 | Model | Model URI | What it shows |
 | --- | --- | --- |
@@ -378,11 +378,11 @@ Tiers are assigned with the registry rule from the publishers' own descriptions 
 | Gemini 4 Hydrogen | `model:google/text/core:4` | Built "for everyday coding and agentic workflows" |
 | Gemini 3.8 Flash | `model:google/text/light:3.8` | Older line, still on sale: it fills `light` |
 | Claude Haiku 5.5 | `model:anthropic/text/light:5.5` | |
-| Claude Sonnet 5.5 | `model:anthropic/text/core:5.5` | |
-| Claude Opus 5.5 | `model:anthropic/text/high:5.5` | The rung closest to `core` is filled first |
+| Claude Sonnet 5.6 | `model:anthropic/text/core:5.6` | |
+| Claude Opus 5.6 | `model:anthropic/text/high:5.6` | The rung closest to `core` is filled first |
 | Claude Fable 5.2 | `model:anthropic/text/ultra:5.2` | |
 | Claude Mythos 5.2 | `model:anthropic/text/ultra-restricted:5.2` | Same rung, selected operators only; not in the registry, which lists models on sale |
-| Claude Sonnet 5.5 on Bedrock | `model:anthropic/text/core:5.5@bedrock` | Publisher and host are separate |
+| Claude Sonnet 5.6 on Bedrock | `model:anthropic/text/core:5.6@bedrock` | Publisher and host are separate |
 | A government-only edition | `model:example/text/core-gov:2.0` | Access reserved to government bodies |
 | A model used inside its publisher | `model:example/text/ultra-internal:3.0` | Not released |
 | Mistral Codestral 25.08 | `model:mistral/text/core-code:25.08` | Specialisation (`code`) |
