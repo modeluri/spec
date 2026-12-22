@@ -365,17 +365,17 @@ The `native` field of the registry points to these identifiers. A model URI alwa
 
 ## 8. Examples
 
-Tiers are assigned with the registry rule from the publishers' own descriptions and price lists as of 21 November 2026 (22 December 2026 for Claude Sonnet 5.6 and Claude Opus 5.6). No publisher has declared them.
+Tiers are assigned with the registry rule from the publishers' own descriptions and price lists as of 21 November 2026, or 22 December 2026 for models released after that date. No publisher has declared them.
 
 | Model | Model URI | What it shows |
 | --- | --- | --- |
-| GPT-6.2 Astra | `model:openai/text/ultra:6.2` | "Our most capable model": the flagship |
+| GPT-6.3 Astra | `model:openai/text/ultra:6.3` | "Our flagship model for your hardest projects" |
 | GPT-6.2 Sol | `model:openai/text/core:6.2` | "Our go-to model for everyday work": the default |
 | GPT-6.1 Terra | `model:openai/text/light:6.1` | |
 | GPT-6 Luna | `model:openai/text/nano:6` | `high` and `max` stay empty |
 | Gemini 4 Carbon | `model:google/text/ultra:4` | "Our strongest reasoning model" |
-| Gemini 4 Neon | `model:google/text/high:4` | Three Gemini 4 models share version `4`; the tier keeps them apart |
-| Gemini 4 Hydrogen | `model:google/text/core:4` | Built "for everyday coding and agentic workflows" |
+| Gemini 4 Neon | `model:google/text/high:4` | Gemini 4 Carbon and Gemini 4 Neon share version `4`; the tier keeps them apart |
+| Gemini Helium | `model:google/text/core:helium` | For "complex everyday tasks"; the release has no number, so its name is the version |
 | Gemini 3.8 Flash | `model:google/text/light:3.8` | Older line, still on sale: it fills `light` |
 | Claude Haiku 5.5 | `model:anthropic/text/light:5.5` | |
 | Claude Sonnet 5.6 | `model:anthropic/text/core:5.6` | |
@@ -385,14 +385,14 @@ Tiers are assigned with the registry rule from the publishers' own descriptions 
 | Claude Sonnet 5.6 on Bedrock | `model:anthropic/text/core:5.6@bedrock` | Publisher and host are separate |
 | A government-only edition | `model:example/text/core-gov:2.0` | Access reserved to government bodies |
 | A model used inside its publisher | `model:example/text/ultra-internal:3.0` | Not released |
-| Mistral Codestral 25.08 | `model:mistral/text/core-code:25.08` | Specialisation (`code`) |
+| Mistral Codestral 25.08 | `model:mistral/text/core-code:25.08` | Specialisation (`code`); deprecated, with no current Codestral |
 | Meta Llama Guard 4, 12B | `model:meta/text/core-guard-weights/12b:4@local` | Safety guardrail (`guard`) |
 | LightOnOCR 3, 0.8B | `model:lightonai/text/core-ocr-open/0.8b:3@local` | Document OCR (`ocr`) |
 | Cohere North Small Translate 1.0 | `model:cohere/text/light-translate-weights:1.0` | Dedicated translation (`translate`), non-commercial licence (`weights`) |
-| Gemini 3.5 Live Translate Preview | `model:google/omni/core-translate:3.5` | Live speech translation (`omni` + `translate`) |
+| Gemini 4 Live Translate | `model:google/omni/core-translate:4` | Live speech translation (`omni` + `translate`) |
 | Gemini Deep Research Preview | `model:google/text/core-research:2026.04` | Autonomous deep research (`research`) |
 | Gemini 2.5 Computer Use | `model:google/text/core-gui:2.5@mergegateway` | GUI and computer control (`gui`) |
-| Gemini Robotics-ER 1.6 | `model:google/text/core-robotics:1.6@orcarouter` | Embodied robotics (`robotics`) |
+| Gemini Robotics-ER 2 Preview | `model:google/text/core-robotics:2` | Embodied robotics (`robotics`) |
 | Ling 3.0 Flash Sante on Vercel | `model:inclusionai/text/core-medical:3.0@vercel` | Medical domain (`medical`) |
 | Ling 3.0 Flash Fin | `model:inclusionai/text/core-finance-open:3.0@local` | Finance domain (`finance`) |
 | Doubao Seed Character | `model:bytedance-seed/text/core-roleplay:26.06` | Character dialogue (`roleplay`) |
@@ -403,13 +403,13 @@ Tiers are assigned with the registry rule from the publishers' own descriptions 
 | Gemma 4, 26B total, 4B active, Q4 | `model:google/text/core-open/26b-a4b/q4:4@local` | Downloadable under Apache-2.0 (`open`) |
 | Meta Llama 4 Maverick | `model:meta/text/core-weights:4@local` | Downloadable under the publisher's community licence (`weights`) |
 | Whisper large-v3, FP16 | `model:openai/transcribe/core-open/1.55b/fp16:3@local` | Speech-to-text (`transcribe`) |
-| Gemini 3.5 Transcribe Live | `model:google/transcribe/core-rt:3.5@vercel` | Streaming speech-to-text (`-rt`) |
-| Gemini 3.1 Flash TTS Preview | `model:google/tts/core:3.1` | Text-to-speech (`tts`) |
+| Gemini Transcribe Live 1 | `model:google/transcribe/core-rt:1@vercel` | Streaming speech-to-text (`-rt`) |
+| Gemini 3.8 Flash TTS | `model:google/tts/core:3.8` | Text-to-speech (`tts`) |
 | MiMo-V2.5-TTS VoiceClone | `model:xiaomi/tts/core-voiceclone:2.5` | Voice cloning (`tts` + `voiceclone`) |
 | MiMo-V2.5-TTS VoiceDesign | `model:xiaomi/tts/core-voicedesign:2.5` | A voice generated from a text description (`tts` + `voicedesign`) |
-| Lyria 3 Pro Preview | `model:google/audio/core:3` | Non-speech audio and music (`audio`) |
-| Gemini 3.1 Flash Live Preview | `model:google/omni/core-rt:3.1` | Real-time duplex voice (`omni` + `-rt`) |
-| Jev 1.14 | `model:typesafe/decision/core:1.14.0@openrouter` | Typed probabilistic decision (`decision`) |
+| Lyria 4 | `model:google/audio/core:4` | Non-speech audio and music (`audio`) |
+| Gemini Live 1 | `model:google/omni/core-rt:1` | Real-time duplex voice (`omni` + `-rt`) |
+| Jev 1.16 | `model:typesafe/decision/core:1.16.0@openrouter` | Typed probabilistic decision (`decision`) |
 | BGE-M3 | `model:baai/embed/core-open:m3@local` | Non-numeric version |
 | Kronos Base (financial candlesticks, MIT) | `model:neoquasar/timeseries/core-finance-open:1@local` | Time-series forecasting (`timeseries` + `finance`) |
 | Chronos-2 (Apache-2.0) | `model:amazon/timeseries/core-open:2@local` | General time-series forecasting (`timeseries`) |
