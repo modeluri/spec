@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "license": "CC0-1.0",
   "note": "Real models from https://models.dev that cannot be assigned a canonical model URI under SPEC.md v0.3.0 without bending the grammar or guessing unverifiable facts. A resolver never resolves entries from this file. See SPEC.md, section 5.1.",
   "entries": [
@@ -1653,12 +1653,28 @@
       "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/recraft/remove-background.toml"
     },
     {
+      "id": "resemble-ai/chatterbox-multilingual",
+      "publisher": "resemble-ai",
+      "name": "Chatterbox Multilingual",
+      "reason": "rolling-alias",
+      "detail": "Unversioned name for several checkpoints: the model card recommends V3, the package loads V2 by default, and hosts do not say which one they serve.",
+      "evidence": "https://huggingface.co/ResembleAI/chatterbox"
+    },
+    {
       "id": "resemble-ai/chatterbox-nano",
       "publisher": "resemble-ai",
       "name": "Chatterbox Nano",
       "reason": "missing-evidence",
       "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
       "evidence": "https://huggingface.co/ResembleAI/chatterbox-nano"
+    },
+    {
+      "id": "resemble-ai/chatterbox-turbo",
+      "publisher": "resemble-ai",
+      "name": "Chatterbox Turbo",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://huggingface.co/ResembleAI/chatterbox-turbo"
     },
     {
       "id": "runway/aleph-2",

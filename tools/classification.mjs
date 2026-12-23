@@ -3642,6 +3642,14 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "subquadratic/subq-savant-1.5",
+    "uri": "model:subquadratic/text/core:1.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.subq.ai/using-the-api/models/#subq-savant-15",
+    "current": false
+  },
+  {
     "id": "subquadratic/subq-savant-1.4",
     "uri": "model:subquadratic/text/core:1.4",
     "license": "proprietary",
@@ -4541,12 +4549,20 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "bytedance-seed/seedance-2.6-flash",
+    "uri": "model:bytedance-seed/video/light:2.6",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/c0d38ed7038117b16c32ee8bba660c4ee6d68306/models/bytedance-seed/seedance-2.6-flash.toml",
+    "current": true
+  },
+  {
     "id": "bytedance-seed/seedance-2.5-flash",
     "uri": "model:bytedance-seed/video/light:2.5",
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://ark.volcengine.com/region:cn-beijing/docs/model-release-announcement.md",
-    "current": true
+    "current": false
   },
   {
     "id": "minimax/MiniMax-H3-Max",
@@ -4835,7 +4851,8 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://microsoft.ai/news/mai-transcribe-1-5more-accurate-context-aware-and-built-for-production/",
-    "current": false
+    "current": false,
+    "former_native": { "openrouter": "microsoft/mai-transcribe-1.5" }
   },
   {
     "id": "mistral/voxtral-small-transcribe-3-0",
@@ -5999,6 +6016,22 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "inworld/inworld-tts-2-flash",
+    "uri": "model:inworld/tts/light-rt:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.inworld.ai/release-notes/tts",
+    "current": true
+  },
+  {
+    "id": "inworld/inworld-stt-1.5",
+    "uri": "model:inworld/transcribe/core-rt:1.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.inworld.ai/release-notes/stt",
+    "current": true
+  },
+  {
     "id": "inworld/inworld-tts-2",
     "uri": "model:inworld/tts/core-rt:2",
     "license": "proprietary",
@@ -6012,7 +6045,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://docs.inworld.ai/release-notes/tts",
-    "current": true
+    "current": false
   },
   {
     "id": "inworld/inworld-tts-1.5-mini",
@@ -6020,7 +6053,7 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://docs.inworld.ai/release-notes/tts",
-    "current": true
+    "current": false
   },
   {
     "id": "krea/krea-3",
@@ -6535,12 +6568,20 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "sourceful/riverflow-v2.7-pro",
+    "uri": "model:sourceful/image/core:2.7",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://github.com/anomalyco/models.dev/blob/c0d38ed7038117b16c32ee8bba660c4ee6d68306/models/sourceful/riverflow-v2.7-pro.toml",
+    "current": true
+  },
+  {
     "id": "sourceful/riverflow-v2.6-pro",
     "uri": "model:sourceful/image/core:2.6",
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/sourceful/riverflow-v2.6-pro.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "stabilityai/stable-diffusion-3.5-large",
@@ -8361,6 +8402,22 @@ export const INCOMPATIBLE = [
     "reason": "missing-evidence",
     "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
     "evidence": "https://huggingface.co/ResembleAI/chatterbox-nano"
+  },
+  {
+    "id": "resemble-ai/chatterbox-turbo",
+    "publisher": "resemble-ai",
+    "name": "Chatterbox Turbo",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://huggingface.co/ResembleAI/chatterbox-turbo"
+  },
+  {
+    "id": "resemble-ai/chatterbox-multilingual",
+    "publisher": "resemble-ai",
+    "name": "Chatterbox Multilingual",
+    "reason": "rolling-alias",
+    "detail": "Unversioned name for several checkpoints: the model card recommends V3, the package loads V2 by default, and hosts do not say which one they serve.",
+    "evidence": "https://huggingface.co/ResembleAI/chatterbox"
   },
   {
     "id": "sesame/csm-1b",

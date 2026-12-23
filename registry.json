@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -1981,6 +1981,19 @@
       "current": false
     },
     {
+      "uri": "model:bytedance-seed/video/light:2.6",
+      "native": {
+        "bytedance-seed": "doubao-seedance-2-6-flash-261215",
+        "openrouter": "bytedance/seedance-2.6-flash",
+        "vercel": "bytedance/seedance-2.6-flash"
+      },
+      "released": "2026-12-22",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/c0d38ed7038117b16c32ee8bba660c4ee6d68306/models/bytedance-seed/seedance-2.6-flash.toml",
+      "current": true
+    },
+    {
       "uri": "model:bytedance-seed/text/core:2.2",
       "native": {
         "bytedance-seed": "doubao-seed-2-2-turbo-261215"
@@ -2014,7 +2027,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://ark.volcengine.com/region:cn-beijing/docs/model-release-announcement.md",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:bytedance-seed/image/core:5.5",
@@ -4315,7 +4328,6 @@
       "uri": "model:inclusionai/text/core-open:3.0",
       "native": {
         "inclusionai": "Ling-3.0-flash",
-        "openrouter": "inclusionai/ling-3.0-flash",
         "vercel": "inclusionai/ling-3.0-flash",
         "huggingface": "inclusionAI/Ling-3.0-flash"
       },
@@ -4396,6 +4408,29 @@
       "current": true
     },
     {
+      "uri": "model:inworld/transcribe/core-rt:1.5",
+      "native": {
+        "openrouter": "inworld/inworld-stt-1.5",
+        "vercel": "inworld/inworld-stt-1.5"
+      },
+      "released": "2026-12-17",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.inworld.ai/release-notes/stt",
+      "current": true
+    },
+    {
+      "uri": "model:inworld/tts/light-rt:2",
+      "native": {
+        "openrouter": "inworld/inworld-tts-2-flash"
+      },
+      "released": "2026-08-09",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.inworld.ai/release-notes/tts",
+      "current": true
+    },
+    {
       "uri": "model:inworld/tts/core-rt:2",
       "native": {
         "cloudflareaigateway": "inworld/tts-2"
@@ -4415,7 +4450,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://docs.inworld.ai/release-notes/tts",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:inworld/tts/max-rt:1.5",
@@ -4426,7 +4461,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://docs.inworld.ai/release-notes/tts",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:krea/image/core:3",
@@ -5357,7 +5392,8 @@
     },
     {
       "uri": "model:microsoft/transcribe/core:1.5",
-      "native": {
+      "native": {},
+      "former_native": {
         "openrouter": "microsoft/mai-transcribe-1.5"
       },
       "released": "2026-06-02",
@@ -6815,7 +6851,6 @@
       "uri": "model:nvidia/text/light-weights:3",
       "native": {
         "bedrock": "nvidia.nemotron-nano-3-30b",
-        "openrouter": "nvidia/nemotron-3-nano-30b-a3b",
         "huggingface": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
         "ollama": "nemotron-3-nano:30b"
       },
@@ -8592,6 +8627,17 @@
       "current": true
     },
     {
+      "uri": "model:sourceful/image/core:2.7",
+      "native": {
+        "openrouter": "sourceful/riverflow-v2.7-pro"
+      },
+      "released": "2026-12-21",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://github.com/anomalyco/models.dev/blob/c0d38ed7038117b16c32ee8bba660c4ee6d68306/models/sourceful/riverflow-v2.7-pro.toml",
+      "current": true
+    },
+    {
       "uri": "model:sourceful/image/core:2.6",
       "native": {
         "openrouter": "sourceful/riverflow-v2.6-pro"
@@ -8600,7 +8646,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/sourceful/riverflow-v2.6-pro.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:sourceful/image/core:2.5",
@@ -8729,6 +8775,19 @@
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/5267124fbd7665693c3375422215717210078d34/models/stepfun/step-1o-turbo-vision.toml",
       "current": true
+    },
+    {
+      "uri": "model:subquadratic/text/core:1.5",
+      "native": {
+        "subquadratic": "subq-savant-1.5",
+        "openrouter": "subquadratic/subq-savant-1.5",
+        "vercel": "subquadratic/subq-savant-1.5"
+      },
+      "released": "2026-12-21",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.subq.ai/using-the-api/models/#subq-savant-15",
+      "current": false
     },
     {
       "uri": "model:subquadratic/decision/core:1.3",
