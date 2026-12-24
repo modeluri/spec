@@ -419,6 +419,14 @@ test("license normalization and strict OSI boundary (-open vs -weights)", () => 
   assert.equal(checkLicenseConsistency("weights", "Apache-2.0").ok, false);
   assert.equal(checkLicenseConsistency("weights", "proprietary").ok, false);
   assert.equal(checkLicenseConsistency(undefined, "MIT").ok, false);
+
+  assert.equal(normalizeLicense("glm-5.4"), "GLM-5.4 License");
+  assert.equal(normalizeLicense("mistral ecosystem open weight license"), "Mistral Ecosystem Open-Weight License");
+  assert.equal(normalizeLicense("tencent-hy-license"), "Tencent Hy License, Version 1.0");
+  assert.equal(checkLicenseConsistency(undefined, "proprietary", true).ok, false);
+  assert.equal(checkLicenseConsistency("open", "MIT", false).ok, false);
+  assert.equal(checkLicenseConsistency("weights", "GLM-5.4 License", true).ok, true);
+  assert.equal(checkLicenseConsistency(undefined, "proprietary", false).ok, true);
 });
 
 test("--fetch carries over classified models that went v2-only, and refuses ones that left v2 too", () => {

@@ -96,7 +96,7 @@ for (const entry of regList) {
     }
   }
 
-  const licCheck = checkLicenseConsistency(parsed.weights, entry.license);
+  const licCheck = checkLicenseConsistency(parsed.weights, entry.license, model?.open_weights);
   if (!licCheck.ok) {
     errors.push(`[registry] ${entry.id} (${entry.uri}): ${licCheck.error}`);
   }

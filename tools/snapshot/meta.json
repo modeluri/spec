@@ -1,7 +1,7 @@
 {
   "source": "https://models.dev/catalog.json?type=all",
-  "fetched_at": "2026-12-23",
-  "models_dev_commit": "c0d38ed7038117b16c32ee8bba660c4ee6d68306",
+  "fetched_at": "2026-12-24",
+  "models_dev_commit": "70a74a11cbfa471d42056d5490c05d0af03b55e9",
   "carried_over_v2_only": [
     "google/gemini-4-live",
     "google/gemini-3.8-live",
@@ -116,7 +116,6 @@
     "bytedance-seed/seed-audio-1.0",
     "bytedance-seed/doubao-embedding-vision",
     "minimax/MiniMax-H3-Image",
-    "minimax/MiniMax-H3-Image-Highspeed",
     "minimax/image-01-live",
     "minimax/speech-2.8-hd",
     "minimax/speech-2.8-turbo",
@@ -306,6 +305,7 @@
     "google/text-embedding-005",
     "google/text-multilingual-embedding-002",
     "google/chirp-3",
+    "minimax/MiniMax-H3-Image-Highspeed",
     "openai/gpt-live-1.1",
     "openai/gpt-live-transcribe",
     "openai/omni-moderation-latest",
@@ -382,6 +382,7 @@
     "pfnet/plamo-embedding-1b",
     "pruna/p-image-edit",
     "pruna/p-image-edit-lora",
+    "pruna/p-image-ideogram",
     "resemble-ai/chatterbox-nano",
     "resemble-ai/chatterbox-turbo",
     "resemble-ai/chatterbox-multilingual",

@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "license": "CC0-1.0",
   "note": "Real models from https://models.dev that cannot be assigned a canonical model URI under SPEC.md v0.3.0 without bending the grammar or guessing unverifiable facts. A resolver never resolves entries from this file. See SPEC.md, section 5.1.",
   "entries": [
@@ -937,6 +937,15 @@
       "evidence": "https://huggingface.co/microsoft/Phi-4-reasoning"
     },
     {
+      "id": "minimax/MiniMax-H3-Image-Highspeed",
+      "publisher": "minimax",
+      "name": "MiniMax H3 Image Highspeed",
+      "reason": "parameter-split",
+      "conflicts_with": "model:minimax/image/core-weights:3",
+      "detail": "Faster serving mode of MiniMax H3 Image sharing the same published checkpoint and weights, exposed as a separate model ID rather than a deployment parameter.",
+      "evidence": "https://www.minimax.io/blog/minimax-h3-image"
+    },
+    {
       "id": "minimax/MiniMax-H3-Max-Turbo",
       "publisher": "minimax",
       "name": "MiniMax H3 Max Turbo",
@@ -1081,7 +1090,7 @@
       "publisher": "mistral",
       "name": "Pixtral Large (25.02)",
       "reason": "slot-collision",
-      "conflicts_with": "model:mistral/text/ultra:4",
+      "conflicts_with": "model:mistral/text/ultra",
       "detail": "Parallel closed vision-language flagship family (pixtral-large) occupying the same model:mistral/text/ultra slot as mistral-large.",
       "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/mistral/pixtral-large-2502.toml"
     },
@@ -1498,6 +1507,14 @@
       "reason": "missing-evidence",
       "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
       "evidence": "https://docs.api.pruna.ai/guides/models/p-image-edit-lora"
+    },
+    {
+      "id": "pruna/p-image-ideogram",
+      "publisher": "pruna",
+      "name": "P-Image-Ideogram",
+      "reason": "missing-evidence",
+      "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+      "evidence": "https://docs.api.pruna.ai/guides/models/p-image-ideogram"
     },
     {
       "id": "recraft/recraft-creative-upscale",

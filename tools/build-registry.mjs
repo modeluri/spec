@@ -139,7 +139,7 @@ const entries = CLASSIFICATION.map((item) => {
     throw new Error(`[registry] current must be boolean on ${item.id}`);
   }
 
-  const lic = checkLicenseConsistency(g.weights, item.license);
+  const lic = checkLicenseConsistency(g.weights, item.license, model.open_weights);
   if (!lic.ok) throw new Error(`[registry] ${item.id} (${item.uri}): ${lic.error}`);
 
   const native = resolveNativeHosts(catalog, byCanonical, item.id, g.publisher, incompatibleIds, registeredIds);

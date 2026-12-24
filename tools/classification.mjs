@@ -1811,10 +1811,10 @@ export const CLASSIFICATION = [
   },
   {
     "id": "inclusionai/ling-3.2-flash",
-    "uri": "model:inclusionai/text/core:3.2",
-    "license": "proprietary",
+    "uri": "model:inclusionai/text/core-open:3.2",
+    "license": "MIT",
     "tier_source": "registry",
-    "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/inclusionai/ling-3.2-flash.toml",
+    "evidence": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
     "current": true
   },
   {
@@ -1839,7 +1839,7 @@ export const CLASSIFICATION = [
     "license": "MIT",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019",
-    "current": true
+    "current": false
   },
   {
     "id": "inclusionai/lingsante-3.1-air-vl",
@@ -1948,10 +1948,10 @@ export const CLASSIFICATION = [
   },
   {
     "id": "meituan/longcat-2.5",
-    "uri": "model:meituan/text/core:2.5",
-    "license": "proprietary",
+    "uri": "model:meituan/text/core-open:2.5",
+    "license": "MIT",
     "tier_source": "registry",
-    "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/meituan/longcat-2.5.toml",
+    "evidence": "https://huggingface.co/meituan-longcat/LongCat-2.5",
     "current": true
   },
   {
@@ -1976,7 +1976,7 @@ export const CLASSIFICATION = [
     "license": "MIT",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/meituan-longcat/LongCat-2.0",
-    "current": true
+    "current": false
   },
   {
     "id": "meragpt/restyler-1",
@@ -2400,10 +2400,10 @@ export const CLASSIFICATION = [
   },
   {
     "id": "mistral/mistral-medium-3-5",
-    "uri": "model:mistral/text/high:3.5",
-    "license": "proprietary",
+    "uri": "model:mistral/text/high-weights:3.5",
+    "license": "Modified MIT",
     "tier_source": "registry",
-    "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/mistral/mistral-medium-3-5.toml",
+    "evidence": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B",
     "current": true
   },
   {
@@ -2513,10 +2513,10 @@ export const CLASSIFICATION = [
   },
   {
     "id": "mistral/mistral-large-4",
-    "uri": "model:mistral/text/ultra:4",
-    "license": "proprietary",
+    "uri": "model:mistral/text/ultra-weights:4",
+    "license": "Mistral Ecosystem Open-Weight License",
     "tier_source": "registry",
-    "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/mistral/mistral-large-4.toml",
+    "evidence": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
     "current": true
   },
   {
@@ -3699,18 +3699,18 @@ export const CLASSIFICATION = [
   },
   {
     "id": "tencent/hy4",
-    "uri": "model:tencent/text/core:4",
-    "license": "proprietary",
+    "uri": "model:tencent/text/core-weights:4",
+    "license": "Tencent Hy License, Version 1.0",
     "tier_source": "registry",
-    "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/tencent/hy4.toml",
+    "evidence": "https://huggingface.co/tencent/Hy4",
     "current": true
   },
   {
     "id": "tencent/hy4-flash",
-    "uri": "model:tencent/text/light:4",
-    "license": "proprietary",
+    "uri": "model:tencent/text/light-weights:4",
+    "license": "Tencent Hy License, Version 1.0",
     "tier_source": "registry",
-    "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/tencent/hy4-flash.toml",
+    "evidence": "https://huggingface.co/tencent/Hy4-flash",
     "current": true
   },
   {
@@ -4266,14 +4266,14 @@ export const CLASSIFICATION = [
     "license": "GLM-5.3 License",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/zai-org/GLM-5.3",
-    "current": true
+    "current": false
   },
   {
     "id": "zhipuai/glm-5.4",
-    "uri": "model:zhipuai/text/ultra:5.4",
-    "license": "proprietary",
+    "uri": "model:zhipuai/text/ultra-weights:5.4",
+    "license": "GLM-5.4 License",
     "tier_source": "registry",
-    "evidence": "https://github.com/anomalyco/models.dev/blob/2548b4583cce12f2bb3ec91f008472680310ff2e/models/zhipuai/glm-5.4.toml",
+    "evidence": "https://huggingface.co/zai-org/GLM-5.4",
     "current": true
   },
   {
@@ -5124,14 +5124,6 @@ export const CLASSIFICATION = [
     "license": "MiniMax H3 Image Community License Agreement",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
-    "current": true
-  },
-  {
-    "id": "minimax/MiniMax-H3-Image-Highspeed",
-    "uri": "model:minimax/image/high:3",
-    "license": "proprietary",
-    "tier_source": "registry",
-    "evidence": "https://platform.minimax.io/docs/guides/image-generation",
     "current": true
   },
   {
@@ -7128,6 +7120,15 @@ export const INCOMPATIBLE = [
     "evidence": "https://github.com/anomalyco/models.dev/blob/46ef18039979e402ed156e767cd9e7c8bcd415b3/models/minimax/MiniMax-M4-Highspeed.toml"
   },
   {
+    "id": "minimax/MiniMax-H3-Image-Highspeed",
+    "publisher": "minimax",
+    "name": "MiniMax H3 Image Highspeed",
+    "reason": "parameter-split",
+    "conflicts_with": "model:minimax/image/core-weights:3",
+    "detail": "Faster serving mode of MiniMax H3 Image sharing the same published checkpoint and weights, exposed as a separate model ID rather than a deployment parameter.",
+    "evidence": "https://www.minimax.io/blog/minimax-h3-image"
+  },
+  {
     "id": "mistral/codestral-latest",
     "publisher": "mistral",
     "name": "Codestral (latest)",
@@ -7229,7 +7230,7 @@ export const INCOMPATIBLE = [
     "publisher": "mistral",
     "name": "Pixtral Large (25.02)",
     "reason": "slot-collision",
-    "conflicts_with": "model:mistral/text/ultra:4",
+    "conflicts_with": "model:mistral/text/ultra",
     "detail": "Parallel closed vision-language flagship family (pixtral-large) occupying the same model:mistral/text/ultra slot as mistral-large.",
     "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/mistral/pixtral-large-2502.toml"
   },
@@ -8394,6 +8395,14 @@ export const INCOMPATIBLE = [
     "reason": "missing-evidence",
     "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
     "evidence": "https://docs.api.pruna.ai/guides/models/p-image-edit-lora"
+  },
+  {
+    "id": "pruna/p-image-ideogram",
+    "publisher": "pruna",
+    "name": "P-Image-Ideogram",
+    "reason": "missing-evidence",
+    "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
+    "evidence": "https://docs.api.pruna.ai/guides/models/p-image-ideogram"
   },
   {
     "id": "resemble-ai/chatterbox-nano",

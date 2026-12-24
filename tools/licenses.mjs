@@ -82,6 +82,9 @@ const ALIASES = new Map([
   ["openmdw-license-agreement", "OpenMDW-1.1"],
   ["reka-edge-2603-license", "BUSL-1.1"],
   ["glm-5.3", "GLM-5.3 License"],
+  ["glm-5.4", "GLM-5.4 License"],
+  ["mistral ecosystem open weight license", "Mistral Ecosystem Open-Weight License"],
+  ["tencent-hy-license", "Tencent Hy License, Version 1.0"],
   ["timesfm-non-commercial-license-v1.0", "TimesFM Non-Commercial License v1.0"],
   ["moondream-model-license-1.0", "Moondream Model License 1.0"],
   ["amazon-ergo-open-weight-license", "Amazon Ergo Open-Weights License"],
@@ -117,9 +120,16 @@ export function weightsSuffixFor(raw) {
 }
 
 /**
- * Check that a parsed URI's `weights` suffix matches the entry's normalised `license` field.
+ * Check that a parsed URI's `weights` suffix matches the entry's normalised `license` field,
+ * and optionally verify consistency with the catalogue's `open_weights` boolean.
  */
-export function checkLicenseConsistency(weightsSuffix, license) {
+export function checkLicenseConsistency(weightsSuffix, license, openWeights) {
+  if (openWeights === true && !weightsSuffix) {
+    return { ok: false, error: "catalogue marks open_weights: true, so a closed URI without -open/-weights cannot be used" };
+  }
+  if (openWeights === false && weightsSuffix) {
+    return { ok: false, error: `catalogue marks open_weights: false, so -${weightsSuffix} cannot be used` };
+  }
   if (typeof license !== "string" || normalizeLicense(license) !== license) {
     return { ok: false, error: `unnormalised or missing license: ${license}` };
   }

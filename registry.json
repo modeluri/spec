@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -4239,7 +4239,7 @@
       "current": true
     },
     {
-      "uri": "model:inclusionai/text/core:3.2",
+      "uri": "model:inclusionai/text/core-open:3.2",
       "native": {
         "inclusionai": "Ling-3.2-flash",
         "openrouter": "inclusionai/ling-3.2-flash",
@@ -4247,9 +4247,9 @@
         "huggingface": "inclusionAI/Ling-3.2-flash"
       },
       "released": "2026-11-05",
-      "license": "proprietary",
+      "license": "MIT",
       "tier_source": "registry",
-      "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/inclusionai/ling-3.2-flash.toml",
+      "evidence": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
       "current": true
     },
     {
@@ -4262,7 +4262,7 @@
       "license": "MIT",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:inclusionai/image/core:0.1",
@@ -4778,16 +4778,16 @@
       "current": false
     },
     {
-      "uri": "model:meituan/text/core:2.5",
+      "uri": "model:meituan/text/core-open:2.5",
       "native": {
         "meituan": "LongCat-2.5",
         "vercel": "meituan/longcat-2.5",
         "huggingface": "meituan-longcat/LongCat-2.5"
       },
       "released": "2026-11-02",
-      "license": "proprietary",
+      "license": "MIT",
       "tier_source": "registry",
-      "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/meituan/longcat-2.5.toml",
+      "evidence": "https://huggingface.co/meituan-longcat/LongCat-2.5",
       "current": true
     },
     {
@@ -4811,7 +4811,7 @@
       "license": "MIT",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/meituan-longcat/LongCat-2.0",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:meragpt/decision/core:1",
@@ -5491,19 +5491,6 @@
       "current": true
     },
     {
-      "uri": "model:minimax/image/high:3",
-      "native": {
-        "minimax": "MiniMax-H3-Image-Highspeed",
-        "openrouter": "minimax/minimax-h3-image-highspeed",
-        "vercel": "minimax/minimax-h3-image-highspeed"
-      },
-      "released": "2026-11-10",
-      "license": "proprietary",
-      "tier_source": "registry",
-      "evidence": "https://platform.minimax.io/docs/guides/image-generation",
-      "current": true
-    },
-    {
       "uri": "model:minimax/text/light-weights:3.1",
       "native": {
         "minimax": "MiniMax-M3.1-Flash",
@@ -5903,7 +5890,7 @@
       "current": false
     },
     {
-      "uri": "model:mistral/text/ultra:4",
+      "uri": "model:mistral/text/ultra-weights:4",
       "native": {
         "mistral": "mistral-large-4",
         "azure": "mistral-large-4-latest",
@@ -5913,9 +5900,9 @@
         "ollama": "mistral-large-4"
       },
       "released": "2026-10-05",
-      "license": "proprietary",
+      "license": "Mistral Ecosystem Open-Weight License",
       "tier_source": "registry",
-      "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/mistral/mistral-large-4.toml",
+      "evidence": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
       "current": true
     },
     {
@@ -5930,7 +5917,7 @@
       "current": true
     },
     {
-      "uri": "model:mistral/text/high:3.5",
+      "uri": "model:mistral/text/high-weights:3.5",
       "native": {
         "azure": "mistral-medium-3-5",
         "openrouter": "mistralai/mistral-medium-3-5",
@@ -5938,9 +5925,9 @@
         "huggingface": "mistralai/Mistral-Medium-3.5-128B"
       },
       "released": "2026-04-28",
-      "license": "proprietary",
+      "license": "Modified MIT",
       "tier_source": "registry",
-      "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/mistral/mistral-medium-3-5.toml",
+      "evidence": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B",
       "current": true
     },
     {
@@ -6720,7 +6707,8 @@
         "vercel": "nvidia/nemotron-3.5-super-vl",
         "huggingface": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
         "deepinfra": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
-        "together": "nvidia/NVIDIA-Nemotron-3.5-Super-VL"
+        "together": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
+        "ollama": "nemotron-3.5-super"
       },
       "released": "2026-10-15",
       "license": "OpenMDW-1.1",
@@ -8907,7 +8895,7 @@
       "current": true
     },
     {
-      "uri": "model:tencent/text/light:4",
+      "uri": "model:tencent/text/light-weights:4",
       "native": {
         "tencent": "hy4-flash",
         "openrouter": "tencent/hy4-flash",
@@ -8917,13 +8905,13 @@
         "fireworks": "accounts/fireworks/models/hy4-flash"
       },
       "released": "2026-11-16",
-      "license": "proprietary",
+      "license": "Tencent Hy License, Version 1.0",
       "tier_source": "registry",
-      "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/tencent/hy4-flash.toml",
+      "evidence": "https://huggingface.co/tencent/Hy4-flash",
       "current": true
     },
     {
-      "uri": "model:tencent/text/core:4",
+      "uri": "model:tencent/text/core-weights:4",
       "native": {
         "tencent": "hy4",
         "openrouter": "tencent/hy4",
@@ -8934,9 +8922,9 @@
         "ollama": "hy4"
       },
       "released": "2026-11-04",
-      "license": "proprietary",
+      "license": "Tencent Hy License, Version 1.0",
       "tier_source": "registry",
-      "evidence": "https://github.com/anomalyco/models.dev/blob/d204e701c4446a0d60885696b6b4664a0e55b3ec/models/tencent/hy4.toml",
+      "evidence": "https://huggingface.co/tencent/Hy4",
       "current": true
     },
     {
@@ -9164,7 +9152,8 @@
       "uri": "model:upstage/text/light:4.5",
       "native": {
         "upstage": "solar-mini-4-5",
-        "openrouter": "upstage/solar-mini-4-5"
+        "openrouter": "upstage/solar-mini-4-5",
+        "vercel": "upstage/solar-mini-4.5"
       },
       "released": "2026-12-03",
       "license": "proprietary",
@@ -9187,7 +9176,8 @@
       "uri": "model:upstage/text/ultra:4",
       "native": {
         "upstage": "solar-pro4",
-        "openrouter": "upstage/solar-pro4"
+        "openrouter": "upstage/solar-pro4",
+        "vercel": "upstage/solar-pro-4"
       },
       "released": "2026-08-06",
       "license": "proprietary",
@@ -9773,18 +9763,19 @@
       "current": false
     },
     {
-      "uri": "model:zhipuai/text/ultra:5.4",
+      "uri": "model:zhipuai/text/ultra-weights:5.4",
       "native": {
         "zhipuai": "glm-5.4",
         "bedrock": "global.zai.glm-5.4",
         "openrouter": "z-ai/glm-5.4",
         "vercel": "zai/glm-5.4",
+        "huggingface": "zai-org/GLM-5.4",
         "ollama": "glm-5.4"
       },
       "released": "2026-11-23",
-      "license": "proprietary",
+      "license": "GLM-5.4 License",
       "tier_source": "registry",
-      "evidence": "https://github.com/anomalyco/models.dev/blob/2548b4583cce12f2bb3ec91f008472680310ff2e/models/zhipuai/glm-5.4.toml",
+      "evidence": "https://huggingface.co/zai-org/GLM-5.4",
       "current": true
     },
     {
@@ -9837,7 +9828,7 @@
       "license": "GLM-5.3 License",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/zai-org/GLM-5.3",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:zhipuai/text/ultra-open:5.2",
