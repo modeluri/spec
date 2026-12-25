@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -6400,7 +6400,6 @@
         "moonshotai": "kimi-k2.7-code",
         "azure": "kimi-k2.7-code",
         "openrouter": "moonshotai/kimi-k2.7-code",
-        "vercel": "moonshotai/kimi-k2.7-code",
         "huggingface": "moonshotai/Kimi-K2.7-Code",
         "ollama": "kimi-k2.7-code"
       },
@@ -6502,6 +6501,17 @@
       "current": true
     },
     {
+      "uri": "model:nace-ai/decision/high:2.5",
+      "native": {
+        "fireworks": "accounts/fireworks/models/drex"
+      },
+      "released": "2026-12-24",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://console.nace.ai/docs/drex/reference/models",
+      "current": true
+    },
+    {
       "uri": "model:nace-ai/decision/high:2",
       "native": {
         "openrouter": "nace-ai/drex-max-v2",
@@ -6512,7 +6522,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://console.nace.ai/docs/drex/reference/models",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:nace-ai/decision/high-finance:1",
@@ -8859,6 +8869,21 @@
       "current": false
     },
     {
+      "uri": "model:tencent/text/light-weights:4.1",
+      "native": {
+        "tencent": "hy4-flash",
+        "openrouter": "tencent/hy4.1-flash",
+        "vercel": "tencent/hy4.1-flash",
+        "huggingface": "tencent/Hy4.1-flash",
+        "deepinfra": "tencent/Hy4.1-flash"
+      },
+      "released": "2026-12-24",
+      "license": "Tencent Hy License, Version 1.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/tencent/Hy4.1-flash",
+      "current": true
+    },
+    {
       "uri": "model:tencent/text/core-translate-open/1.8b:3",
       "native": {
         "tencent": "hy-mt3-lite",
@@ -8897,7 +8922,6 @@
     {
       "uri": "model:tencent/text/light-weights:4",
       "native": {
-        "tencent": "hy4-flash",
         "openrouter": "tencent/hy4-flash",
         "vercel": "tencent/hy4-flash",
         "huggingface": "tencent/Hy4-flash",
@@ -8908,7 +8932,7 @@
       "license": "Tencent Hy License, Version 1.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/tencent/Hy4-flash",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:tencent/text/core-weights:4",
@@ -9052,7 +9076,6 @@
       "uri": "model:thinkingmachines/text/core-open/276b-a12b:1",
       "native": {
         "thinkingmachines": "thinkingmachines/Inkling-Small",
-        "openrouter": "thinkingmachines/inkling-small",
         "vercel": "thinkingmachines/inkling-small",
         "huggingface": "thinkingmachines/Inkling-Small",
         "deepinfra": "thinkingmachines/Inkling-Small"
@@ -9770,6 +9793,8 @@
         "openrouter": "z-ai/glm-5.4",
         "vercel": "zai/glm-5.4",
         "huggingface": "zai-org/GLM-5.4",
+        "deepinfra": "zai-org/GLM-5.4",
+        "fireworks": "accounts/fireworks/models/glm-5p4",
         "ollama": "glm-5.4"
       },
       "released": "2026-11-23",

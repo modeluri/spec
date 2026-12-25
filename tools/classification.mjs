@@ -3711,6 +3711,14 @@ export const CLASSIFICATION = [
     "license": "Tencent Hy License, Version 1.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/tencent/Hy4-flash",
+    "current": false
+  },
+  {
+    "id": "tencent/hy4.1-flash",
+    "uri": "model:tencent/text/light-weights:4.1",
+    "license": "Tencent Hy License, Version 1.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/tencent/Hy4.1-flash",
     "current": true
   },
   {
@@ -4600,6 +4608,14 @@ export const CLASSIFICATION = [
   {
     "id": "nace-ai/drex-max-v2",
     "uri": "model:nace-ai/decision/high:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://console.nace.ai/docs/drex/reference/models",
+    "current": false
+  },
+  {
+    "id": "nace-ai/drex-max-v2.5",
+    "uri": "model:nace-ai/decision/high:2.5",
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://console.nace.ai/docs/drex/reference/models",
