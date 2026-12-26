@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -758,7 +758,7 @@
     {
       "uri": "model:alibaba/image/core-open/20b:1",
       "native": {
-        "inferencecoop": "regolo/qwen-image"
+        "kenari": "qwen-image"
       },
       "released": "2025-08-19",
       "license": "Apache-2.0",
@@ -2304,6 +2304,17 @@
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/90fb4ba8344fe2d623e8e18cbc68aa9efcc4b769/models/bytedance-seed/seed-translation.toml",
       "current": true
+    },
+    {
+      "uri": "model:bytedance-seed/image/core:4",
+      "native": {
+        "kenari": "seedream-4.0"
+      },
+      "released": "2025-09-09",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://seed.bytedance.com/en/blog/seedream-4-0-officially-released-beyond-drawing-into-imagination",
+      "current": false
     },
     {
       "uri": "model:bytedance-seed/text/light:1.6",
@@ -6849,8 +6860,8 @@
       "uri": "model:nvidia/text/light-weights:3",
       "native": {
         "bedrock": "nvidia.nemotron-nano-3-30b",
-        "huggingface": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
-        "ollama": "nemotron-3-nano:30b"
+        "ollama": "nemotron-3-nano:30b",
+        "huggingface": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"
       },
       "released": "2025-12-15",
       "license": "NVIDIA Nemotron Open Model License",
@@ -8875,7 +8886,8 @@
         "openrouter": "tencent/hy4.1-flash",
         "vercel": "tencent/hy4.1-flash",
         "huggingface": "tencent/Hy4.1-flash",
-        "deepinfra": "tencent/Hy4.1-flash"
+        "deepinfra": "tencent/Hy4.1-flash",
+        "fireworks": "accounts/fireworks/models/hy4p1-flash"
       },
       "released": "2026-12-24",
       "license": "Tencent Hy License, Version 1.0",
@@ -9077,8 +9089,7 @@
       "native": {
         "thinkingmachines": "thinkingmachines/Inkling-Small",
         "vercel": "thinkingmachines/inkling-small",
-        "huggingface": "thinkingmachines/Inkling-Small",
-        "deepinfra": "thinkingmachines/Inkling-Small"
+        "huggingface": "thinkingmachines/Inkling-Small"
       },
       "released": "2026-07-30",
       "license": "Apache-2.0",

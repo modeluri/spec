@@ -1,7 +1,7 @@
 {
   "source": "https://models.dev/catalog.json?type=all",
-  "fetched_at": "2026-12-25",
-  "models_dev_commit": "d725998cca8cc05d35d4681e02c37ca1e0a224a3",
+  "fetched_at": "2026-12-26",
+  "models_dev_commit": "032735927ed9a60280fca09a37d4671b66cbcf4f",
   "carried_over_v2_only": [
     "google/gemini-4-live",
     "google/gemini-3.8-live",
@@ -114,6 +114,7 @@
     "bytedance-seed/seedream-5.0-flash",
     "bytedance-seed/seedream-5.0-lite",
     "bytedance-seed/seedream-4.5",
+    "bytedance-seed/seedream-4.0",
     "bytedance-seed/seed-audio-1.0",
     "bytedance-seed/doubao-embedding-vision",
     "minimax/MiniMax-H3-Image",

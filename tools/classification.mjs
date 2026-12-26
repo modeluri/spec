@@ -5119,6 +5119,14 @@ export const CLASSIFICATION = [
     "current": false
   },
   {
+    "id": "bytedance-seed/seedream-4.0",
+    "uri": "model:bytedance-seed/image/core:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://seed.bytedance.com/en/blog/seedream-4-0-officially-released-beyond-drawing-into-imagination",
+    "current": false
+  },
+  {
     "id": "bytedance-seed/seed-audio-1.0",
     "uri": "model:bytedance-seed/audio/core:1",
     "license": "proprietary",
