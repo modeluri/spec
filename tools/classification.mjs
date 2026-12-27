@@ -1815,6 +1815,14 @@ export const CLASSIFICATION = [
     "license": "MIT",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+    "current": false
+  },
+  {
+    "id": "inclusionai/ling-3.3-flash",
+    "uri": "model:inclusionai/text/core-open:3.3",
+    "license": "MIT",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
     "current": true
   },
   {
