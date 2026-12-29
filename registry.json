@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -3220,6 +3220,7 @@
       "uri": "model:google/text/core:helium",
       "native": {
         "google": "gemini-helium",
+        "vertex": "gemini-helium",
         "openrouter": "google/gemini-helium",
         "vercel": "google/gemini-helium"
       },
