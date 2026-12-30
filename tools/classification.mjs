@@ -64,11 +64,11 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
-    "id": "aleph-alpha/kolibri-1",
+    "id": "aleph-alpha/bienenelfe-1",
     "uri": "model:aleph-alpha/text/core-open/78b-a3.46b:1",
     "license": "Apache-2.0",
     "tier_source": "registry",
-    "evidence": "https://huggingface.co/Aleph-Alpha/Kolibri-1",
+    "evidence": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1",
     "current": true
   },
   {
@@ -3730,6 +3730,14 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "tencent/hy-decision-v0.1-flash",
+    "uri": "model:tencent/decision/light:0.1",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://cloud.tencent.com/document/product/1823/143067",
+    "current": true
+  },
+  {
     "id": "tencent/hy4-preview",
     "uri": "model:tencent/text/core-open:4preview",
     "license": "Apache-2.0",
@@ -5789,6 +5797,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/elevenlabs/scribe_v3.toml",
+    "current": true
+  },
+  {
+    "id": "elevenlabs/scribe_v3_live",
+    "uri": "model:elevenlabs/transcribe/core-rt:3",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://elevenlabs.io/docs/overview/models#scribe-v3-live",
     "current": true
   },
   {
@@ -8826,6 +8842,11 @@ export const SKIPPED = [
     "id": "aisingapore/gemma-sea-lion-v4-27b-it",
     "skip_reason": "third-party-derivation",
     "detail": "Third-party Southeast Asian language fine-tune of Google's Gemma 3 27B."
+  },
+  {
+    "id": "aleph-alpha/kolibri-1",
+    "skip_reason": "snapshot-duplicate",
+    "detail": "Former name of Aleph Alpha Bienenelfe 1 (renamed from Kolibri-1, alias until 2027-02-16); already registered via aleph-alpha/bienenelfe-1 as model:aleph-alpha/text/core-open/78b-a3.46b:1."
   },
   {
     "id": "alibaba/qwen3-max-preview",

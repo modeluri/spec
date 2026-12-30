@@ -1,7 +1,7 @@
 {
   "source": "https://models.dev/catalog.json?type=all",
-  "fetched_at": "2026-12-29",
-  "models_dev_commit": "f486d5ad0c3f9517624b90581d8a234dac31b086",
+  "fetched_at": "2026-12-30",
+  "models_dev_commit": "692553ae24f3b07d3eeb5b6379d4c7fc2d245e75",
   "carried_over_v2_only": [
     "google/gemini-4-live",
     "google/gemini-3.8-live",
@@ -28,6 +28,7 @@
     "openai/text-embedding-3-large",
     "openai/text-embedding-3-small",
     "openai/text-embedding-ada-002",
+    "tencent/hy-decision-v0.1-flash",
     "xiaomi/mimo-v2.5-tts-voiceclone",
     "xiaomi/mimo-v2.5-tts-voicedesign",
     "xiaomi/mimo-v2.5-tts",
@@ -197,6 +198,7 @@
     "elevenlabs/eleven_flash_v2_5",
     "elevenlabs/eleven_flash_v2",
     "elevenlabs/scribe_v3",
+    "elevenlabs/scribe_v3_live",
     "elevenlabs/scribe_v2",
     "elevenlabs/scribe_v2_medical",
     "voyageai/rerank-3",
