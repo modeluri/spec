@@ -5007,12 +5007,20 @@ export const CLASSIFICATION = [
     "current": false
   },
   {
+    "id": "alibaba/qwen-audio-4-tts",
+    "uri": "model:alibaba/tts/core:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.qwencloud.com/models/qwen-audio-4-tts.md",
+    "current": true
+  },
+  {
     "id": "alibaba/qwen-audio-3.1-tts-plus",
     "uri": "model:alibaba/tts/core:3.1",
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://docs.qwencloud.com/models/qwen-audio-3-1-tts-plus",
-    "current": true
+    "current": false
   },
   {
     "id": "alibaba/qwen-audio-3.1-tts-flash",
@@ -5037,6 +5045,14 @@ export const CLASSIFICATION = [
     "tier_source": "registry",
     "evidence": "https://help.aliyun.com/en/model-studio/qwen-audio-tts-voice-list",
     "current": false
+  },
+  {
+    "id": "alibaba/qwen-audio-4-asr",
+    "uri": "model:alibaba/transcribe/core:4",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.qwencloud.com/models/qwen-audio-4-asr.md",
+    "current": true
   },
   {
     "id": "alibaba/qwen-audio-3.1-asr-flash",
@@ -5456,12 +5472,20 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "alibaba/qwen-image-3.5",
+    "uri": "model:alibaba/image/core:3.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.qwencloud.com/models/qwen-image-3-5.md",
+    "current": true
+  },
+  {
     "id": "alibaba/qwen-image-3.0",
     "uri": "model:alibaba/image/core:3.0",
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/alibaba/qwen-image-3.0.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "alibaba/qwen-image-3.0-pro",
@@ -5669,7 +5693,8 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/recraft/recraft-v2.toml",
-    "current": false
+    "current": false,
+    "former_native": { "openrouter": "recraft/recraft-v2" }
   },
   {
     "id": "kuaishou/kling-image-v4.0",
@@ -5997,7 +6022,8 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/fish-audio/s1.toml",
-    "current": false
+    "current": false,
+    "former_native": { "openrouter": "fish-audio/s1" }
   },
   {
     "id": "fish-audio/transcribe-1-pro",
@@ -6013,7 +6039,8 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/fish-audio/transcribe-1.toml",
-    "current": false
+    "current": false,
+    "former_native": { "openrouter": "fish-audio/transcribe-1" }
   },
   {
     "id": "heygen/heygen-voice-1",
@@ -6606,6 +6633,22 @@ export const CLASSIFICATION = [
     "tier_source": "registry",
     "evidence": "https://huggingface.co/perplexity-ai/pplx-decider-v1.3",
     "current": true
+  },
+  {
+    "id": "pixverse/pixverse-v7",
+    "uri": "model:pixverse/video/core:7",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+    "current": true
+  },
+  {
+    "id": "pixverse/pixverse-v6",
+    "uri": "model:pixverse/video/core:6",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://pixverse.ai/en/blog/pixverse-launches-v6-advancing-ai-video-generation",
+    "current": false
   },
   {
     "id": "sourceful/riverflow-v2.7-pro",
@@ -9412,5 +9455,15 @@ export const SKIPPED = [
     "id": "tbc/mischief-2",
     "skip_reason": "third-party-derivation",
     "detail": "Third-party variant by TBC of MiniMax's MiniMax H3 with an added adapter, per its OpenRouter description (https://openrouter.ai/tbc/mischief-2); same video scope; SPEC section 3.7."
+  },
+  {
+    "id": "paperinstruments/ultramarine-1.5-flash",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party LoRA RL post-train by Paper Instruments of Thinking Machines' Inkling 2 Small (Hugging Face base_model: thinkingmachines/Inkling-2-Small; same text scope; SPEC section 3.7)."
+  },
+  {
+    "id": "salesforce/sov-omni-1-mini",
+    "skip_reason": "third-party-derivation",
+    "detail": "Third-party audio-input language model by Salesforce built on Google's Gemma 4 31B IT with OpenAI's Whisper large-v3-turbo audio encoder (Hugging Face base_model: google/gemma-4-31B-it, openai/whisper-large-v3-turbo; same text scope; SPEC section 3.7)."
   }
 ];

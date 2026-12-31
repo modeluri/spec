@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -88,6 +88,39 @@
       "current": true
     },
     {
+      "uri": "model:alibaba/image/core:3.5",
+      "native": {
+        "alibaba": "qwen-image-3.5"
+      },
+      "released": "2026-12-30",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.qwencloud.com/models/qwen-image-3-5.md",
+      "current": true
+    },
+    {
+      "uri": "model:alibaba/transcribe/core:4",
+      "native": {
+        "alibaba": "qwen-audio-4-asr"
+      },
+      "released": "2026-12-30",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.qwencloud.com/models/qwen-audio-4-asr.md",
+      "current": true
+    },
+    {
+      "uri": "model:alibaba/tts/core:4",
+      "native": {
+        "alibaba": "qwen-audio-4-tts"
+      },
+      "released": "2026-12-30",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.qwencloud.com/models/qwen-audio-4-tts.md",
+      "current": true
+    },
+    {
       "uri": "model:alibaba/text/core-open/35b-a3b:4",
       "native": {
         "alibaba": "qwen4-35b-a3b",
@@ -139,7 +172,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://docs.qwencloud.com/models/qwen-audio-3-1-tts-plus",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:alibaba/tts/light:3.1",
@@ -300,7 +333,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/alibaba/qwen-image-3.0.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:alibaba/image/high:3.0",
@@ -3196,7 +3229,8 @@
     },
     {
       "uri": "model:fish-audio/transcribe/light:1",
-      "native": {
+      "native": {},
+      "former_native": {
         "openrouter": "fish-audio/transcribe-1"
       },
       "released": "2025-09",
@@ -3207,7 +3241,8 @@
     },
     {
       "uri": "model:fish-audio/tts/core:1",
-      "native": {
+      "native": {},
+      "former_native": {
         "openrouter": "fish-audio/s1"
       },
       "released": "2025-06",
@@ -6754,6 +6789,7 @@
         "huggingface": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
         "deepinfra": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
         "together": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
+        "fireworks": "accounts/fireworks/models/nemotron-3p5-super-vl",
         "ollama": "nemotron-3.5-super"
       },
       "released": "2026-10-15",
@@ -7957,7 +7993,7 @@
     {
       "uri": "model:openai/text/core:4",
       "native": {
-        "edenai": "gpt-4"
+        "mergegateway": "openai/gpt-4"
       },
       "released": "2023-03-14",
       "license": "proprietary",
@@ -7968,7 +8004,7 @@
     {
       "uri": "model:openai/text/core:3.5",
       "native": {
-        "edenai": "gpt-3.5-turbo"
+        "mergegateway": "openai/gpt-3.5-turbo"
       },
       "released": "2023-03-01",
       "license": "proprietary",
@@ -8210,6 +8246,28 @@
       "current": true
     },
     {
+      "uri": "model:pixverse/video/core:7",
+      "native": {
+        "cloudflareaigateway": "pixverse/v7"
+      },
+      "released": "2026-12-15",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+      "current": true
+    },
+    {
+      "uri": "model:pixverse/video/core:6",
+      "native": {
+        "kenari": "pixverse-v6"
+      },
+      "released": "2026-03-30",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://pixverse.ai/en/blog/pixverse-launches-v6-advancing-ai-video-generation",
+      "current": false
+    },
+    {
       "uri": "model:poolside/text/core-code-weights:2.1",
       "native": {
         "poolside": "poolside/laguna-s-2.1",
@@ -8346,7 +8404,8 @@
     },
     {
       "uri": "model:recraft/image/core:2",
-      "native": {
+      "native": {},
+      "former_native": {
         "openrouter": "recraft/recraft-v2"
       },
       "released": "2024-03-13",
