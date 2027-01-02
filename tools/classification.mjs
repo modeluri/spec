@@ -64,12 +64,20 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "aleph-alpha/bienenelfe-1.1",
+    "uri": "model:aleph-alpha/text/core-open/75b-a3.44b:1.1",
+    "license": "Apache-2.0",
+    "tier_source": "registry",
+    "evidence": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1",
+    "current": true
+  },
+  {
     "id": "aleph-alpha/bienenelfe-1",
     "uri": "model:aleph-alpha/text/core-open/78b-a3.46b:1",
     "license": "Apache-2.0",
     "tier_source": "registry",
     "evidence": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1",
-    "current": true
+    "current": false
   },
   {
     "id": "alibaba/qwen3-embedding-8b",
@@ -5913,12 +5921,36 @@ export const CLASSIFICATION = [
     "current": true
   },
   {
+    "id": "assemblyai/assemblyai-stt-3-7",
+    "uri": "model:assemblyai/transcribe/core:3.7",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7",
+    "current": true
+  },
+  {
+    "id": "assemblyai/assemblyai-stt-3-7-realtime",
+    "uri": "model:assemblyai/transcribe/core-rt:3.7",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.assemblyai.com/docs/streaming/select-the-speech-model",
+    "current": true
+  },
+  {
+    "id": "assemblyai/assemblyai-stt-3-7-realtime-agent",
+    "uri": "model:assemblyai/transcribe/high-rt:3.7",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.assemblyai.com/docs/streaming/select-the-speech-model",
+    "current": true
+  },
+  {
     "id": "assemblyai/universal-3-6-pro",
     "uri": "model:assemblyai/transcribe/core:3.6",
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/assemblyai/universal-3-6-pro.toml",
-    "current": true
+    "current": false
   },
   {
     "id": "assemblyai/universal-3-5-pro",
@@ -5934,6 +5966,14 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://www.assemblyai.com/blog/introducing-universal-3-pro",
+    "current": false
+  },
+  {
+    "id": "assemblyai/universal-2",
+    "uri": "model:assemblyai/transcribe/core:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://www.assemblyai.com/research/universal-2",
     "current": false
   },
   {
@@ -5991,6 +6031,14 @@ export const CLASSIFICATION = [
     "tier_source": "registry",
     "evidence": "https://deepgram.com/learn/introducing-nova-3-speech-to-text-api",
     "current": true
+  },
+  {
+    "id": "deepgram/nova-2",
+    "uri": "model:deepgram/transcribe/core:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://developers.deepgram.com/changelog/2023/11/14",
+    "current": false
   },
   {
     "id": "deepgram/nova-3-medical",
@@ -6336,6 +6384,38 @@ export const CLASSIFICATION = [
     "license": "proprietary",
     "tier_source": "registry",
     "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/bytedance-seed/seedance-2.6.toml",
+    "current": true
+  },
+  {
+    "id": "cartesia/sonic-3.6",
+    "uri": "model:cartesia/tts/core:3.6",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.cartesia.ai/build-with-cartesia/tts-models/latest.md",
+    "current": true
+  },
+  {
+    "id": "cartesia/sonic-3.5",
+    "uri": "model:cartesia/tts/core:3.5",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.cartesia.ai/build-with-cartesia/tts-models/sonic-3-5.md",
+    "current": false
+  },
+  {
+    "id": "cartesia/ink-2",
+    "uri": "model:cartesia/transcribe/core-rt:2",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.cartesia.ai/build-with-cartesia/stt/latest.md",
+    "current": true
+  },
+  {
+    "id": "cartesia/ink-whisper",
+    "uri": "model:cartesia/transcribe/core:2025.06.04",
+    "license": "proprietary",
+    "tier_source": "registry",
+    "evidence": "https://docs.cartesia.ai/build-with-cartesia/stt/older-models.md",
     "current": true
   },
   {
@@ -8382,14 +8462,6 @@ export const INCOMPATIBLE = [
     "reason": "missing-evidence",
     "detail": "No licence is declared on the Hugging Face model card, so the `weights` or `open` suffix cannot be assigned.",
     "evidence": "https://huggingface.co/sentence-transformers/multi-qa-mpnet-base-dot-v1"
-  },
-  {
-    "id": "k2-fsa/omnivoice",
-    "publisher": "k2-fsa",
-    "name": "OmniVoice",
-    "reason": "missing-evidence",
-    "detail": "No licence is declared on the Hugging Face model card, so the `weights` or `open` suffix cannot be assigned.",
-    "evidence": "https://huggingface.co/k2-fsa/OmniVoice"
   },
   {
     "id": "butler/cicero",

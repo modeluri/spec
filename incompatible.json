@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "license": "CC0-1.0",
   "note": "Real models from https://models.dev that cannot be assigned a canonical model URI under SPEC.md v0.3.0 without bending the grammar or guessing unverifiable facts. A resolver never resolves entries from this file. See SPEC.md, section 5.1.",
   "entries": [
@@ -865,14 +865,6 @@
       "reason": "missing-evidence",
       "detail": "Publishes no version number, so no `:<version>` can be derived without inventing one.",
       "evidence": "https://huggingface.co/jaredpalmer/kev-4b"
-    },
-    {
-      "id": "k2-fsa/omnivoice",
-      "publisher": "k2-fsa",
-      "name": "OmniVoice",
-      "reason": "missing-evidence",
-      "detail": "No licence is declared on the Hugging Face model card, so the `weights` or `open` suffix cannot be assigned.",
-      "evidence": "https://huggingface.co/k2-fsa/OmniVoice"
     },
     {
       "id": "kuaishou/kling-image-o1",

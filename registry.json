@@ -1,6 +1,6 @@
 {
   "spec": "0.3.0",
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "license": "CC0-1.0",
   "note": "Tiers are assigned by the registry with the rule in SPEC.md section 3.2 and frozen from release. `current` marks models on sale as of the snapshot date. Native identifiers come from https://models.dev via canonical_model_id and the local supplement in tools/supplement.json; on bedrock the bare model id is listed when present, and bedrock-runtime needs a geographic or global inference profile (us., eu., global.) in front of it. Entries follow SPEC.md v0.3.0 and need verifiable evidence.",
   "specials": {
@@ -77,6 +77,17 @@
       "current": false
     },
     {
+      "uri": "model:aleph-alpha/text/core-open/75b-a3.44b:1.1",
+      "native": {
+        "huggingface": "Aleph-Alpha/Bienenelfe-1.1"
+      },
+      "released": "2026-11-23",
+      "license": "Apache-2.0",
+      "tier_source": "registry",
+      "evidence": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1.1",
+      "current": true
+    },
+    {
       "uri": "model:aleph-alpha/text/core-open/78b-a3.46b:1",
       "native": {
         "huggingface": "Aleph-Alpha/Bienenelfe-1"
@@ -85,7 +96,7 @@
       "license": "Apache-2.0",
       "tier_source": "registry",
       "evidence": "https://huggingface.co/Aleph-Alpha/Bienenelfe-1",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:alibaba/image/core:3.5",
@@ -1611,6 +1622,39 @@
       "current": true
     },
     {
+      "uri": "model:assemblyai/transcribe/core-rt:3.7",
+      "native": {
+        "assemblyai": "assemblyai-stt-3-7-realtime"
+      },
+      "released": "2026-11-18",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://www.assemblyai.com/docs/streaming/select-the-speech-model",
+      "current": true
+    },
+    {
+      "uri": "model:assemblyai/transcribe/core:3.7",
+      "native": {
+        "assemblyai": "assemblyai-stt-3-7"
+      },
+      "released": "2026-11-18",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://www.assemblyai.com/blog/introducing-assemblyai-stt-3-7",
+      "current": true
+    },
+    {
+      "uri": "model:assemblyai/transcribe/high-rt:3.7",
+      "native": {
+        "assemblyai": "assemblyai-stt-3-7-realtime-agent"
+      },
+      "released": "2026-11-18",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://www.assemblyai.com/docs/streaming/select-the-speech-model",
+      "current": true
+    },
+    {
       "uri": "model:assemblyai/tts/core:1",
       "native": {
         "openrouter": "assemblyai/assemblyai-tts-1"
@@ -1630,7 +1674,7 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/96e6812f5219280f1f2b70b982a2af4bfda631c7/models/assemblyai/universal-3-6-pro.toml",
-      "current": true
+      "current": false
     },
     {
       "uri": "model:assemblyai/transcribe/core:3.5",
@@ -1652,6 +1696,17 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://www.assemblyai.com/blog/introducing-universal-3-pro",
+      "current": false
+    },
+    {
+      "uri": "model:assemblyai/transcribe/core:2",
+      "native": {
+        "assemblyai": "universal-2"
+      },
+      "released": "2024-10-30",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://www.assemblyai.com/research/universal-2",
       "current": false
     },
     {
@@ -2416,6 +2471,39 @@
       "current": true
     },
     {
+      "uri": "model:cartesia/tts/core:3.6",
+      "native": {
+        "cartesia": "sonic-3.6"
+      },
+      "released": "2026-08-27",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.cartesia.ai/build-with-cartesia/tts-models/latest.md",
+      "current": true
+    },
+    {
+      "uri": "model:cartesia/tts/core:3.5",
+      "native": {
+        "cartesia": "sonic-3.5"
+      },
+      "released": "2026-05-04",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.cartesia.ai/build-with-cartesia/tts-models/sonic-3-5.md",
+      "current": false
+    },
+    {
+      "uri": "model:cartesia/transcribe/core-rt:2",
+      "native": {
+        "cartesia": "ink-2"
+      },
+      "released": "2026-05",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.cartesia.ai/build-with-cartesia/stt/latest.md",
+      "current": true
+    },
+    {
       "uri": "model:cartesia/tts/core:3",
       "native": {
         "opencode": "sonic-3"
@@ -2425,6 +2513,17 @@
       "tier_source": "registry",
       "evidence": "https://docs.cartesia.ai/build-with-cartesia/tts-models/older-models",
       "current": false
+    },
+    {
+      "uri": "model:cartesia/transcribe/core:2025.06.04",
+      "native": {
+        "cartesia": "ink-whisper"
+      },
+      "released": "2025-06-04",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://docs.cartesia.ai/build-with-cartesia/stt/older-models.md",
+      "current": true
     },
     {
       "uri": "model:cloudflare/decision/core-open:2",
@@ -2804,6 +2903,17 @@
       "license": "proprietary",
       "tier_source": "registry",
       "evidence": "https://github.com/anomalyco/models.dev/blob/7918c86376b10ac9e82b8b15380de9b455d27314/models/deepgram/aura-1.toml",
+      "current": false
+    },
+    {
+      "uri": "model:deepgram/transcribe/core:2",
+      "native": {
+        "deepgram": "nova-2"
+      },
+      "released": "2023-11-14",
+      "license": "proprietary",
+      "tier_source": "registry",
+      "evidence": "https://developers.deepgram.com/changelog/2023/11/14",
       "current": false
     },
     {
@@ -4690,7 +4800,7 @@
     {
       "uri": "model:langchain/decision/core:1",
       "native": {
-        "openrouter": "langchain/raven-1:free",
+        "openrouter": "langchain/raven-1",
         "vercel": "langchain/raven-1"
       },
       "released": "2026-12-16",
@@ -5523,9 +5633,7 @@
       "uri": "model:microsoft/text/ultra-open:4",
       "native": {
         "azure": "phi-4",
-        "openrouter": "microsoft/phi-4",
-        "huggingface": "microsoft/phi-4",
-        "deepinfra": "microsoft/phi-4"
+        "huggingface": "microsoft/phi-4"
       },
       "released": "2024-12-12",
       "license": "MIT",
@@ -6163,8 +6271,7 @@
       "uri": "model:mistral/text/core-code:25.08",
       "native": {
         "mistral": "codestral-2508",
-        "vertex": "codestral-2",
-        "openrouter": "mistralai/codestral-2508"
+        "vertex": "codestral-2"
       },
       "released": "2025-07-30",
       "license": "proprietary",
